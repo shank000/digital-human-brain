@@ -1,0 +1,309 @@
+[
+  {
+    "line": "我叫小满。",
+    "reply": "好，小满。以后就这么叫你。",
+    "reset": false,
+    "elapsed": 0.007,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "smile",
+          "label": "微笑",
+          "duration": 1.85
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.385
+    },
+    "holding": false,
+    "source": "local",
+    "duration": 2.88
+  },
+  {
+    "line": "林汐，看看窗外。",
+    "reply": "",
+    "reset": false,
+    "elapsed": 0.003,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "window",
+          "xyz": [
+            1.3,
+            1.6,
+            1.7
+          ],
+          "yaw": 37.4,
+          "pitch": 1.1,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "look",
+          "label": "注视",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.385
+    },
+    "holding": false,
+    "source": "text"
+  },
+  {
+    "line": "我分几条说，等我说完再回答。",
+    "reply": "",
+    "reset": false,
+    "elapsed": 0.001,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "nod",
+          "label": "点头",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.385
+    },
+    "holding": true,
+    "source": "text"
+  },
+  {
+    "line": "今天我收到录用通知了！",
+    "reply": "",
+    "reset": false,
+    "elapsed": 0.002,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "listen",
+          "label": "倾听",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "欣喜",
+      "tone": "笑意",
+      "expression": "joy",
+      "coexisting": [],
+      "intensity": 0.633
+    },
+    "holding": true,
+    "source": "text"
+  },
+  {
+    "line": "但我也有点舍不得现在的同事。",
+    "reply": "",
+    "reset": false,
+    "elapsed": 0.001,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "listen",
+          "label": "倾听",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "难过",
+      "tone": "低落",
+      "expression": "sad",
+      "coexisting": [
+        "欣喜",
+        "难过"
+      ],
+      "intensity": 0.4
+    },
+    "holding": true,
+    "source": "text"
+  },
+  {
+    "line": "我说完了，你怎么看？",
+    "reply": "恭喜啊小满，录用通知等到了。舍不得也正常，毕竟一起待过，那种感觉不是换个地方就能马上放下的。",
+    "reset": false,
+    "elapsed": 0.657,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "listen",
+          "label": "倾听",
+          "duration": 0.95
+        }
+      },
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "pause",
+          "label": "停顿",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "难过",
+      "tone": "低落",
+      "expression": "sad",
+      "coexisting": [
+        "欣喜",
+        "难过"
+      ],
+      "intensity": 0.4
+    },
+    "holding": false,
+    "source": "model",
+    "duration": 8.84
+  },
+  {
+    "line": "你还记得我叫什么吗？",
+    "reply": "我记得，你让我叫你小满。",
+    "reset": true,
+    "elapsed": 0.002,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "nod",
+          "label": "点头",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "难过",
+      "tone": "低落",
+      "expression": "sad",
+      "coexisting": [
+        "欣喜",
+        "难过"
+      ],
+      "intensity": 0.399
+    },
+    "holding": false,
+    "source": "memory",
+    "duration": 2.8
+  }
+]

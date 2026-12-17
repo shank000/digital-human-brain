@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==9.2.0
+pypinyin==0.55.0
+playwright==1.66.0
+httpx2==2.18.1

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 800">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102e56"/><stop offset=".28" stop-color="#486596"/><stop offset=".48" stop-color="#e89596"/>
+      <stop offset=".63" stop-color="#ffc58a"/><stop offset=".635" stop-color="#a8687d"/><stop offset="1" stop-color="#111938"/>
+    </linearGradient>
+    <radialGradient id="haze"><stop stop-color="#ffdfba" stop-opacity=".85"/><stop offset="1" stop-color="#ffb891" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hill" x2=".25" y2="1"><stop stop-color="#484e80"/><stop offset="1" stop-color="#161837"/></linearGradient>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#24284c"/><stop offset="1" stop-color="#081127"/></linearGradient>
+  </defs>
+  <rect width="384" height="800" fill="url(#sky)"/>
+  <circle cx="278" cy="413" r="258" fill="url(#haze)"/>
+  <path d="M235 139a40 40 0 0 0 51-60 41 41 0 1 1-51 60" fill="#ffefe0" opacity=".8"/>
+  <g stroke="#ffdfc3" stroke-linecap="round" opacity=".47">
+    <path d="M0 145L87 140 2 151M54 154l83-8M290 231l94-12v7M238 245l103-12M-30 284l240-19-220 33" stroke-width="1"/>
+    <path d="M24 71h2m189 8h1m-94 70h2m194 9h2m-89 61h1m-194-92h1m44 102h2m112-119h1m80-72h2" stroke-width="2"/>
+  </g>
+  <path d="M0 397q62-30 76-27l32 5 39-19 41 16 12-6 57 24 31-12 19 3 46-28 31 5v150H0" fill="#a36983"/>
+  <path d="M0 309l39 23 23 15 46 11 64 54 114 52 50-28 48-18v92H0" fill="#654f78"/>
+  <path d="M0 428l16-3 19 8 20-2 44 19 79-3 49-24 37-4 26-20 27-5 67-48v163H0" fill="url(#hill)"/>
+  <path d="M0 405l80 47 28 4 31 13 44 8 72 23 94 9H0" fill="#303056"/>
+  <path d="M98 521h286m-20 8H228m24 12h-66m-69 4h66m-118 7h67m193 12H224m47 15h-28m-85 24h35M71 592h51" stroke="#fba39a" fill="none" opacity=".47" stroke-width="2"/>
+  <path d="M384 483c-46 9-46 13-78 17l-85 9 74 9 43-1 46 8M0 490l157 17-76 25-81 7" fill="#191d3f"/>
+  <path d="M0 556l39 6 84 27 52 7 15 15 82 36 112-50v212H0" fill="#171e42"/>
+  <path d="M384 502l-76 74-54 22-50 47-71 32L0 696v114h384" fill="url(#ground)"/>
+  <g fill="#101831">
+    <path id="fir" d="M341 431l-7 47 5-3-13 31 6-3-14 35 8-3-21 38 20-3-8 15 23-6v50h5v-52l26 9-11-19 15 6-22-41 9 5-14-37 5 2-9-24 4 2z"/>
+    <use href="#fir" transform="translate(120 128) scale(.72)"/>
+    <use href="#fir" transform="translate(78 246) scale(.63)"/>
+    <use href="#fir" transform="translate(-172 173) scale(.62)"/>
+    <use href="#fir" transform="translate(-141 -47) scale(.48 .98)"/>
+  </g>
+</svg>

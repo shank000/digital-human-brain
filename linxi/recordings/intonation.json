@@ -1,0 +1,266 @@
+[
+  {
+    "voice": "stella",
+    "text": "你今天就要走？",
+    "samples": 34560,
+    "sha256": "5d1b043c3130e19b2bfa059c5de65a5b63a8bed4f468db0c61acdce1dfecb949"
+  },
+  {
+    "voice": "stella",
+    "text": "你今天就要走。",
+    "samples": 36480,
+    "sha256": "e1a95559ac3acf05f757a0e4d43e82824468f3ded8e6e3b41c37991a431e40ff"
+  },
+  {
+    "voice": "stella",
+    "text": "我说的是明天再去。",
+    "samples": 46080,
+    "sha256": "be3a3a26456c0e15ea5b803a06ed408b8a5967a5894b5044d28f3ac34c1c4aca"
+  },
+  {
+    "voice": "stella",
+    "text": "原来你还记得啊。我以为你早就忘了。",
+    "samples": 94080,
+    "sha256": "d7149e9c60291a943c7696e088aad445fee6f3cee70e630969d23dfc89664bd1"
+  },
+  {
+    "voice": "stella",
+    "text": "嗯……",
+    "samples": 18240,
+    "sha256": "c5aacdb2162e8aaf2c712f10e427b65ee9ac7449c4a40e44f0703bb3bc96c1bc"
+  },
+  {
+    "voice": "stella",
+    "text": "嗯……",
+    "samples": 18240,
+    "sha256": "22cb59c2311a67cd1e5c5786719b48826a38283d834c656f8fe39fc7dbd5bf21"
+  },
+  {
+    "voice": "stella",
+    "text": "嗯？",
+    "samples": 18240,
+    "sha256": "cae3fef445b396c47ac536ea0d18758c3fc84299c2b619c7b90b3683259e15c6"
+  },
+  {
+    "voice": "stella",
+    "text": "嗯？",
+    "samples": 18240,
+    "sha256": "623cff05f0e4a42f9e422a25b5e8e8f4696307509722ac674d448ec06782a00c"
+  },
+  {
+    "voice": "stella",
+    "text": "我想想啊……",
+    "samples": 22080,
+    "sha256": "860cd3864f6fc475722e7000244f12994c12c6543f0b2ce21e574de4de0ae753"
+  },
+  {
+    "voice": "stella",
+    "text": "我想想啊……",
+    "samples": 24000,
+    "sha256": "5e855e506fd36a67c216c0fc7a05cffd2f297179dce5b45e4366afb6c56f153f"
+  },
+  {
+    "voice": "stella",
+    "text": "让我想想……",
+    "samples": 24000,
+    "sha256": "6097d49ffec483445f17e566cda50c24d812e004e1361a60b0a65c3088fdb47a"
+  },
+  {
+    "voice": "stella",
+    "text": "让我想想……",
+    "samples": 24960,
+    "sha256": "64aa5eef6598bf240070701f736df759d1e02122b7e7d27baed2f5e77c0c5fc9"
+  },
+  {
+    "voice": "stella",
+    "text": "嗯，等一下啊。",
+    "samples": 39360,
+    "sha256": "59feb7cfcb1661d2da790eb74c626d105993db53a8ca9211fd8db2bcf8a026a8"
+  },
+  {
+    "voice": "stella",
+    "text": "嗯，等一下啊。",
+    "samples": 38400,
+    "sha256": "2a062003b1354c4fd5db5e3270a0837623eec888d6bd6c4d11621ee0ddca39dc"
+  },
+  {
+    "voice": "stella",
+    "text": "唔……",
+    "samples": 17280,
+    "sha256": "aaa3c2a72cdb57197f9bee108f5445a5b47756c27fbb8374b6d200141b7e1562"
+  },
+  {
+    "voice": "stella",
+    "text": "唔……",
+    "samples": 17280,
+    "sha256": "0cc505fc72f73a9d5b6d98af8e370472ec5f983b409b3c45bca754694e692c5e"
+  },
+  {
+    "voice": "stella",
+    "text": "咦？",
+    "samples": 18240,
+    "sha256": "7fd03e74dd99248e4a4a45cbcc96be0ed3177231d3f8789ba693506f8efe1c44"
+  },
+  {
+    "voice": "stella",
+    "text": "咦？",
+    "samples": 18240,
+    "sha256": "09aad8d4ea47a4e4b2f34b31321aac58646f0dd645f9e83aa53b7cd8bd125708"
+  },
+  {
+    "voice": "stella",
+    "text": "啊？",
+    "samples": 18240,
+    "sha256": "770cd55d6a81d23a61c70aa249a469f175d9656941ef50c80f707b12c8488ee9"
+  },
+  {
+    "voice": "stella",
+    "text": "啊？",
+    "samples": 17280,
+    "sha256": "f0933766639756bd4bca43d3926e19cac4562481c52bdc57fb41c54ff92b93e3"
+  },
+  {
+    "voice": "stella",
+    "text": "哇！",
+    "samples": 19200,
+    "sha256": "a22731497949654df68ca7cb41835503501cc76bb8c096cffcd192bf433827ca"
+  },
+  {
+    "voice": "stella",
+    "text": "哦！",
+    "samples": 18240,
+    "sha256": "4c903a077165ec9a55f29685adc3a0229d4cce2fd5acfd6b8e3c9a839dc84892"
+  },
+  {
+    "voice": "stella",
+    "text": "啊！",
+    "samples": 18240,
+    "sha256": "da444023c0b67f48871b2c0e7eea8b448cc344559cc32a49f53549d38f7a8ecd"
+  },
+  {
+    "voice": "tide",
+    "text": "你今天就要走？",
+    "samples": 41280,
+    "sha256": "7a1a348912a2843e91c84dd9ef37e9729a2cf4c4e83b4552faca74aaaa870d0c"
+  },
+  {
+    "voice": "tide",
+    "text": "你今天就要走。",
+    "samples": 46080,
+    "sha256": "b3987c2e79256df04885b9d5ecd3ae1675890e7eec6e2df7dc6ac4e4508d9685"
+  },
+  {
+    "voice": "tide",
+    "text": "我说的是明天再去。",
+    "samples": 53760,
+    "sha256": "aa11708ad5ee3608b353819f45a75ee8be8f5cc8d1750632eea58ab666f6b846"
+  },
+  {
+    "voice": "tide",
+    "text": "原来你还记得啊。我以为你早就忘了。",
+    "samples": 99840,
+    "sha256": "723075b134e58ead166680f88cac99b6a329b769a05f62e141f042cf2c214f69"
+  },
+  {
+    "voice": "tide",
+    "text": "嗯……",
+    "samples": 17280,
+    "sha256": "8083558e3e43138ae2ce46b9bf62b3e024fd19c1e5bb7fadb8b293da9ebebbbc"
+  },
+  {
+    "voice": "tide",
+    "text": "嗯……",
+    "samples": 17280,
+    "sha256": "7c2f4b33d4a8c6e1d1584667df11ddb84b5c070a01f969aa62e54a90b272bf2f"
+  },
+  {
+    "voice": "tide",
+    "text": "嗯？",
+    "samples": 18240,
+    "sha256": "ec1977d2e40f9c2f2bcff9f00cb8e52aab9598db4693b671dd5d1c7769e8f2b8"
+  },
+  {
+    "voice": "tide",
+    "text": "嗯？",
+    "samples": 17280,
+    "sha256": "c0f5e158d7f88af062155126b0ac05d61def1540e71625aeee852aab8bb49eae"
+  },
+  {
+    "voice": "tide",
+    "text": "我想想啊……",
+    "samples": 33600,
+    "sha256": "b6f1727b60b7fd47529cc9169da06a58634a1860773e940eb4b40426f33208f9"
+  },
+  {
+    "voice": "tide",
+    "text": "我想想啊……",
+    "samples": 33600,
+    "sha256": "fe5f722ca7e0b5e4c0391781a84ef378859ce9ba91671c1218138ce263381de6"
+  },
+  {
+    "voice": "tide",
+    "text": "让我想想……",
+    "samples": 28800,
+    "sha256": "dcaa459304758bb03c8bde2a6f9398cade8f7003e051efd227f9498920a2f7af"
+  },
+  {
+    "voice": "tide",
+    "text": "让我想想……",
+    "samples": 31680,
+    "sha256": "2c53bb4c5acd29079b63b73ae33ba83fab4117310c8e18fdc900b7c526730a6b"
+  },
+  {
+    "voice": "tide",
+    "text": "唔……",
+    "samples": 18240,
+    "sha256": "7707b3b900825d026fa4ceb18ddf580789cd07ffe97bd7b74912819b7a813ab6"
+  },
+  {
+    "voice": "tide",
+    "text": "唔……",
+    "samples": 17280,
+    "sha256": "b39891854e7908daab2bc30b2172c41e177e83ba1838d9b968b6944158abf430"
+  },
+  {
+    "voice": "tide",
+    "text": "咦？",
+    "samples": 18240,
+    "sha256": "5f7dcf4e740232212763444a37597cdf4b2501fae0f486f2ab15115ed53b1a6f"
+  },
+  {
+    "voice": "tide",
+    "text": "咦？",
+    "samples": 17280,
+    "sha256": "a65f286ee74e4fa19bbe13df331f95ed33a553b22dc2a400efd8efb790deab8c"
+  },
+  {
+    "voice": "tide",
+    "text": "啊？",
+    "samples": 17280,
+    "sha256": "19fc044288c475ad3b7bc125262e8739684988722342377c6fdfb9152ae2dc6a"
+  },
+  {
+    "voice": "tide",
+    "text": "啊？",
+    "samples": 18240,
+    "sha256": "06f55f675d7d080b1955364b9d813ea734684af749224701d6b495a13821675d"
+  },
+  {
+    "voice": "tide",
+    "text": "哇！",
+    "samples": 18240,
+    "sha256": "0aad5e39d7b4784075a71e7130193e69d41ac598a4395d2c0b61ab7b344b9c50"
+  },
+  {
+    "voice": "tide",
+    "text": "哦！",
+    "samples": 18240,
+    "sha256": "b870073378fda4ecc56a1e30f573e804e07aa20dd5d5998c8b1750a6a735fa07"
+  },
+  {
+    "voice": "tide",
+    "text": "啊！",
+    "samples": 18240,
+    "sha256": "b91a941376660094b921e9e4e236fb1a8d72a56bc21bd2a9f29c763ac488f717"
+  }
+]

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling==1.32.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deepseek-harness-sdk"
+version = "0.3.0rc2+linxi.npm"
+description = "Python SDK for DeepSeek Harness"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "DeepSeek" }]
+dependencies = [
+  "pydantic>=2.12,<3",
+]
+
+[project.urls]
+Homepage = "https://github.com/deepseek-ai/deepseek-harness"
+Documentation = "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/python-sdk.md"
+Issues = "https://github.com/deepseek-ai/deepseek-harness/issues"
+Source = "https://github.com/deepseek-ai/deepseek-harness"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deepseek_harness"]

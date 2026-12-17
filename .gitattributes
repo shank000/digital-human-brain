@@ -1,0 +1,7 @@
+# Retain exact packaged source and fixture bytes on Windows and Unix.
+* -text
+*.jpg binary
+*.webp binary
+*.png binary
+*.wav binary
+*.flac binary

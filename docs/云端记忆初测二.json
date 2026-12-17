@@ -1,0 +1,164 @@
+[
+  {
+    "question": "我上下班路上一般听什么节目？",
+    "target": "我经常在地铁上听历史播客。",
+    "response": "嗯，记得。你说你经常在地铁上听历史播客。",
+    "evidence": "我经常在地铁上听历史播客。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我上次说存放备用钥匙的位置是哪里？",
+    "target": "昨天我把备用钥匙留在了门口的蓝碗里。",
+    "response": "我记得你那天说的是「昨天我把备用钥匙留在了门口的蓝碗里」。",
+    "evidence": "昨天我把备用钥匙留在了门口的蓝碗里。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我爸爸从前教什么科目？",
+    "target": "我父亲以前在一所小学教数学。",
+    "response": "嗯，记得。你说你父亲以前在一所小学教数学。",
+    "evidence": "我父亲以前在一所小学教数学。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我的母亲在哪天过生日？",
+    "target": "我妈妈的生日在八月十七号。",
+    "response": "嗯，记得。你说你妈妈的生日在八月十七号。",
+    "evidence": "我妈妈的生日在八月十七号。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我上次修车付了多少钱？",
+    "target": "今天我修理自行车花了三十五块钱。",
+    "response": "我记得你那天说的是「今天我修理自行车花了三十五块钱」。",
+    "evidence": "今天我修理自行车花了三十五块钱。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我的饮食有什么忌口？",
+    "target": "我最受不了香菜的味道。",
+    "response": "嗯，记得。你说你最受不了香菜的味道。",
+    "evidence": "我最受不了香菜的味道。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我之前说想去哪里看壁画？",
+    "target": "我打算下个月去敦煌看壁画。",
+    "response": "我记得你那天说的是「我打算下个月去敦煌看壁画」。",
+    "evidence": "我打算下个月去敦煌看壁画。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我上次把返程的火车票换到哪天了？",
+    "target": "我把从武汉回来的高铁票改签到了周五。",
+    "response": "嗯，记得。你说你把从武汉回来的高铁票改签到了周五。",
+    "evidence": "我把从武汉回来的高铁票改签到了周五。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我最近借的书是关于什么的？",
+    "target": "上周我在图书馆借了一本天文学入门。",
+    "response": "我记得你那天说的是「上周我在图书馆借了一本天文学入门」。",
+    "evidence": "上周我在图书馆借了一本天文学入门。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我的狗多大了？",
+    "target": "我家那只小狗今年刚满四岁。",
+    "response": "嗯，记得。你说你家那只小狗今年刚满四岁。",
+    "evidence": "我家那只小狗今年刚满四岁。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我昨天几点入睡？",
+    "target": "我昨晚两点才睡，今天早上七点起床。",
+    "response": "我记得你那天说的是「我昨晚两点才睡，今天早上七点起床」。",
+    "evidence": "我昨晚两点才睡，今天早上七点起床。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我通常在哪儿跑步？",
+    "target": "我平时在河边慢跑，周末才去爬山。",
+    "response": "嗯，记得。你说你平时在河边慢跑，周末才去爬山。",
+    "evidence": "我平时在河边慢跑，周末才去爬山。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我上次去敦煌住的旅馆叫什么？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我妈妈在哪儿工作？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我的狗是什么品种？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我修车的师傅叫什么名字？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我之前在地铁上碰见了谁？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我的高铁票买成了多少钱？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  }
+]

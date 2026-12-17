@@ -1,0 +1,73 @@
+{
+  "mode": "live",
+  "seed": 20261213,
+  "step_s": 2,
+  "span_s": 360,
+  "decisions": [
+    {
+      "phase": "planning",
+      "time": "07:01:50",
+      "error": "",
+      "title": "雨声里翻书架",
+      "steps": [
+        "read",
+        "listen",
+        "mix",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "07:02:30",
+      "error": "",
+      "title": "雨声里翻书架",
+      "kind": "观察札记",
+      "results": 4,
+      "body": "从旧速写本上读到一句话。看窗外的画时，试着只留下最亮和最暗的两块。\n坐在沙发上听了一阵。窗外的雨还在下。\n我在数码画板把杏黄和胭脂各取一半，得到 #d47457。\n我把刚才的观察写进了自己的小本子。",
+      "evidence": [
+        "从旧速写本上读到一句话。看窗外的画时，试着只留下最亮和最暗的两块。",
+        "坐在沙发上听了一阵。窗外的雨还在下。",
+        "我在数码画板把杏黄和胭脂各取一半，得到 #d47457。",
+        "我把刚才的观察写进了自己的小本子。"
+      ],
+      "feeling": "平静",
+      "share": "雨声里把杏黄和胭脂各取一半，调出的暖红像旧砖墙被雨打湿。"
+    }
+  ],
+  "search": [
+    {
+      "phase": "reading",
+      "time": "07:01:36",
+      "app": "bili",
+      "topic": "咖啡",
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV1wz411875P/"
+    }
+  ],
+  "activity": {
+    "plant": 1,
+    "read": 1,
+    "listen": 1,
+    "mix": 1,
+    "write": 1,
+    "tea": 1
+  },
+  "first_activity_s": 62,
+  "ambient": {
+    "plant": 1,
+    "tea": 1
+  },
+  "clock": [],
+  "messages": 0,
+  "works_retained": 1,
+  "projects_retained": 1,
+  "learned": 1,
+  "page_off": true,
+  "logic": {
+    "question": "请认真推理一下。甲乙丙三个盒子中只有一个装着画笔。甲上写着“画笔不在甲”，乙上写着“画笔在甲”，丙上写着“画笔不在丙”。恰好一句是真的。画笔在哪？说说关键依据。",
+    "answer": "画笔在丙盒。关键是甲和乙的话正好互相否定，无论画笔在哪，这两句里必定一真一假。既然总共只有一句真，丙那句就必须是假的；“画笔不在丙”为假，就说明画笔在丙。代回去也成立：只有甲那句真。",
+    "source": "model",
+    "seconds": 2.03
+  },
+  "interruption": "cancelled, no late speech"
+}

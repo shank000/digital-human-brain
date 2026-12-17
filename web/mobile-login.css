@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;background:#101a1c;color:#f7f0e7;font:16px/1.65 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+body{min-height:100dvh;display:grid;place-items:center;margin:0;background:radial-gradient(ellipse at 54% 8%,#2c5859,transparent 56%),linear-gradient(157deg,#112529,#10191c 70%,#211e1b)}
+main{width:min(100%,445px);padding: max(env(safe-area-inset-top),42px) 30px max(env(safe-area-inset-bottom),32px)}
+.symbol{width:96px;height:96px;margin:0 auto;display:grid;place-items:center;position:relative;border-radius:50%;background:linear-gradient(160deg,#ffffff12,#162c3040);border:1px solid #ffdfb73b;box-shadow:0 0 42px #ffc59416}
+.symbol:before,.symbol:after{content:"";position:absolute;border:1px solid #f6c78a22;inset:-10px;border-radius:inherit}
+.symbol:after{inset:-28px;border-color:#fff1d912}
+h1,.lead{text-align:center;font-weight:500}
+h1{margin:26px 0 0;font:36px/1.4 "Songti SC","Noto Serif SC",serif;letter-spacing:6px;text-indent:6px;color:#ffe0c4}
+.lead{color:#c8ddda;font-size:15px;margin:4px 0 34px}
+label{color:#f2e9de;font-size:15px}
+input,button{display:block;width:100%;font:inherit;border-radius:17px;height:56px}
+input{margin-top:8px;background:#0e1e2280;border:1px solid #bdd6cf45;padding:0 14px;color:#fcf3df;letter-spacing:.03em;font-family:ui-monospace,monospace}
+input::placeholder{color:#a1b7b6;font:15px system-ui;letter-spacing:0}
+input:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #ffcb9b;outline-offset:3px}
+button{background:linear-gradient(100deg,#ffdcaa,#ffc198);color:#36231c;font-size:17px;font-weight:650;border:0;cursor:pointer;margin-top:22px;position:relative}
+button:disabled{opacity:.62}
+button span{position:absolute;right:20px;font-size:22px;line-height:1.25}
+.helper,details p,footer,#problem{margin:12px 0 0;color:#b1c5c6;font-size:14px}
+#problem{color:#ffb8a2;min-height:24px}
+details{padding:14px 0 16px;border-block:1px solid #b9d1ce22}
+summary{cursor:pointer;color:#acdbd1;font-size:15px}
+footer{font-size:13px;padding-top:6px;color:#9eb3b4}
+@media(max-height:680px){main{padding-block:24px}.symbol{width:68px;height:68px}.symbol img{width:46px}.symbol:after{display:none}h1{font-size:30px;margin-top:16px}.lead{margin-bottom:18px}}
+@media(max-width:355px){main{padding-inline:18px}input{padding-inline:9px;letter-spacing:0}}

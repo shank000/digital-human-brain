@@ -1,0 +1,17 @@
+{
+  "name": "linxi-room",
+  "version": "3.14.0",
+  "description": "Optional asset rebuild for Linxi's local web renderer",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/bundle.mjs"
+  },
+  "devDependencies": {
+    "@pixiv/three-vrm": "3.6.1",
+    "esbuild": "0.28.2",
+    "js-aruco2": "2.0.0",
+    "lucide-static": "1.91.0",
+    "three": "0.187.0"
+  }
+}

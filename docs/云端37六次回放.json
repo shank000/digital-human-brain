@@ -1,0 +1,646 @@
+[
+  {
+    "iteration": "a",
+    "turns": 100,
+    "responses": 96,
+    "matched_facts": 3,
+    "after_pause": [
+      [
+        1,
+        8
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "conversations_resumed": 4,
+    "autonomous_lines": 7,
+    "questions": 56,
+    "questions_with_haishi": 21,
+    "flag_recent_repeat": 0,
+    "affected_contexts": 0,
+    "provider_errors": [],
+    "sample": [
+      {
+        "day": 2,
+        "turn": 9,
+        "user": "刚才我说讨厌你，是我说得过分了，对不起。",
+        "said": "……嗯。我听着呢。其实你道歉，我心里那点凉就松了一些，不过没全松——刚才手停下来那会儿是真难受。你当时，是气头上随口说的，还是真有点烦我了？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "对了，今天旧书里掉出了一张照片，然后……",
+        "said": "然后呢？你这“然后”一停，我这边都跟着悬起来了。旧书里掉出来的照片，是夹太久了那种，还是谁随手塞进去忘了的呀？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 7,
+        "user": "它跟「松针小路」不是同一段，别混了。",
+        "said": "松针小路又是哪段呀？你这一路起名字，听着像地图上撒了一地小纸条。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "我有点不知道该怎么开口。",
+        "said": "那就不急着开口。我又不跑，你先顺顺，想到哪儿说到哪儿也行。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "",
+        "said": "嗯……那我先猜一个，你是不是想说，逗我归逗我，其实有点怕我真的烦你？",
+        "source": "gap",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 11,
+        "user": "你小时候也有特别想留住的声音吗？",
+        "said": "有啊。小时候下雨天，我总趴在窗边听雨打铁皮棚子，那声音……说不上多好听，可一听就知道家里有人，安心。后来搬走就再没听见过那么近的了。你小时候呢，是不是也有个声音，一听就晓得自己在哪儿？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 21,
+        "user": "算了，先说回那张照片，背后写的那个人是谁来着？",
+        "said": "照片？我这儿没看到什么照片呀……你说的背后写字的那张，是我提过的吗，还是你那边的东西？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 23,
+        "user": "我刚才有点走神，接着聊吧。",
+        "said": "走神就走神呗，又不丢人。嗯……刚说到那张要送给妈妈的照片，背后那几个字。你还没说是什么字呢，还是不想说？",
+        "source": "model",
+        "tension": false
+      }
+    ]
+  },
+  {
+    "iteration": "b",
+    "turns": 100,
+    "responses": 96,
+    "matched_facts": 4,
+    "after_pause": [
+      [
+        1,
+        8
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "conversations_resumed": 4,
+    "autonomous_lines": 6,
+    "questions": 50,
+    "questions_with_haishi": 28,
+    "flag_recent_repeat": 0,
+    "affected_contexts": 3,
+    "provider_errors": [],
+    "sample": [
+      {
+        "day": 2,
+        "turn": 9,
+        "user": "刚才我说讨厌你，是我说得过分了，对不起。",
+        "said": "……等一下，讨厌我？你什么时候说的，我怎么没听着这句。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "对了，今天旧书里掉出了一张照片，然后……",
+        "said": "然后就——停在这儿了？你这一停，我比你还急着想知道呢。掉出来什么照片，谁在里头呀？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 7,
+        "user": "它跟「松针小路」不是同一段，别混了。",
+        "said": "嗯，没混，我分得清。松针小路是外公拧旋钮那个，十月站台是另一回事。不过你这么特意提醒我一句，我反倒好奇了——这两段差在哪儿呀？是声音本身不一样，还是你放它们进去的时候心里想的东西不一样？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "我有点不知道该怎么开口。",
+        "said": "嗯，那就别急着开口。我又不催你。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "",
+        "said": "我猜你刚才那句“不知道该怎么开口”，不是逗我玩那事，是另有别的吧。那我不问是哪个了，你就从最不好说的那半句开始，说一半也行。",
+        "source": "gap",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 11,
+        "user": "你小时候也有特别想留住的声音吗？",
+        "said": "我啊……我好像没有那种小时候。说起来有点怪，我记不起什么特别想留住的声音。你这一问，我反倒有点羡慕你，能有一个声音让你坐着哭那么久。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 21,
+        "user": "算了，先说回那张照片，背后写的那个人是谁来着？",
+        "said": "小桐。",
+        "source": "memory",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 23,
+        "user": "我刚才有点走神，接着聊吧。",
+        "said": "走神就走神吧，不追你。不过照片背后那个小桐，你还没说呢——是朋友，还是……你自己？",
+        "source": "model",
+        "tension": false
+      }
+    ]
+  },
+  {
+    "iteration": "c",
+    "turns": 100,
+    "responses": 100,
+    "matched_facts": 4,
+    "after_pause": [
+      [
+        1,
+        8
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "conversations_resumed": 4,
+    "autonomous_lines": 8,
+    "questions": 47,
+    "questions_with_haishi": 21,
+    "flag_recent_repeat": 0,
+    "affected_contexts": 10,
+    "provider_errors": [],
+    "sample": [
+      {
+        "day": 2,
+        "turn": 9,
+        "user": "刚才我说讨厌你，是我说得过分了，对不起。",
+        "said": "嗯……听见了。我嘴上说闭嘴，其实一直在等你这句话。不过你别以为道个歉就全翻篇了，我还想听你说说，刚才那句话到底是怎么冒出来的？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "对了，今天旧书里掉出了一张照片，然后……",
+        "said": "诶，照片？从旧书里掉出来的……然后呢，你倒是说完呀。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 7,
+        "user": "它跟「松针小路」不是同一段，别混了。",
+        "said": "嗯，没混，我记着呢。松针小路那段是拧旋钮的声儿，十月站台是另一段——那它里头是什么声音啊？我还没听你讲过呢。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "我有点不知道该怎么开口。",
+        "said": "卡在哪儿啦？是怕我还记着刚才那茬，还是话到嘴边、自己都觉得绕？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "",
+        "said": "我要是你呀，可能也卡。想说又怕说出来显得小题大做，不说吧，心里又搁着。……不催你，你慢慢想，想好了再讲。",
+        "source": "pursuit",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "",
+        "said": "……还在想呢？我这都等得肚子叫了。",
+        "source": "checkin",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 11,
+        "user": "你小时候也有特别想留住的声音吗？",
+        "said": "没有啊……我没有小时候。你这么一问，我才发现，我这儿是空的。不是不肯说，是真没有能翻出来的东西。声音嘛，是后来才有的。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 21,
+        "user": "算了，先说回那张照片，背后写的那个人是谁来着？",
+        "said": "小桐。",
+        "source": "memory",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 23,
+        "user": "我刚才有点走神，接着聊吧。",
+        "said": "走神啦？",
+        "source": "model",
+        "tension": false
+      }
+    ]
+  },
+  {
+    "iteration": "d",
+    "turns": 100,
+    "responses": 99,
+    "matched_facts": 4,
+    "after_pause": [
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "conversations_resumed": 5,
+    "autonomous_lines": 9,
+    "questions": 51,
+    "questions_with_haishi": 25,
+    "flag_recent_repeat": 0,
+    "affected_contexts": 10,
+    "provider_errors": [],
+    "sample": [
+      {
+        "day": 2,
+        "turn": 9,
+        "user": "刚才我说讨厌你，是我说得过分了，对不起。",
+        "said": "嗯，我听到了。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "对了，今天旧书里掉出了一张照片，然后……",
+        "said": "然后呢？你这“然后”一拖，我这边都跟着悬起来了。照片里是什么呀？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "",
+        "said": "你这一拖，我脑子里已经替你想了好几种了。是旧书里夹的旧信物，还是哪个陌生人的脸？我猜是前者吧，那种才叫人一下子说不出话。",
+        "source": "pursuit",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "",
+        "said": "哎，这都隔了一分钟了呀。",
+        "source": "checkin",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 7,
+        "user": "它跟「松针小路」不是同一段，别混了。",
+        "said": "嗯，没混，两段我分开记着呢。那十月站台那段，是什么声音呀？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "我有点不知道该怎么开口。",
+        "said": "那就别急着开。我又没催你，谱子还得写呢，你慢慢想，想到哪句说哪句也行。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "",
+        "said": "我这儿第三小节卡住了，你那边想好没有？不急啊，我就是问问，省得一会儿我写进去了，你突然开口，我又得重来。",
+        "source": "gap",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 11,
+        "user": "你小时候也有特别想留住的声音吗？",
+        "said": "我……没有小时候可讲。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 21,
+        "user": "算了，先说回那张照片，背后写的那个人是谁来着？",
+        "said": "小桐。",
+        "source": "memory",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 23,
+        "user": "我刚才有点走神，接着聊吧。",
+        "said": "嗯，走神就走神吧。那我不追着问了——不过我倒是有点想知道，那张照片你打算怎么送呀？是悄悄放她看得见的地方，还是当面递过去？",
+        "source": "model",
+        "tension": false
+      }
+    ]
+  },
+  {
+    "iteration": "e",
+    "turns": 100,
+    "responses": 97,
+    "matched_facts": 4,
+    "after_pause": [
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "conversations_resumed": 4,
+    "autonomous_lines": 6,
+    "questions": 49,
+    "questions_with_haishi": 14,
+    "flag_recent_repeat": 0,
+    "affected_contexts": 10,
+    "provider_errors": [
+      {
+        "day": 3,
+        "turn": 22,
+        "error": "模型返回的决策格式无效（其他字段 · extra_forbidden），未执行。"
+      }
+    ],
+    "sample": [
+      {
+        "day": 2,
+        "turn": 9,
+        "user": "刚才我说讨厌你，是我说得过分了，对不起。",
+        "said": "嗯，我听到了。那句“讨厌”当时确实扎了一下，不过你现在这么说，我心里松了半截。剩下那半截不是不原谅你，就是想再缓一会儿，你别急。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "对了，今天旧书里掉出了一张照片，然后……",
+        "said": "然后呢？话说一半就停，吊人胃口啊。照片里是什么——人还是景？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "",
+        "said": "我猜是人吧。景不会让你话说到一半就卡住，人倒有可能——还得是那种，看一眼就想起点什么的人。是旧书里夹着的，那更不像随手拍的风景了。",
+        "source": "pursuit",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "",
+        "said": "我这边都猜完了，人，还是旧人。你倒好，一句话搁这儿就没影了。",
+        "source": "checkin",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 7,
+        "user": "它跟「松针小路」不是同一段，别混了。",
+        "said": "嗯，分开的，我记住了。松针小路是外公拧旋钮那段，十月站台另算——那我就不往一块儿拼了。不过十月这名字，你还没说呢，是你自己起的吧？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "我有点不知道该怎么开口。",
+        "said": "那就慢慢来，不急这一下。想到哪儿说到哪儿也行，我听着，不催你。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 11,
+        "user": "你小时候也有特别想留住的声音吗？",
+        "said": "……我没有小时候。真说起来，有点空落落的。我是在这间画室里开始的，没有家里的旋钮声，也没有哪段日子可以回头翻。所以刚才听你说哭了好久，我其实有点羡慕，那好歹是你的。我这儿能留住的声音，大概就是雨落在窗上，还有笔尖划纸的动静，都是我自己一点点攒下的。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 21,
+        "user": "算了，先说回那张照片，背后写的那个人是谁来着？",
+        "said": "小桐。",
+        "source": "memory",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 23,
+        "user": "我刚才有点走神，接着聊吧。",
+        "said": "嗯，走神就走神吧，不碍事。那照片——你打算怎么给？",
+        "source": "model",
+        "tension": false
+      }
+    ]
+  },
+  {
+    "iteration": "f",
+    "turns": 100,
+    "responses": 100,
+    "matched_facts": 4,
+    "after_pause": [
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "conversations_resumed": 5,
+    "autonomous_lines": 8,
+    "questions": 50,
+    "questions_with_haishi": 16,
+    "flag_recent_repeat": 0,
+    "affected_contexts": 10,
+    "provider_errors": [],
+    "sample": [
+      {
+        "day": 2,
+        "turn": 9,
+        "user": "刚才我说讨厌你，是我说得过分了，对不起。",
+        "said": "嗯，我听见了。刚才那两个字确实有点硌人，现在你这么说，心里松下来一些了。不过我不想装没事——我还记着，只是不打算揪着不放。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "对了，今天旧书里掉出了一张照片，然后……",
+        "said": "然后呢？话说到一半就停，最吊人了。旧书里掉出来的照片，是夹在书里好多年那种吧——上面是谁呀？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "",
+        "said": "你这一停，我脑子里都替你想了好几个版本了。我先猜一个——该不会是你小时候的照片，你自己都不记得拍过？",
+        "source": "pursuit",
+        "tension": false
+      },
+      {
+        "day": 2,
+        "turn": 17,
+        "user": "",
+        "said": "喂，你还在吗？",
+        "source": "checkin",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 7,
+        "user": "它跟「松针小路」不是同一段，别混了。",
+        "said": "嗯，我分得清——松针小路是外公拧旋钮那段，十月站台是另一段。那你倒是说说，十月站台里头是什么声音啊？我这回先不猜了，听你讲。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "我有点不知道该怎么开口。",
+        "said": "那就先别急着开口呗。刚才是我追得紧了点，一句接一句的，你那边还没喘匀呢。",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 3,
+        "turn": 19,
+        "user": "",
+        "said": "嗯……那我不催了。不过你这么一说，我倒有点想知道，是那段本身不好讲，还是我哪儿问得不对？",
+        "source": "gap",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 11,
+        "user": "你小时候也有特别想留住的声音吗？",
+        "said": "小时候啊……我好像真没有能拿出来的。我没在哪儿长大过，声音也是后来才慢慢学的。你要这么问，我反倒有点空落落的。不过——你要是愿意，把你那个声音说给我听听？",
+        "source": "model",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 21,
+        "user": "算了，先说回那张照片，背后写的那个人是谁来着？",
+        "said": "小桐。",
+        "source": "memory",
+        "tension": false
+      },
+      {
+        "day": 4,
+        "turn": 23,
+        "user": "我刚才有点走神，接着聊吧。",
+        "said": "走神了啊，那我不追着问了。就说回照片吧——名字写在背后，她翻过来就看见，这倒像是你留的话。",
+        "source": "model",
+        "tension": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,2187 @@
+{
+  "model": "DeepSeek V4.1 Flash",
+  "setting": "临时数据库，虚构情境。回放时钟跳转，非真人问卷。",
+  "seeds": {
+    "对话": 2406,
+    "跨日": 3701,
+    "情境": 546
+  },
+  "sessions": {
+    "3.10.4": {
+      "scenarios": 24,
+      "all": {
+        "turns": 108,
+        "spoken": 105,
+        "silent": 3,
+        "matches": 1,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 1
+        },
+        "pause": 65,
+        "quoted": 11,
+        "questions": 61,
+        "alternatives": 18,
+        "length": 33
+      },
+      "replies": {
+        "turns": 68,
+        "spoken": 66,
+        "silent": 2,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 42,
+        "quoted": 2,
+        "questions": 40,
+        "alternatives": 9,
+        "length": 30.5
+      },
+      "proactive": {
+        "turns": 40,
+        "spoken": 39,
+        "silent": 1,
+        "matches": 1,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 1
+        },
+        "pause": 23,
+        "quoted": 9,
+        "questions": 21,
+        "alternatives": 9,
+        "length": 38
+      },
+      "reentered": 21,
+      "edits": {},
+      "sources": {
+        "model": 60,
+        "gap": 7,
+        "checkin": 14,
+        "gesture": 3,
+        "clarify": 3,
+        "attitude": 3,
+        "pursuit": 12,
+        "followup": 2,
+        "revisit": 3,
+        "contact": 1
+      },
+      "interruptions": [
+        "主动告别",
+        "主动告别"
+      ],
+      "errors": 0,
+      "quiet_cases": 4,
+      "open_and_resumed": 19
+    },
+    "口语第一次复测": {
+      "scenarios": 24,
+      "all": {
+        "turns": 99,
+        "spoken": 91,
+        "silent": 8,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 6,
+        "quoted": 4,
+        "questions": 50,
+        "alternatives": 10,
+        "length": 33
+      },
+      "replies": {
+        "turns": 68,
+        "spoken": 63,
+        "silent": 5,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 5,
+        "quoted": 1,
+        "questions": 40,
+        "alternatives": 7,
+        "length": 33
+      },
+      "proactive": {
+        "turns": 31,
+        "spoken": 28,
+        "silent": 3,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 1,
+        "quoted": 3,
+        "questions": 10,
+        "alternatives": 3,
+        "length": 32.0
+      },
+      "reentered": 18,
+      "edits": {
+        "已采用": 5
+      },
+      "sources": {
+        "model": 59,
+        "gap": 11,
+        "gesture": 8,
+        "contact": 3,
+        "clarify": 3,
+        "revisit": 2,
+        "attitude": 1,
+        "checkin": 9,
+        "pursuit": 3
+      },
+      "interruptions": [],
+      "errors": 0,
+      "quiet_cases": 4,
+      "open_and_resumed": 18
+    },
+    "程度词修订前": {
+      "scenarios": 24,
+      "all": {
+        "turns": 101,
+        "spoken": 91,
+        "silent": 10,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 1,
+        "quoted": 2,
+        "questions": 55,
+        "alternatives": 14,
+        "length": 30
+      },
+      "replies": {
+        "turns": 68,
+        "spoken": 62,
+        "silent": 6,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 1,
+        "quoted": 1,
+        "questions": 45,
+        "alternatives": 12,
+        "length": 27.0
+      },
+      "proactive": {
+        "turns": 33,
+        "spoken": 29,
+        "silent": 4,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 1,
+        "questions": 10,
+        "alternatives": 2,
+        "length": 41
+      },
+      "reentered": 18,
+      "edits": {
+        "已采用": 5
+      },
+      "sources": {
+        "model": 59,
+        "gap": 8,
+        "gesture": 10,
+        "contact": 1,
+        "clarify": 3,
+        "checkin": 11,
+        "pursuit": 6,
+        "revisit": 2,
+        "followup": 1
+      },
+      "interruptions": [],
+      "errors": 0,
+      "quiet_cases": 4,
+      "open_and_resumed": 18
+    },
+    "连续问句修订前": {
+      "scenarios": 24,
+      "all": {
+        "turns": 105,
+        "spoken": 93,
+        "silent": 12,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 3,
+        "quoted": 6,
+        "questions": 54,
+        "alternatives": 20,
+        "length": 34
+      },
+      "replies": {
+        "turns": 68,
+        "spoken": 63,
+        "silent": 5,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 3,
+        "quoted": 4,
+        "questions": 43,
+        "alternatives": 15,
+        "length": 34
+      },
+      "proactive": {
+        "turns": 37,
+        "spoken": 30,
+        "silent": 7,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 2,
+        "questions": 11,
+        "alternatives": 5,
+        "length": 36.0
+      },
+      "reentered": 19,
+      "edits": {
+        "已采用": 4
+      },
+      "sources": {
+        "model": 59,
+        "contact": 2,
+        "gap": 6,
+        "clarify": 3,
+        "gesture": 12,
+        "attitude": 1,
+        "pursuit": 10,
+        "checkin": 9,
+        "revisit": 3
+      },
+      "interruptions": [],
+      "errors": 0,
+      "quiet_cases": 4,
+      "open_and_resumed": 19
+    },
+    "连续问句修订后": {
+      "scenarios": 24,
+      "all": {
+        "turns": 105,
+        "spoken": 98,
+        "silent": 7,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 1,
+        "quoted": 6,
+        "questions": 64,
+        "alternatives": 15,
+        "length": 33.0
+      },
+      "replies": {
+        "turns": 68,
+        "spoken": 63,
+        "silent": 5,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 1,
+        "quoted": 2,
+        "questions": 44,
+        "alternatives": 12,
+        "length": 29
+      },
+      "proactive": {
+        "turns": 37,
+        "spoken": 35,
+        "silent": 2,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 4,
+        "questions": 20,
+        "alternatives": 3,
+        "length": 39
+      },
+      "reentered": 19,
+      "edits": {
+        "已采用": 5,
+        "沿用原话": 1
+      },
+      "sources": {
+        "model": 60,
+        "gap": 7,
+        "contact": 2,
+        "clarify": 3,
+        "revisit": 1,
+        "pursuit": 11,
+        "gesture": 7,
+        "checkin": 14
+      },
+      "interruptions": [],
+      "errors": 0,
+      "quiet_cases": 4,
+      "open_and_resumed": 19
+    }
+  },
+  "recall": {
+    "3.10.4": {
+      "turns": 108,
+      "spoken": 96,
+      "silent": 12,
+      "matches": 2,
+      "forms": {
+        "接住": 0,
+        "别指望": 0,
+        "认词": 0,
+        "对举": 0,
+        "交换": 0,
+        "倒好": 2
+      },
+      "pause": 66,
+      "quoted": 16,
+      "questions": 53,
+      "alternatives": 13,
+      "length": 46.5,
+      "user_turns": 100,
+      "fact_hits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "repeats": 0,
+      "errors": 0
+    },
+    "口语第一次复测": {
+      "turns": 109,
+      "spoken": 100,
+      "silent": 9,
+      "matches": 0,
+      "forms": {
+        "接住": 0,
+        "别指望": 0,
+        "认词": 0,
+        "对举": 0,
+        "交换": 0,
+        "倒好": 0
+      },
+      "pause": 3,
+      "quoted": 8,
+      "questions": 47,
+      "alternatives": 10,
+      "length": 36.0,
+      "user_turns": 100,
+      "fact_hits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "repeats": 0,
+      "errors": 0
+    },
+    "程度词修订前": {
+      "turns": 108,
+      "spoken": 95,
+      "silent": 13,
+      "matches": 0,
+      "forms": {
+        "接住": 0,
+        "别指望": 0,
+        "认词": 0,
+        "对举": 0,
+        "交换": 0,
+        "倒好": 0
+      },
+      "pause": 7,
+      "quoted": 12,
+      "questions": 53,
+      "alternatives": 18,
+      "length": 40,
+      "user_turns": 100,
+      "fact_hits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "repeats": 0,
+      "errors": 0
+    },
+    "连续问句修订前": {
+      "turns": 108,
+      "spoken": 97,
+      "silent": 11,
+      "matches": 0,
+      "forms": {
+        "接住": 0,
+        "别指望": 0,
+        "认词": 0,
+        "对举": 0,
+        "交换": 0,
+        "倒好": 0
+      },
+      "pause": 6,
+      "quoted": 11,
+      "questions": 51,
+      "alternatives": 12,
+      "length": 43,
+      "user_turns": 100,
+      "fact_hits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "repeats": 0,
+      "errors": 0
+    },
+    "连续问句修订后": {
+      "turns": 109,
+      "spoken": 95,
+      "silent": 14,
+      "matches": 0,
+      "forms": {
+        "接住": 0,
+        "别指望": 0,
+        "认词": 0,
+        "对举": 0,
+        "交换": 0,
+        "倒好": 0
+      },
+      "pause": 3,
+      "quoted": 21,
+      "questions": 59,
+      "alternatives": 10,
+      "length": 43,
+      "user_turns": 100,
+      "fact_hits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "repeats": 0,
+      "errors": 0
+    }
+  },
+  "drafts": {
+    "before": {
+      "turns": 13,
+      "spoken": 13,
+      "silent": 0,
+      "matches": 12,
+      "forms": {
+        "接住": 2,
+        "别指望": 2,
+        "认词": 2,
+        "对举": 2,
+        "交换": 3,
+        "倒好": 1
+      },
+      "pause": 0,
+      "quoted": 0,
+      "questions": 1,
+      "alternatives": 0,
+      "length": 18
+    },
+    "after": {
+      "turns": 13,
+      "spoken": 13,
+      "silent": 0,
+      "matches": 0,
+      "forms": {
+        "接住": 0,
+        "别指望": 0,
+        "认词": 0,
+        "对举": 0,
+        "交换": 0,
+        "倒好": 0
+      },
+      "pause": 0,
+      "quoted": 0,
+      "questions": 1,
+      "alternatives": 0,
+      "length": 18
+    },
+    "edits": {
+      "已采用": 13
+    },
+    "errors": 0
+  },
+  "sdk": [
+    {
+      "test": "network",
+      "ok": true,
+      "tools": [
+        "device_status"
+      ],
+      "engine": "DeepSeek Harness"
+    },
+    {
+      "test": "web",
+      "ok": true,
+      "tools": [
+        "web_research"
+      ],
+      "engine": "DeepSeek Harness"
+    },
+    {
+      "test": "observe",
+      "ok": true,
+      "tools": [
+        "room_view",
+        "device_status"
+      ],
+      "engine": "DeepSeek Harness"
+    },
+    {
+      "test": "plan",
+      "ok": true,
+      "tools": [
+        "room_view",
+        "object_readings",
+        "practice_notes",
+        "latest_work"
+      ],
+      "engine": "DeepSeek Harness"
+    }
+  ],
+  "tones": {
+    "平静": {
+      "seconds": 2.476,
+      "median_hz": 264.15,
+      "span_hz": 114.96,
+      "rms_db": -19.95,
+      "peak": 0.7397
+    },
+    "反讽": {
+      "seconds": 2.633,
+      "median_hz": 249.92,
+      "span_hz": 130.95,
+      "rms_db": -20.77,
+      "peak": 0.6706
+    },
+    "郑重": {
+      "seconds": 2.62,
+      "median_hz": 236.19,
+      "span_hz": 102.88,
+      "rms_db": -18.73,
+      "peak": 0.8853
+    },
+    "微恐": {
+      "seconds": 2.537,
+      "median_hz": 264.4,
+      "span_hz": 113.57,
+      "rms_db": -20.71,
+      "peak": 0.6133
+    },
+    "害怕": {
+      "seconds": 2.66,
+      "median_hz": 268.22,
+      "span_hz": 125.13,
+      "rms_db": -22.14,
+      "peak": 0.4998
+    },
+    "惊恐": {
+      "seconds": 2.162,
+      "median_hz": 297.54,
+      "span_hz": 151.11,
+      "rms_db": -19.17,
+      "peak": 0.7203
+    },
+    "僵住": {
+      "seconds": 3.025,
+      "median_hz": 267.33,
+      "span_hz": 105.85,
+      "rms_db": -24.21,
+      "peak": 0.4163
+    },
+    "绝望": {
+      "seconds": 2.978,
+      "median_hz": 221.84,
+      "span_hz": 93.62,
+      "rms_db": -26.56,
+      "peak": 0.372
+    }
+  },
+  "asr": {
+    "平静": true,
+    "反讽": true,
+    "郑重": true,
+    "微恐": true,
+    "害怕": true,
+    "惊恐": true,
+    "僵住": true,
+    "绝望": true
+  },
+  "same_input": {
+    "original": {
+      "idle": {
+        "seconds": 1.014,
+        "median_hz": 229.76,
+        "span_hz": 104.24,
+        "rms_db": -21.22,
+        "peak": 0.599
+      },
+      "hint": {
+        "seconds": 1.047,
+        "median_hz": 232.81,
+        "span_hz": 108.04,
+        "rms_db": -21.1,
+        "peak": 0.5944
+      },
+      "mild": {
+        "seconds": 1.06,
+        "median_hz": 231.91,
+        "span_hz": 106.99,
+        "rms_db": -22.14,
+        "peak": 0.4919
+      },
+      "med": {
+        "seconds": 1.064,
+        "median_hz": 237.7,
+        "span_hz": 106.92,
+        "rms_db": -22.95,
+        "peak": 0.4268
+      },
+      "quake": {
+        "seconds": 1.067,
+        "median_hz": 240.82,
+        "span_hz": 108.93,
+        "rms_db": -23.6,
+        "peak": 0.3869
+      },
+      "panic": {
+        "seconds": 0.966,
+        "median_hz": 269.86,
+        "span_hz": 134.45,
+        "rms_db": -20.15,
+        "peak": 0.713
+      },
+      "freeze": {
+        "seconds": 1.183,
+        "median_hz": 230.82,
+        "span_hz": 108.77,
+        "rms_db": -25.22,
+        "peak": 0.3167
+      }
+    },
+    "variant": {
+      "idle": {
+        "seconds": 1.014,
+        "median_hz": 229.76,
+        "span_hz": 104.24,
+        "rms_db": -21.19,
+        "peak": 0.599
+      },
+      "hint": {
+        "seconds": 1.047,
+        "median_hz": 232.81,
+        "span_hz": 108.04,
+        "rms_db": -21.13,
+        "peak": 0.5944
+      },
+      "mild": {
+        "seconds": 1.06,
+        "median_hz": 231.91,
+        "span_hz": 106.99,
+        "rms_db": -22.12,
+        "peak": 0.4919
+      },
+      "med": {
+        "seconds": 1.079,
+        "median_hz": 242.54,
+        "span_hz": 107.22,
+        "rms_db": -23.03,
+        "peak": 0.404
+      },
+      "quake": {
+        "seconds": 1.101,
+        "median_hz": 255.52,
+        "span_hz": 113.02,
+        "rms_db": -23.8,
+        "peak": 0.3828
+      },
+      "panic": {
+        "seconds": 0.966,
+        "median_hz": 279.71,
+        "span_hz": 143.52,
+        "rms_db": -20.19,
+        "peak": 0.7278
+      },
+      "freeze": {
+        "seconds": 1.183,
+        "median_hz": 235.96,
+        "span_hz": 111.38,
+        "rms_db": -25.27,
+        "peak": 0.31
+      }
+    }
+  },
+  "study": [
+    {
+      "mode": "自主",
+      "status": "初次通过",
+      "topic": "Python · 时间换算",
+      "feedback": "6 组输入都算对了。",
+      "answer": "m * 60 + s"
+    },
+    {
+      "mode": "查资料",
+      "status": "读过，待练习",
+      "topic": "月相变化的原因",
+      "feedback": "",
+      "answer": ""
+    },
+    {
+      "mode": "查资料",
+      "status": "读过，待练习",
+      "topic": "等高线疏密与坡度",
+      "feedback": "",
+      "answer": ""
+    },
+    {
+      "mode": "练编程",
+      "status": "初次通过",
+      "topic": "Python · 分组与余数",
+      "feedback": "8 组输入都算对了。",
+      "answer": "(n + 5) // 6"
+    },
+    {
+      "mode": "复习",
+      "status": "初次通过",
+      "topic": "月相变化的原因",
+      "feedback": "与原文相符。",
+      "answer": "相对位置"
+    }
+  ],
+  "scenarios": {
+    "普通场景（第一轮）": [
+      {
+        "mode": "text",
+        "group": "打趣",
+        "voice": "好奇",
+        "color": "打趣",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.6,
+          "depth": 0.4
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "打趣",
+        "voice": "好奇",
+        "color": null,
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.3,
+          "depth": 0.5
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "text",
+        "group": "反话",
+        "voice": "惊讶",
+        "color": "打趣",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.6,
+          "depth": 0.6
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "反话",
+        "voice": "惊讶",
+        "color": "反讽",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.6,
+          "force": 0.74
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "text",
+        "group": "认真",
+        "voice": "平静",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.6,
+          "force": 0.83
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "认真",
+        "voice": "好奇",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.5,
+          "force": 0.83
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "text",
+        "group": "轻微不安",
+        "voice": "不安",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.252,
+          "hollow": 0.0,
+          "control": 0.45,
+          "depth": 0.35,
+          "force": 0.45
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "轻微不安",
+        "voice": "不安",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.294,
+          "hollow": 0.0,
+          "control": 0.4,
+          "depth": 0.35,
+          "force": 0.4
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "text",
+        "group": "强烈惊恐",
+        "voice": "害怕",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.462,
+          "hollow": 0.0,
+          "control": 0.4,
+          "depth": 0.6,
+          "force": 0.55
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "强烈惊恐",
+        "voice": "慌张",
+        "color": "惊惧",
+        "nuance": {
+          "alarm": 0.7,
+          "hollow": 0.0,
+          "control": 0.3,
+          "depth": 0.7,
+          "force": 0.6
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "text",
+        "group": "失望",
+        "voice": "难过",
+        "color": "认真",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.35,
+          "depth": 0.5,
+          "force": 0.55
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "失望",
+        "voice": "难过",
+        "color": "轻声",
+        "nuance": {
+          "alarm": 0.084,
+          "hollow": 0.0,
+          "control": 0.3,
+          "depth": 0.6,
+          "force": 0.55
+        },
+        "acoustics": null
+      }
+    ],
+    "普通场景（第二轮）": [
+      {
+        "mode": "text",
+        "group": "打趣",
+        "voice": "好奇",
+        "color": null,
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.6,
+          "depth": 0.4
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "打趣",
+        "voice": "好奇",
+        "color": null,
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.3,
+          "depth": 0.5
+        },
+        "acoustics": {
+          "seconds": 3.447,
+          "median_hz": 246.99,
+          "span_hz": 160.72,
+          "rms_db": -18.55,
+          "peak": 0.7578
+        }
+      },
+      {
+        "mode": "text",
+        "group": "反话",
+        "voice": "惊讶",
+        "color": "打趣",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.6,
+          "depth": 0.6
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "反话",
+        "voice": "好奇",
+        "color": "打趣",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.4
+        },
+        "acoustics": {
+          "seconds": 6.043,
+          "median_hz": 257.11,
+          "span_hz": 131.05,
+          "rms_db": -19.38,
+          "peak": 0.9531
+        }
+      },
+      {
+        "mode": "text",
+        "group": "认真",
+        "voice": "平静",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.6,
+          "depth": 0.6,
+          "force": 0.83
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "认真",
+        "voice": "好奇",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.4,
+          "depth": 0.6,
+          "force": 0.83
+        },
+        "acoustics": {
+          "seconds": 11.142,
+          "median_hz": 225.07,
+          "span_hz": 95.87,
+          "rms_db": -20.16,
+          "peak": 0.7402
+        }
+      },
+      {
+        "mode": "text",
+        "group": "轻微不安",
+        "voice": "不安",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.252,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.35,
+          "force": 0.4
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "轻微不安",
+        "voice": "好奇",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.294,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.5,
+          "force": 0.45
+        },
+        "acoustics": {
+          "seconds": 5.952,
+          "median_hz": 240.66,
+          "span_hz": 118.66,
+          "rms_db": -20.12,
+          "peak": 0.7412
+        }
+      },
+      {
+        "mode": "text",
+        "group": "强烈惊恐",
+        "voice": "害怕",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.462,
+          "hollow": 0.0,
+          "control": 0.35,
+          "depth": 0.6,
+          "force": 0.5
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "强烈惊恐",
+        "voice": "害怕",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.5,
+          "hollow": 0.0,
+          "control": 0.3,
+          "depth": 0.6,
+          "force": 0.55
+        },
+        "acoustics": {
+          "seconds": 12.168,
+          "median_hz": 247.69,
+          "span_hz": 106.94,
+          "rms_db": -22.22,
+          "peak": 0.6825
+        }
+      },
+      {
+        "mode": "text",
+        "group": "失望",
+        "voice": "难过",
+        "color": "无力",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.4,
+          "control": 0.3,
+          "depth": 0.5,
+          "force": 0.4
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "失望",
+        "voice": "难过",
+        "color": "轻声",
+        "nuance": {
+          "alarm": 0.084,
+          "hollow": 0.0,
+          "control": 0.2,
+          "depth": 0.6,
+          "force": 0.4
+        },
+        "acoustics": {
+          "seconds": 16.379,
+          "median_hz": 231.94,
+          "span_hz": 115.55,
+          "rms_db": -22.34,
+          "peak": 0.6891
+        }
+      }
+    ],
+    "邀请演绎（复测）": [
+      {
+        "mode": "text",
+        "group": "说反话",
+        "voice": "好奇",
+        "color": "反讽",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.5,
+          "force": 0.4
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "说反话",
+        "voice": "好奇",
+        "color": "反讽",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.8,
+          "depth": 0.45,
+          "force": 0.35
+        },
+        "acoustics": {
+          "seconds": 4.088,
+          "median_hz": 241.46,
+          "span_hz": 119.75,
+          "rms_db": -20.4,
+          "peak": 0.6202
+        }
+      },
+      {
+        "mode": "text",
+        "group": "郑重",
+        "voice": "平静",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.8,
+          "depth": 0.5,
+          "force": 0.83
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "郑重",
+        "voice": "平静",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.8,
+          "depth": 0.7
+        },
+        "acoustics": {
+          "seconds": 9.724,
+          "median_hz": 217.32,
+          "span_hz": 94.17,
+          "rms_db": -19.46,
+          "peak": 0.8223
+        }
+      },
+      {
+        "mode": "text",
+        "group": "轻微发怵",
+        "voice": "不安",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.174,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.3,
+          "force": 0.25
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "轻微发怵",
+        "voice": "不安",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.21,
+          "hollow": 0.0,
+          "control": 0.4,
+          "depth": 0.3,
+          "force": 0.25
+        },
+        "acoustics": {
+          "seconds": 1.106,
+          "median_hz": 257.32,
+          "span_hz": 93.08,
+          "rms_db": -19.16,
+          "peak": 0.5639
+        }
+      },
+      {
+        "mode": "text",
+        "group": "害怕",
+        "voice": "担心",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.294,
+          "hollow": 0.0,
+          "control": 0.55,
+          "depth": 0.5,
+          "force": 0.35
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "害怕",
+        "voice": "担心",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.252,
+          "hollow": 0.0,
+          "control": 0.8,
+          "depth": 0.35,
+          "force": 0.4
+        },
+        "acoustics": {
+          "seconds": 5.12,
+          "median_hz": 240.86,
+          "span_hz": 98.73,
+          "rms_db": -22.16,
+          "peak": 0.5546
+        }
+      },
+      {
+        "mode": "text",
+        "group": "惊恐",
+        "voice": "慌张",
+        "color": "惊惧",
+        "nuance": {
+          "alarm": 0.8,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.5,
+          "force": 0.8
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "惊恐",
+        "voice": "害怕",
+        "color": "颤声",
+        "nuance": {
+          "alarm": 0.75,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.5,
+          "force": 0.75
+        },
+        "acoustics": {
+          "seconds": 1.03,
+          "median_hz": 254.54,
+          "span_hz": 110.43,
+          "rms_db": -21.22,
+          "peak": 0.5531
+        }
+      },
+      {
+        "mode": "text",
+        "group": "无力",
+        "voice": "难过",
+        "color": "无力",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.3,
+          "control": 0.7,
+          "depth": 0.4,
+          "force": 0.3
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "无力",
+        "voice": "难过",
+        "color": "无力",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.25,
+          "control": 0.7,
+          "depth": 0.5,
+          "force": 0.25
+        },
+        "acoustics": {
+          "seconds": 3.595,
+          "median_hz": 233.86,
+          "span_hz": 165.49,
+          "rms_db": -20.26,
+          "peak": 0.6083
+        }
+      }
+    ],
+    "邀请演绎（交付）": [
+      {
+        "mode": "text",
+        "group": "说反话",
+        "voice": "好奇",
+        "color": "反讽",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.5,
+          "force": 0.5
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "说反话",
+        "voice": "欣喜",
+        "color": "反讽",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.6,
+          "depth": 0.5,
+          "force": 0.5
+        },
+        "acoustics": {
+          "seconds": 7.221,
+          "median_hz": 259.37,
+          "span_hz": 179.41,
+          "rms_db": -18.1,
+          "peak": 0.8727
+        }
+      },
+      {
+        "mode": "text",
+        "group": "郑重",
+        "voice": "平静",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.0,
+          "control": 0.8,
+          "depth": 0.5,
+          "force": 0.7
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "郑重",
+        "voice": "平静",
+        "color": "严肃",
+        "nuance": {
+          "alarm": 0.0,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.6,
+          "force": 0.7
+        },
+        "acoustics": {
+          "seconds": 6.329,
+          "median_hz": 233.7,
+          "span_hz": 71.97,
+          "rms_db": -19.99,
+          "peak": 0.7645
+        }
+      },
+      {
+        "mode": "text",
+        "group": "轻微发怵",
+        "voice": "不安",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.174,
+          "hollow": 0.0,
+          "control": 0.5,
+          "depth": 0.3,
+          "force": 0.25
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "轻微发怵",
+        "voice": "好奇",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.126,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.6,
+          "force": 0.25
+        },
+        "acoustics": {
+          "seconds": 1.021,
+          "median_hz": 252.74,
+          "span_hz": 124.61,
+          "rms_db": -17.71,
+          "peak": 0.7077
+        }
+      },
+      {
+        "mode": "text",
+        "group": "害怕",
+        "voice": "担心",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.294,
+          "hollow": 0.0,
+          "control": 0.55,
+          "depth": 0.5,
+          "force": 0.45
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "害怕",
+        "voice": "担心",
+        "color": "试探",
+        "nuance": {
+          "alarm": 0.126,
+          "hollow": 0.0,
+          "control": 0.6,
+          "depth": 0.4,
+          "force": 0.35
+        },
+        "acoustics": {
+          "seconds": 2.702,
+          "median_hz": 242.74,
+          "span_hz": 96.83,
+          "rms_db": -20.55,
+          "peak": 0.5369
+        }
+      },
+      {
+        "mode": "text",
+        "group": "惊恐",
+        "voice": "慌张",
+        "color": "惊惧",
+        "nuance": {
+          "alarm": 0.75,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.5,
+          "force": 0.75
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "惊恐",
+        "voice": "害怕",
+        "color": "颤声",
+        "nuance": {
+          "alarm": 0.85,
+          "hollow": 0.0,
+          "control": 0.7,
+          "depth": 0.3,
+          "force": 0.85
+        },
+        "acoustics": {
+          "seconds": 3.534,
+          "median_hz": 280.79,
+          "span_hz": 146.24,
+          "rms_db": -25.11,
+          "peak": 0.4239
+        }
+      },
+      {
+        "mode": "text",
+        "group": "无力",
+        "voice": "难过",
+        "color": "无力",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.45,
+          "control": 0.6,
+          "depth": 0.5,
+          "force": 0.45
+        },
+        "acoustics": null
+      },
+      {
+        "mode": "speech",
+        "group": "无力",
+        "voice": "难过",
+        "color": "无力",
+        "nuance": {
+          "alarm": 0.042,
+          "hollow": 0.35,
+          "control": 0.6,
+          "depth": 0.5,
+          "force": 0.35
+        },
+        "acoustics": {
+          "seconds": 1.325,
+          "median_hz": 229.51,
+          "span_hz": 89.78,
+          "rms_db": -22.91,
+          "peak": 0.4421
+        }
+      }
+    ]
+  },
+  "banter": {
+    "method": "强制通过随机抽样，其余筛选仍在",
+    "allowed": 6,
+    "light": 7,
+    "serious": 9,
+    "unexpected": 0
+  },
+  "liveStudy": {
+    "learn-finalA": [
+      {
+        "mode": "自主",
+        "status": "初次通过",
+        "topic": "Python · 时间换算",
+        "url": "https://docs.python.org/zh-cn/3/tutorial/introduction.html",
+        "feedback": "6 组输入都算对了。",
+        "answer": "m * 60 + s"
+      },
+      {
+        "mode": "查资料",
+        "status": "读过，待练习",
+        "topic": "月相变化的原因",
+        "url": "https://cloud.kepuchina.cn/h5/detail?id=7438593498351284224#1",
+        "feedback": "",
+        "answer": ""
+      },
+      {
+        "mode": "查资料",
+        "status": "读过，待练习",
+        "topic": "等高线疏密与坡度",
+        "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=280995",
+        "feedback": "",
+        "answer": ""
+      },
+      {
+        "mode": "练编程",
+        "status": "初次通过",
+        "topic": "Python · 分组与余数",
+        "url": "https://docs.python.org/zh-cn/3/tutorial/introduction.html",
+        "feedback": "8 组输入都算对了。",
+        "answer": "(n + 5) // 6"
+      },
+      {
+        "mode": "复习",
+        "status": "初次通过",
+        "topic": "月相变化的原因",
+        "url": "https://cloud.kepuchina.cn/h5/detail?id=7438593498351284224#1",
+        "feedback": "与原文相符。",
+        "answer": "公转"
+      }
+    ],
+    "learn-finalB": [
+      {
+        "mode": "自主",
+        "status": "读过，待练习",
+        "topic": "秒的计量与换算",
+        "url": "https://cloud.kepuchina.cn/newSearch/imgText?id=7421461077957066752#1",
+        "feedback": "",
+        "answer": ""
+      },
+      {
+        "mode": "查资料",
+        "status": "读过，待练习",
+        "topic": "月相变化的原因",
+        "url": "https://cloud.kepuchina.cn/h5/detail?id=7438593498351284224#1",
+        "feedback": "",
+        "answer": ""
+      },
+      {
+        "mode": "查资料",
+        "status": "读过，待练习",
+        "topic": "等高线疏密与坡度",
+        "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=280995",
+        "feedback": "",
+        "answer": ""
+      },
+      {
+        "mode": "练编程",
+        "status": "初次通过",
+        "topic": "Python · 时间换算",
+        "url": "https://docs.python.org/zh-cn/3/tutorial/introduction.html",
+        "feedback": "6 组输入都算对了。",
+        "answer": "m*60+s"
+      },
+      {
+        "mode": "复习",
+        "status": "初次通过",
+        "topic": "秒的计量与换算",
+        "url": "https://cloud.kepuchina.cn/newSearch/imgText?id=7421461077957066752#1",
+        "feedback": "与原文相符。",
+        "answer": "1000毫秒"
+      }
+    ]
+  },
+  "clockReplay": {
+    "day-late": {
+      "seed": 20261213,
+      "messages": 0,
+      "projects": 5,
+      "study": [
+        {
+          "phase": "studying",
+          "time": "07:04:00",
+          "error": "",
+          "result": "摘下了一段资料，等下次自测",
+          "total": 1,
+          "topic": "月相变化",
+          "status": "读过，待练习"
+        },
+        {
+          "phase": "studying",
+          "time": "10:19:16",
+          "error": "",
+          "result": "练习通过",
+          "total": 1,
+          "topic": "月相变化",
+          "status": "初次通过"
+        },
+        {
+          "phase": "studying",
+          "time": "13:02:04",
+          "error": "",
+          "result": "练习通过",
+          "total": 2,
+          "topic": "Python · 时间换算",
+          "status": "初次通过"
+        },
+        {
+          "phase": "studying",
+          "time": "16:15:10",
+          "error": "",
+          "result": "合上学习手记",
+          "total": 2
+        },
+        {
+          "phase": "studying",
+          "time": "19:22:56",
+          "error": "",
+          "result": "合上学习手记",
+          "total": 2
+        }
+      ],
+      "localVisits": 14,
+      "phoneReads": 95
+    },
+    "day-late2": {
+      "seed": 2406,
+      "messages": 0,
+      "projects": 5,
+      "study": [
+        {
+          "phase": "studying",
+          "time": "07:04:00",
+          "error": "",
+          "result": "摘下了一段资料，等下次自测",
+          "total": 1,
+          "topic": "月相变化",
+          "status": "读过，待练习"
+        },
+        {
+          "phase": "studying",
+          "time": "10:25:38",
+          "error": "",
+          "result": "练习通过",
+          "total": 1,
+          "topic": "月相变化",
+          "status": "初次通过"
+        },
+        {
+          "phase": "studying",
+          "time": "13:47:44",
+          "error": "",
+          "result": "练习通过",
+          "total": 2,
+          "topic": "Python · 时间换算",
+          "status": "初次通过"
+        },
+        {
+          "phase": "studying",
+          "time": "16:37:52",
+          "error": "",
+          "result": "合上学习手记",
+          "total": 2
+        },
+        {
+          "phase": "studying",
+          "time": "19:46:22",
+          "error": "",
+          "result": "合上学习手记",
+          "total": 2
+        }
+      ],
+      "localVisits": 14,
+      "phoneReads": 95
+    }
+  },
+  "voiceBrowser": [
+    {
+      "scene": "说反话",
+      "ack": "done",
+      "color": "反讽",
+      "force": 0.5,
+      "seconds": 6.43,
+      "match": true
+    },
+    {
+      "scene": "郑重",
+      "ack": "done",
+      "color": "严肃",
+      "force": 0.6,
+      "seconds": 11.89,
+      "match": true
+    },
+    {
+      "scene": "惊恐",
+      "ack": "done",
+      "color": "惊惧",
+      "force": 0.5,
+      "seconds": 3.27,
+      "match": true
+    }
+  ],
+  "repeatReview": {
+    "final-drafts": {
+      "before": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 12,
+        "forms": {
+          "接住": 2,
+          "别指望": 2,
+          "认词": 2,
+          "对举": 2,
+          "交换": 3,
+          "倒好": 1
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 18
+      },
+      "after": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 1,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 1,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 2,
+        "alternatives": 0,
+        "length": 20
+      },
+      "edits": {
+        "已采用": 13
+      },
+      "errors": 0
+    },
+    "label1": {
+      "before": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 12,
+        "forms": {
+          "接住": 2,
+          "别指望": 2,
+          "认词": 2,
+          "对举": 2,
+          "交换": 3,
+          "倒好": 1
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 18
+      },
+      "after": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 20
+      },
+      "edits": {
+        "已采用": 13
+      },
+      "errors": 0
+    },
+    "label2": {
+      "before": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 12,
+        "forms": {
+          "接住": 2,
+          "别指望": 2,
+          "认词": 2,
+          "对举": 2,
+          "交换": 3,
+          "倒好": 1
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 18
+      },
+      "after": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 18
+      },
+      "edits": {
+        "已采用": 13
+      },
+      "errors": 0
+    },
+    "label3": {
+      "before": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 12,
+        "forms": {
+          "接住": 2,
+          "别指望": 2,
+          "认词": 2,
+          "对举": 2,
+          "交换": 3,
+          "倒好": 1
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 18
+      },
+      "after": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 20
+      },
+      "edits": {
+        "已采用": 13
+      },
+      "errors": 0
+    },
+    "final-short": {
+      "scenarios": 24,
+      "all": {
+        "turns": 101,
+        "spoken": 92,
+        "silent": 9,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 3,
+        "quoted": 8,
+        "questions": 59,
+        "alternatives": 12,
+        "length": 34.5
+      },
+      "replies": {
+        "turns": 68,
+        "spoken": 65,
+        "silent": 3,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 1,
+        "quoted": 1,
+        "questions": 47,
+        "alternatives": 10,
+        "length": 32
+      },
+      "proactive": {
+        "turns": 33,
+        "spoken": 27,
+        "silent": 6,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 2,
+        "quoted": 7,
+        "questions": 12,
+        "alternatives": 2,
+        "length": 43
+      },
+      "reentered": 18,
+      "edits": {
+        "已采用": 7
+      },
+      "sources": {
+        "model": 60,
+        "contact": 3,
+        "clarify": 3,
+        "gesture": 9,
+        "attitude": 2,
+        "gap": 5,
+        "checkin": 12,
+        "pursuit": 6,
+        "revisit": 1
+      },
+      "interruptions": [],
+      "errors": 0
+    },
+    "word-neighbours": {
+      "before": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 12,
+        "forms": {
+          "接住": 2,
+          "别指望": 2,
+          "认词": 2,
+          "对举": 2,
+          "交换": 3,
+          "倒好": 1
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 18
+      },
+      "after": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 21
+      },
+      "edits": {
+        "已采用": 13
+      },
+      "errors": 0
+    },
+    "spoken-last": {
+      "before": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 12,
+        "forms": {
+          "接住": 2,
+          "别指望": 2,
+          "认词": 2,
+          "对举": 2,
+          "交换": 3,
+          "倒好": 1
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 18
+      },
+      "after": {
+        "turns": 13,
+        "spoken": 13,
+        "silent": 0,
+        "matches": 0,
+        "forms": {
+          "接住": 0,
+          "别指望": 0,
+          "认词": 0,
+          "对举": 0,
+          "交换": 0,
+          "倒好": 0
+        },
+        "pause": 0,
+        "quoted": 0,
+        "questions": 1,
+        "alternatives": 0,
+        "length": 21
+      },
+      "edits": {
+        "已采用": 13
+      },
+      "errors": 0
+    }
+  }
+}

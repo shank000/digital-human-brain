@@ -1,0 +1,19 @@
+{
+  "name": "linxi-deepseek-runtime",
+  "version": "0.3.0-rc.2",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.3.0-rc.2",
+    "dsh-chain-shared": "https://codeload.github.com/canglight/dsh-chain/tar.gz/7d1244057b8f2da4de71fd7bad6a7e41cb7b0f65",
+    "dsh-emotion-engine": "https://codeload.github.com/OrdinaryTu/dsh-emotion-engine/tar.gz/23794aa9e099036bce8137c4d6dbb7cd1b17b1c2",
+    "dsh-memory-evolve": "0.1.0",
+    "dsh-memory-persona-affect": "2.0.6",
+    "dsh-plugin-memory": "0.22.2",
+    "dsh-remember": "0.3.2",
+    "dsh-rsi": "https://codeload.github.com/wakeupnotfound/dsh-rsi/tar.gz/983e5c8f367e6d04cc431b495250c69076bf095e",
+    "dsh-world": "0.8.11"
+  },
+  "optionalDependencies": {
+    "node-win-x64": "24.22.3"
+  }
+}

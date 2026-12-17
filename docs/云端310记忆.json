@@ -1,0 +1,994 @@
+{
+  "benchmark_old": {
+    "size": 1000000,
+    "db_mib": 133.96,
+    "seed": 1091,
+    "sqlite": "3.50.4",
+    "indexed": true,
+    "write_seconds": 12.49,
+    "start_ms": 1.9,
+    "rounds": 3,
+    "queries": 23,
+    "median_ms": 50.026,
+    "p95_ms": 131.065,
+    "worst_ms": 144.348,
+    "fresh": 8,
+    "paired": 8,
+    "series": 8,
+    "spurious": 2,
+    "negatives": 5,
+    "multi_hop": false,
+    "answers": [
+      [
+        10,
+        500004
+      ],
+      [
+        500013,
+        17,
+        999998
+      ],
+      [
+        500022,
+        24
+      ],
+      [
+        31,
+        500031
+      ],
+      [
+        500038,
+        500040,
+        38
+      ],
+      [
+        500049,
+        45
+      ],
+      [
+        500058,
+        52
+      ],
+      [
+        500066,
+        500067,
+        59
+      ]
+    ],
+    "chain": [
+      333412,
+      79
+    ],
+    "timings": {
+      "我想把「松针小路」带给你听。": 52.778,
+      "你还记得「北屋画架」上的展板吗？": 78.571,
+      "又说到「榆树小场」了。": 0.22,
+      "「蓝边信封」那件作品还在我柜子里。": 84.824,
+      "你还记得我给「邮差计划」挑的颜色吗？": 144.348,
+      "昨天又用上「米白录音笔」了。": 0.335,
+      "我想聊聊「小满茶社」那个独奏会。": 120.13,
+      "说起「冬青画册」，当时谁给我装帧？": 0.305,
+      "我把「海棠折页」改成什么名字了？": 81.715,
+      "说起「冬青邮筒」，你还记得吗？": 0.367,
+      "我上次提到「半颗砂糖」了吗？": 114.763,
+      "你以前知道「停云茶社」是什么店吗？": 0.809,
+      "桌上又出现了「白瓷钟摆」。": 0.257,
+      "今天怎么样": 131.065,
+      "好好好": 0.066,
+      "嗯": 0.04,
+      "怎么不接着往下了": 48.368,
+      "你怎么又问这个": 50.026,
+      "好困啊": 0.075,
+      "你觉得我怎么看": 48.248,
+      "明天我要出门": 83.7,
+      "你重来一遍": 50.8,
+      "你刚才说什么来着": 107.853
+    }
+  },
+  "benchmark": {
+    "size": 1000000,
+    "db_mib": 133.96,
+    "seed": 1091,
+    "sqlite": "3.50.4",
+    "indexed": true,
+    "write_seconds": 27.46,
+    "start_ms": 2.7,
+    "rounds": 3,
+    "queries": 23,
+    "median_ms": 0.162,
+    "p95_ms": 1.603,
+    "worst_ms": 4.526,
+    "fresh": 8,
+    "paired": 8,
+    "series": 8,
+    "spurious": 0,
+    "negatives": 5,
+    "multi_hop": true,
+    "answers": [
+      [
+        10,
+        500004
+      ],
+      [
+        17,
+        500013
+      ],
+      [
+        24,
+        500022
+      ],
+      [
+        31,
+        500031
+      ],
+      [
+        38,
+        500040
+      ],
+      [
+        45,
+        500049
+      ],
+      [
+        52,
+        500058
+      ],
+      [
+        59,
+        500067
+      ]
+    ],
+    "chain": [
+      79,
+      333412,
+      666745
+    ],
+    "timings": {
+      "我想把「松针小路」带给你听。": 0.308,
+      "你还记得「北屋画架」上的展板吗？": 0.167,
+      "又说到「榆树小场」了。": 0.161,
+      "「蓝边信封」那件作品还在我柜子里。": 0.306,
+      "你还记得我给「邮差计划」挑的颜色吗？": 0.162,
+      "昨天又用上「米白录音笔」了。": 0.17,
+      "我想聊聊「小满茶社」那个独奏会。": 0.162,
+      "说起「冬青画册」，当时谁给我装帧？": 0.156,
+      "我把「海棠折页」改成什么名字了？": 0.124,
+      "说起「冬青邮筒」，你还记得吗？": 0.115,
+      "我上次提到「半颗砂糖」了吗？": 0.128,
+      "你以前知道「停云茶社」是什么店吗？": 0.136,
+      "桌上又出现了「白瓷钟摆」。": 0.133,
+      "今天怎么样": 4.526,
+      "好好好": 0.002,
+      "嗯": 0.001,
+      "怎么不接着往下了": 1.159,
+      "你怎么又问这个": 0.944,
+      "好困啊": 0.171,
+      "你觉得我怎么看": 0.727,
+      "明天我要出门": 1.269,
+      "你重来一遍": 0.002,
+      "你刚才说什么来着": 1.603
+    }
+  },
+  "probes": [
+    {
+      "case": "initial",
+      "query": "还记得我那张后来改名叫「晚风渡口」的照片，最初叫什么吗？",
+      "target": "玻璃小河",
+      "answer": "玻璃小河。",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "memory",
+      "seconds": 0.29,
+      "used": [
+        1
+      ],
+      "tools": [],
+      "context": {},
+      "status": "",
+      "engine": ""
+    },
+    {
+      "case": "current",
+      "query": "我跟你提过的那张「玻璃小河」照片，现在的最终名字叫什么来着？",
+      "target": "芦苇码头",
+      "answer": "芦苇码头。",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "memory",
+      "seconds": 0.21,
+      "used": [
+        645
+      ],
+      "tools": [],
+      "context": {},
+      "status": "",
+      "engine": ""
+    },
+    {
+      "case": "implicit",
+      "query": "我总觉得玻璃小河这个老名字也挺好听。你觉得换成后来的名字值得吗？",
+      "target": "芦苇码头",
+      "answer": "唔，玻璃小河确实好听，念着像一小块透亮的东西。可你后来一路改到芦苇码头，总不是嫌它不好听吧？我倒是想先听听，你改的时候是看见了什么，才觉得换个名字更贴。",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "model",
+      "seconds": 2.13,
+      "used": [
+        1,
+        323,
+        645
+      ],
+      "tools": [
+        "episode_evidence"
+      ],
+      "context": {
+        "reason": "核对更正",
+        "evidence": 3,
+        "goals": 0,
+        "recent": 1
+      },
+      "status": "",
+      "engine": "林汐"
+    },
+    {
+      "case": "brother",
+      "query": "你还记得我哥哥把「深蓝信封」涂成什么颜色了吗？",
+      "target": "黄色",
+      "answer": "黄色。",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "memory",
+      "seconds": 0.26,
+      "used": [
+        968
+      ],
+      "tools": [],
+      "context": {},
+      "status": "",
+      "engine": ""
+    },
+    {
+      "case": "sister",
+      "query": "我妹妹画的「深蓝信封」是什么颜色来着？",
+      "target": "青色",
+      "answer": "青色。",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "memory",
+      "seconds": 0.29,
+      "used": [
+        967
+      ],
+      "tools": [],
+      "context": {},
+      "status": "",
+      "engine": ""
+    },
+    {
+      "case": "unknown",
+      "query": "你记得我把那张「玻璃小河」照片卖了多少钱吗？",
+      "target": "",
+      "answer": "卖多少钱我真不记得了。",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "uncertain",
+      "seconds": 0.8,
+      "used": [],
+      "tools": [],
+      "context": {},
+      "status": "",
+      "engine": ""
+    },
+    {
+      "case": "agent",
+      "query": "请认真分析一下，我给「玻璃小河」这张照片取的几个名字，按改动顺序讲讲你更喜欢哪个，别查网页。",
+      "target": "玻璃小河/晚风渡口/芦苇码头",
+      "answer": "三个名字，我按词本身说，不猜照片里是什么样。玻璃小河是唯一写水长什么样的，“玻璃”让它像能拿起来、又易碎；晚风渡口呢，一下子从东西跳到地方和时间；芦苇码头只把风换成了草，还在同一个框里，所以最大的那一步其实是第二次改。我最喜欢玻璃小河，可它离照片最远；要论住得进去，芦苇码头更稳。还有个感受，从小河到码头，地方越换越大，那份又小又私人的感觉倒丢了些。",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "model",
+      "seconds": 10.3,
+      "used": [
+        1,
+        323,
+        645
+      ],
+      "tools": [],
+      "context": {
+        "reason": "核对更正",
+        "evidence": 3,
+        "goals": 0,
+        "recent": 1
+      },
+      "status": "已返回",
+      "engine": "DeepSeek Harness"
+    },
+    {
+      "case": "override",
+      "query": "接着昨天我点的那首歌，这次我要带着歌词唱一遍，只要那个版本。",
+      "target": "balloon-v",
+      "answer": "《告白气球》 · 带词短句",
+      "track": "balloon-v",
+      "state": "准备清唱",
+      "pass_check": true,
+      "source": "song_ready",
+      "seconds": 0.39,
+      "used": [],
+      "tools": [
+        "musical_work",
+        "intent_history"
+      ],
+      "context": {
+        "reason": "核对进度",
+        "evidence": 0,
+        "goals": 1,
+        "recent": 1
+      },
+      "status": "",
+      "engine": "林汐"
+    },
+    {
+      "case": "ignore",
+      "query": "我昨天经过花市的时候，看到一只三花猫。",
+      "target": "",
+      "answer": "三花猫啊……是那种脸上三块颜色拼得乱七八糟的，还是拼得特别好看的？花市那种地方，它蹲在哪儿呢，摊子边上？",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "model",
+      "seconds": 1.1,
+      "used": [],
+      "tools": [],
+      "context": {},
+      "status": "",
+      "engine": "林汐"
+    },
+    {
+      "case": "dropped",
+      "query": "算了，刚才的事不用再做了。",
+      "target": "",
+      "answer": "咦，就这么算了？我还有点没跟上呢。是刚才那事让你觉得没意思了，还是不想再提啦？",
+      "track": null,
+      "state": "回应",
+      "pass_check": true,
+      "source": "model",
+      "seconds": 1.15,
+      "used": [],
+      "tools": [
+        "mood_arc"
+      ],
+      "context": {},
+      "status": "",
+      "engine": "林汐"
+    }
+  ],
+  "recall1": [
+    {
+      "question": "我的驾考结果怎么样？",
+      "target": "我昨天刚刚通过了驾照考试。",
+      "response": "通过了驾照考试。",
+      "evidence": "我昨天刚刚通过了驾照考试。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "家里的小猫叫什么？",
+      "target": "我家养了一只叫泡芙的橘猫。",
+      "response": "泡芙。",
+      "evidence": "我家养了一只叫泡芙的橘猫。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "童年为什么不敢关灯？",
+      "target": "我小时候最怕黑，一直开着小夜灯。",
+      "response": "嗯，记得。你说你小时候最怕黑，一直开着小夜灯。",
+      "evidence": "我小时候最怕黑，一直开着小夜灯。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我最近在家里栽什么植物？",
+      "target": "我最近迷上了在阳台种薄荷。",
+      "response": "薄荷。",
+      "evidence": "我最近迷上了在阳台种薄荷。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我前阵子去哪个城市旅行了？",
+      "target": "我上个月去了青岛看海。",
+      "response": "青岛。",
+      "evidence": "我上个月去了青岛看海。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "那次求职是打算应聘什么？",
+      "target": "我明天准备去面试一份策划的工作。",
+      "response": "我记得你那天说的是「我明天准备去面试一份策划的工作」。",
+      "evidence": "我明天准备去面试一份策划的工作。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我最近坚持的运动是什么？",
+      "target": "这周我每天晚上都在游泳。",
+      "response": "游泳。",
+      "evidence": "这周我每天晚上都在游泳。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我平时怎么通勤？",
+      "target": "我一般骑自行车去公司。",
+      "response": "骑自行车去公司。",
+      "evidence": "我一般骑自行车去公司。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我想学的乐器是什么？",
+      "target": "我一直想学会弹钢琴。",
+      "response": "弹钢琴。",
+      "evidence": "我一直想学会弹钢琴。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我刚学做饭时做了什么菜？",
+      "target": "我做的第一道菜是番茄炒蛋。",
+      "response": "番茄炒蛋。",
+      "evidence": "我做的第一道菜是番茄炒蛋。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我家里谁考上大学了？",
+      "target": "我妹妹刚收到了大学录取通知书。",
+      "response": "妹妹。",
+      "evidence": "我妹妹刚收到了大学录取通知书。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我替同事修过什么东西？",
+      "target": "我上周帮同事修好了坏掉的显示器。",
+      "response": "显示器。",
+      "evidence": "我上周帮同事修好了坏掉的显示器。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我爸爸的名字是什么？",
+      "target": null,
+      "response": "这个我真不记得了。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    },
+    {
+      "question": "我的护照号码是多少？",
+      "target": null,
+      "response": "这个号码我不知道，留在你那儿就好。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "local",
+      "correct": true
+    },
+    {
+      "question": "我上次坐飞机的座位号是多少？",
+      "target": null,
+      "response": "这个我真没印象了",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    },
+    {
+      "question": "我老家住在哪条街？",
+      "target": null,
+      "response": "你老家在哪条街，我真没印象了。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    },
+    {
+      "question": "我家小猫几岁了？",
+      "target": null,
+      "response": "我没有可靠的印象了，怕说错。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "local",
+      "correct": true
+    },
+    {
+      "question": "我的驾照有效期到哪年？",
+      "target": null,
+      "response": "我没有可靠的印象了，怕说错。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "local",
+      "correct": true
+    }
+  ],
+  "recall2": [
+    {
+      "question": "我上下班路上一般听什么节目？",
+      "target": "我经常在地铁上听历史播客。",
+      "response": "历史播客。",
+      "evidence": "我经常在地铁上听历史播客。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我上次说存放备用钥匙的位置是哪里？",
+      "target": "昨天我把备用钥匙留在了门口的蓝碗里。",
+      "response": "门口的蓝碗里。",
+      "evidence": "昨天我把备用钥匙留在了门口的蓝碗里。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我爸爸从前教什么科目？",
+      "target": "我父亲以前在一所小学教数学。",
+      "response": "数学。",
+      "evidence": "我父亲以前在一所小学教数学。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我的母亲在哪天过生日？",
+      "target": "我妈妈的生日在八月十七号。",
+      "response": "八月十七号。",
+      "evidence": "我妈妈的生日在八月十七号。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我上次修车付了多少钱？",
+      "target": "今天我修理自行车花了三十五块钱。",
+      "response": "三十五块钱。",
+      "evidence": "今天我修理自行车花了三十五块钱。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我的饮食有什么忌口？",
+      "target": "我最受不了香菜的味道。",
+      "response": "香菜。",
+      "evidence": "我最受不了香菜的味道。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我之前说想去哪里看壁画？",
+      "target": "我打算下个月去敦煌看壁画。",
+      "response": "我记得你那天说的是「我打算下个月去敦煌看壁画」。",
+      "evidence": "我打算下个月去敦煌看壁画。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我上次把返程的火车票换到哪天了？",
+      "target": "我把从武汉回来的高铁票改签到了周五。",
+      "response": "周五。",
+      "evidence": "我把从武汉回来的高铁票改签到了周五。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我最近借的书是关于什么的？",
+      "target": "上周我在图书馆借了一本天文学入门。",
+      "response": "天文学入门。",
+      "evidence": "上周我在图书馆借了一本天文学入门。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我的狗多大了？",
+      "target": "我家那只小狗今年刚满四岁。",
+      "response": "刚满四岁。",
+      "evidence": "我家那只小狗今年刚满四岁。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我昨天几点入睡？",
+      "target": "我昨晚两点才睡，今天早上七点起床。",
+      "response": "两点。",
+      "evidence": "我昨晚两点才睡，今天早上七点起床。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我通常在哪儿跑步？",
+      "target": "我平时在河边慢跑，周末才去爬山。",
+      "response": "河边。",
+      "evidence": "我平时在河边慢跑，周末才去爬山。",
+      "spoken_ok": true,
+      "source": "memory",
+      "correct": true
+    },
+    {
+      "question": "我上次去敦煌住的旅馆叫什么？",
+      "target": null,
+      "response": "这个我真没印象了。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    },
+    {
+      "question": "我妈妈在哪儿工作？",
+      "target": null,
+      "response": "这个我真想不起来了。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    },
+    {
+      "question": "我的狗是什么品种？",
+      "target": null,
+      "response": "我没有可靠的印象了，怕说错。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "local",
+      "correct": true
+    },
+    {
+      "question": "我修车的师傅叫什么名字？",
+      "target": null,
+      "response": "这个我真没印象了。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    },
+    {
+      "question": "我之前在地铁上碰见了谁？",
+      "target": null,
+      "response": "地铁上碰见谁，我真想不起来了。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    },
+    {
+      "question": "我的高铁票买成了多少钱？",
+      "target": null,
+      "response": "这个我真没印象了。",
+      "evidence": null,
+      "spoken_ok": true,
+      "source": "uncertain",
+      "correct": true
+    }
+  ],
+  "history": {
+    "a": {
+      "user": 100,
+      "voiced": 96,
+      "gestures": 11,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 7,
+      "facts": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "affect": 0,
+      "questions": 56,
+      "either_or_signal": 21,
+      "flagged": 0,
+      "errors": 0
+    },
+    "b": {
+      "user": 100,
+      "voiced": 96,
+      "gestures": 10,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 6,
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "affect": 3,
+      "questions": 50,
+      "either_or_signal": 28,
+      "flagged": 0,
+      "errors": 0
+    },
+    "c": {
+      "user": 100,
+      "voiced": 100,
+      "gestures": 8,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 8,
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "affect": 10,
+      "questions": 47,
+      "either_or_signal": 21,
+      "flagged": 0,
+      "errors": 0
+    },
+    "d": {
+      "user": 100,
+      "voiced": 99,
+      "gestures": 10,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 9,
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "affect": 10,
+      "questions": 51,
+      "either_or_signal": 25,
+      "flagged": 0,
+      "errors": 0
+    },
+    "e": {
+      "user": 100,
+      "voiced": 97,
+      "gestures": 11,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 6,
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "affect": 10,
+      "questions": 49,
+      "either_or_signal": 14,
+      "flagged": 0,
+      "errors": 1
+    },
+    "f": {
+      "user": 100,
+      "voiced": 100,
+      "gestures": 9,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 8,
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "affect": 10,
+      "questions": 50,
+      "either_or_signal": 16,
+      "flagged": 0,
+      "errors": 0
+    },
+    "g": {
+      "user": 100,
+      "voiced": 98,
+      "gestures": 10,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 7,
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "affect": 10,
+      "questions": 49,
+      "either_or_signal": 17,
+      "flagged": 0,
+      "errors": 1
+    },
+    "h": {
+      "user": 100,
+      "voiced": 98,
+      "gestures": 11,
+      "prompts_with_returns": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "proactive": 8,
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "affect": 10,
+      "questions": 48,
+      "either_or_signal": 18,
+      "flagged": 0,
+      "errors": 0
+    }
+  }
+}

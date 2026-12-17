@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "林汐 · 与你同在",
+  "short_name": "林汐",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "zh-CN",
+  "background_color": "#101a1c",
+  "theme_color": "#101a1c",
+  "icons": [
+    {"src": "/assets/app-192.png", "type": "image/png", "sizes": "192x192"},
+    {"src": "/assets/app-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable"}
+  ]
+}

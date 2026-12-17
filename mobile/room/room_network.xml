@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- The generated, per-PC public certificate is never added to Android's trust store. -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors><certificates src="@raw/room_ca" /></trust-anchors>
+    </base-config>
+</network-security-config>

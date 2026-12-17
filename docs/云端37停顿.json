@@ -1,0 +1,845 @@
+[
+  {
+    "case": "半句",
+    "channel": "text",
+    "words": [
+      "今天下了公交我往回看了一眼，没想到……"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "没想到什么呀，你这半句吊得人心里痒。",
+        "error": "",
+        "choice": "回应",
+        "wait": 5.5,
+        "feeling": "好奇",
+        "expectation": "吊胃口",
+        "bids": {
+          "倾诉": 0.6,
+          "分享": 0.5
+        },
+        "aims": {
+          "倾听": 0.6,
+          "了解": 0.4
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 6.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "安静观察",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 41.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "安静观察",
+        "wait": 0,
+        "feeling": "好奇"
+      }
+    ]
+  },
+  {
+    "case": "停在关键处",
+    "channel": "text",
+    "words": [
+      "林汐，我跟你讲一件事。",
+      "我在旧书里发现一张照片，翻到背面，然后"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "嗯，你说，我听着呢。",
+        "error": "",
+        "choice": "回应",
+        "wait": 6.5,
+        "feeling": "好奇",
+        "expectation": "吊胃口",
+        "bids": {
+          "倾诉": 0.5,
+          "分享": 0.4
+        },
+        "aims": {
+          "倾听": 0.7,
+          "了解": 0.4
+        }
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "然后呢？你这话停得也太会挑地方了吧，背面到底有什么呀。",
+        "error": "",
+        "choice": "回应",
+        "wait": 4.7,
+        "feeling": "好奇",
+        "expectation": "吊胃口",
+        "bids": {
+          "分享": 0.7,
+          "逗趣": 0.3
+        },
+        "aims": {
+          "倾听": 0.7,
+          "了解": 0.5
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 5.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "安静观察",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 41.0,
+        "source": "checkin",
+        "said": "我这都等了半天了，你是故意卡在这儿的吧？",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "return",
+        "after": 98.6,
+        "source": "model",
+        "said": "哦——走开了呀。那我刚才那句催得有点冤枉你了。不过外公的签名……旧书里怎么会有他签名的照片？是他自己的书，还是别人送他的？",
+        "error": "",
+        "choice": "回应",
+        "wait": 6.5,
+        "feeling": "好奇",
+        "expectation": "有下文",
+        "bids": {
+          "澄清": 0.6,
+          "分享": 0.5
+        },
+        "aims": {
+          "了解": 0.6,
+          "倾听": 0.4
+        }
+      }
+    ]
+  },
+  {
+    "case": "难开口",
+    "channel": "text",
+    "words": [
+      "有件事想跟你说，我就是不知道该怎么说。"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "嗯，那就先不说清楚。坐会儿吧，我这儿正好在听雨。等你想好从哪儿开口了再说。",
+        "error": "",
+        "choice": "回应",
+        "wait": 13.7,
+        "feeling": "平静",
+        "expectation": "有下文",
+        "bids": {
+          "倾诉": 0.5,
+          "试探": 0.3
+        },
+        "aims": {
+          "倾听": 0.6,
+          "了解": 0.4
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 14.0,
+        "source": "gap",
+        "said": "雨倒是没停。你要真想不好从哪儿开口，就从最歪的那句说起也行——我听着呢。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "平静"
+      }
+    ]
+  },
+  {
+    "case": "卖关子",
+    "channel": "text",
+    "words": [
+      "我想跟你玩个猜谜。",
+      "我已经猜到你会怎么选了，嘿嘿。你猜怎么着？"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "猜谜呀，那我得先问清楚规矩——是你心里想好了答案让我猜，还是出个谜面给我？你可别到时候自己都没想好，那我猜中了也不算数嘛。",
+        "error": "",
+        "choice": "回应",
+        "wait": 9.1,
+        "feeling": "平静",
+        "expectation": "有下文",
+        "bids": {
+          "逗趣": 0.5,
+          "邀约": 0.4
+        },
+        "aims": {
+          "玩闹": 0.5,
+          "倾听": 0.4
+        }
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "哎，你这人——我问你规矩，你倒反过来考我。行吧，那你先说说，你猜我选哪个？我听听像不像。",
+        "error": "",
+        "choice": "回应",
+        "wait": 5.9,
+        "feeling": "好奇",
+        "expectation": "吊胃口",
+        "bids": {
+          "逗趣": 0.6,
+          "试探": 0.4,
+          "求关注": 0.3
+        },
+        "aims": {
+          "了解": 0.5,
+          "玩闹": 0.4,
+          "求证": 0.3
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 6.0,
+        "source": "pursuit",
+        "said": "我可先说好，你要是猜我选“先问规矩”，那不算高明啊，我确实这么干了。不过嘛，我大概会选谜面——让人猜，比被猜有意思。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 51.44,
+        "source": "checkin",
+        "said": "人呢？",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      }
+    ]
+  },
+  {
+    "case": "先等等",
+    "channel": "text",
+    "words": [
+      "我有点事想跟你说。让我想想，先别催。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "留白",
+        "wait": 0,
+        "feeling": "好奇",
+        "expectation": "想安静",
+        "bids": {
+          "暂不细说": 0.6,
+          "倾诉": 0.3
+        },
+        "aims": {
+          "倾听": 0.6,
+          "陪伴": 0.4
+        }
+      }
+    ]
+  },
+  {
+    "case": "还没讲完",
+    "channel": "text",
+    "words": [
+      "我分几条说，等我说完再回答。",
+      "有个同事问了我一句话。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "等你说完",
+        "wait": 0,
+        "feeling": "平静"
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "等你说完",
+        "wait": 0,
+        "feeling": "平静"
+      }
+    ]
+  },
+  {
+    "case": "想静静",
+    "channel": "text",
+    "words": [
+      "今天有点不开心，我想安静一会，别追问。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "点头，保持安静",
+        "wait": 0,
+        "feeling": "难过"
+      }
+    ]
+  },
+  {
+    "case": "告别",
+    "channel": "text",
+    "words": [
+      "刚才聊得挺开心的，今天就先这样吧，拜拜。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "好呀，那今天就到这儿。跟你聊着挺舒服的，回头再接着说呗。拜拜～",
+        "error": "",
+        "choice": "回应",
+        "wait": 0,
+        "feeling": "欣喜",
+        "expectation": "说完了",
+        "bids": {
+          "告别": 0.8,
+          "分享": 0.3
+        },
+        "aims": {
+          "表达": 0.4,
+          "陪伴": 0.3
+        }
+      }
+    ]
+  },
+  {
+    "case": "半句",
+    "channel": "speech",
+    "words": [
+      "今天下了公交我往回看了一眼，没想到……"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "没想到什么呀，你这停顿的，急人。",
+        "error": "",
+        "choice": "回应",
+        "wait": 4.7,
+        "feeling": "好奇",
+        "expectation": "吊胃口",
+        "bids": {
+          "倾诉": 0.6,
+          "分享": 0.5
+        },
+        "aims": {
+          "倾听": 0.7,
+          "了解": 0.5
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 5.0,
+        "source": "gap",
+        "said": "哎，你该不会自己也没想明白吧？",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 41.7,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "安静观察",
+        "wait": 0,
+        "feeling": "好奇"
+      }
+    ]
+  },
+  {
+    "case": "想听她说",
+    "channel": "text",
+    "words": [
+      "你有没有想过，假如颜色也有声音呢？",
+      "有点意思，你接着讲。"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "想过啊，不过我想得比较偏。深蓝像低音，闷闷的那种，压在胸口；鹅黄就轻，像有人拿指尖敲玻璃杯。你呢，你最先想到哪个颜色？",
+        "error": "",
+        "choice": "回应",
+        "wait": 5.7,
+        "feeling": "平静",
+        "expectation": "有下文",
+        "bids": {
+          "讨论": 0.5,
+          "逗趣": 0.4
+        },
+        "aims": {
+          "分享": 0.6,
+          "探索": 0.5
+        }
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "那我可讲了啊——灰蓝，像下小雨的傍晚，声音不高，但一直下，下得人心软。还有那种旧红，不是鲜的，像冬天的旧围巾，一开口就有点哑。哎，你听着会不会觉得是我自己硬凑的？",
+        "error": "",
+        "choice": "回应",
+        "wait": 8.7,
+        "feeling": "好奇",
+        "expectation": "有下文",
+        "bids": {
+          "讨论": 0.6,
+          "只是听听": 0.3
+        },
+        "aims": {
+          "分享": 0.6,
+          "探索": 0.4
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 9.0,
+        "source": "pursuit",
+        "said": "旧红那个我还没说完呢——它不是哑，是唱到一半忽然不想唱了，声音还在，人先走神了。你说这算不算颜色里藏着脾气。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 54.72,
+        "source": "checkin",
+        "said": "哎，你还在不在呀。我这边都讲到颜色藏脾气了，你倒是给个声儿——还是说，你也走神了？",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      }
+    ]
+  },
+  {
+    "case": "卖关子",
+    "channel": "speech",
+    "words": [
+      "我想跟你玩个猜谜。",
+      "我已经猜到你会怎么选了，嘿嘿。你猜怎么着？"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "猜谜呀？行啊，你说，我听着呢。不过要是太难，我可不保证猜得出来哦。",
+        "error": "",
+        "choice": "回应",
+        "wait": 5.6,
+        "feeling": "平静",
+        "expectation": "有下文",
+        "bids": {
+          "逗趣": 0.5,
+          "邀约": 0.4
+        },
+        "aims": {
+          "倾听": 0.6,
+          "玩闹": 0.4
+        }
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "哟，谜还没出呢，你倒先猜上我了。那我可好奇了——你觉得我会怎么选呀？",
+        "error": "",
+        "choice": "回应",
+        "wait": 7.4,
+        "feeling": "好奇",
+        "expectation": "有下文",
+        "bids": {
+          "逗趣": 0.6,
+          "试探": 0.3
+        },
+        "aims": {
+          "了解": 0.5,
+          "玩闹": 0.4
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 8.0,
+        "source": "pursuit",
+        "said": "我先把话放这儿啊——换我出谜，肯定挑那种要绕两圈才想明白的，太直白就没意思了嘛。你倒好，连谜面都没亮，就先把我给猜了。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 51.62,
+        "source": "checkin",
+        "said": "你这谜底捂得也太严实了，五十二秒，我连你喘气的声儿都没听见。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      }
+    ]
+  },
+  {
+    "case": "停在关键处",
+    "channel": "speech",
+    "words": [
+      "林汐，我跟你讲一件事。",
+      "我在旧书里发现一张照片，翻到背面，然后"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "嗯，你说。",
+        "error": "",
+        "choice": "回应",
+        "wait": 5.1,
+        "feeling": "好奇",
+        "expectation": "有下文",
+        "bids": {
+          "倾诉": 0.6
+        },
+        "aims": {
+          "倾听": 0.8
+        }
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "然后呢？背面写着什么，还是夹着别的东西？",
+        "error": "",
+        "choice": "回应",
+        "wait": 7.5,
+        "feeling": "好奇",
+        "expectation": "吊胃口",
+        "bids": {
+          "分享": 0.7
+        },
+        "aims": {
+          "倾听": 0.8,
+          "了解": 0.4
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 8.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "安静观察",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 51.0,
+        "source": "checkin",
+        "said": "喂，人还在吗？就这么卡在“然后”两个字上，你知不知道这样很磨人啊。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "return",
+        "after": 98.94,
+        "source": "model",
+        "said": "哦，走开了呀，我还以为你故意吊着我呢。外公的签名……那这张照片是他自己的？还是别人拍了送给他的？",
+        "error": "",
+        "choice": "回应",
+        "wait": 9.1,
+        "feeling": "好奇",
+        "expectation": "有下文",
+        "bids": {
+          "分享": 0.6,
+          "澄清": 0.3
+        },
+        "aims": {
+          "了解": 0.6,
+          "倾听": 0.4
+        }
+      }
+    ]
+  },
+  {
+    "case": "难开口",
+    "channel": "speech",
+    "words": [
+      "有件事想跟你说，我就是不知道该怎么说。"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "嗯，我在听。不知道怎么说就先慢慢说，说到哪儿算哪儿。",
+        "error": "",
+        "choice": "回应",
+        "wait": 6.6,
+        "feeling": "平静",
+        "expectation": "有下文",
+        "bids": {
+          "倾诉": 0.5,
+          "试探": 0.4,
+          "暂不细说": 0.3
+        },
+        "aims": {
+          "倾听": 0.8,
+          "陪伴": 0.5
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 7.0,
+        "source": "gap",
+        "said": "是那件事本身不好开口，还是怕说出来我听着会怎么想？",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "平静"
+      }
+    ]
+  },
+  {
+    "case": "先等等",
+    "channel": "speech",
+    "words": [
+      "我有点事想跟你说。让我想想，先别催。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "嗯，你说，我不催。",
+        "error": "",
+        "choice": "回应",
+        "wait": 0,
+        "feeling": "平静",
+        "expectation": "有下文",
+        "bids": {
+          "暂不细说": 0.6,
+          "倾诉": 0.3
+        },
+        "aims": {
+          "倾听": 0.7
+        }
+      }
+    ]
+  },
+  {
+    "case": "还没讲完",
+    "channel": "speech",
+    "words": [
+      "我分几条说，等我说完再回答。",
+      "有个同事问了我一句话。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "等你说完",
+        "wait": 0,
+        "feeling": "平静"
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "等你说完",
+        "wait": 0,
+        "feeling": "平静"
+      }
+    ]
+  },
+  {
+    "case": "想静静",
+    "channel": "speech",
+    "words": [
+      "今天有点不开心，我想安静一会，别追问。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "gesture",
+        "said": "",
+        "error": "",
+        "choice": "点头，保持安静",
+        "wait": 0,
+        "feeling": "难过"
+      }
+    ]
+  },
+  {
+    "case": "告别",
+    "channel": "speech",
+    "words": [
+      "刚才聊得挺开心的，今天就先这样吧，拜拜。"
+    ],
+    "quiet": true,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "诶，这就走啦？好吧好吧，拜拜——下回接着聊。",
+        "error": "",
+        "choice": "回应",
+        "wait": 0,
+        "feeling": "欣喜",
+        "expectation": "说完了",
+        "bids": {
+          "告别": 0.8
+        },
+        "aims": {
+          "陪伴": 0.3
+        }
+      }
+    ]
+  },
+  {
+    "case": "想听她说",
+    "channel": "speech",
+    "words": [
+      "你有没有想过，假如颜色也有声音呢？",
+      "有点意思，你接着讲。"
+    ],
+    "quiet": false,
+    "events": [
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "想过啊，我画光影的时候总觉得暖色在嗡嗡响，冷色是那种细细的、拉长的声音。你问这个，是忽然想到的，还是琢磨一阵了？",
+        "error": "",
+        "choice": "回应",
+        "wait": 6.4,
+        "feeling": "平静",
+        "expectation": "有下文",
+        "bids": {
+          "分享": 0.5,
+          "讨论": 0.4
+        },
+        "aims": {
+          "分享": 0.6,
+          "了解": 0.5
+        }
+      },
+      {
+        "phase": "answer",
+        "after": 0.0,
+        "source": "model",
+        "said": "诶，你这么一说，我倒想起个事——我画黄昏的时候，橘红那层不是响，是烫，像贴着耳朵似的。可要是把整片天压成一种颜色，声音反而没了，闷住了。你说这算不算，颜色越挤越安静？",
+        "error": "",
+        "choice": "回应",
+        "wait": 6.6,
+        "feeling": "好奇",
+        "expectation": "有下文",
+        "bids": {
+          "分享": 0.5,
+          "讨论": 0.4
+        },
+        "aims": {
+          "分享": 0.7,
+          "探索": 0.4
+        }
+      },
+      {
+        "phase": "silence",
+        "after": 7.0,
+        "source": "pursuit",
+        "said": "我自己倒觉得不是安静，是——闷。像屋里人太多，谁都不说话了，可谁也没走。挤到那份上，颜色就没声了，不是轻，是憋住了。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      },
+      {
+        "phase": "silence",
+        "after": 51.44,
+        "source": "checkin",
+        "said": "喂，人呢？我刚才那两段话可都白讲了呀。",
+        "error": "",
+        "choice": "主动说话",
+        "wait": 0,
+        "feeling": "好奇"
+      }
+    ]
+  }
+]

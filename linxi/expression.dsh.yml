@@ -1,0 +1,15 @@
+# Conversation sessions only. No user, project, or bundled skill directories.
+- insert:
+    - id: linxi-skill-registry
+      name: '@deepseek-ai/dsh-skill'
+    - id: linxi-skill-library
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        includeDefaultRoots: false
+        watch: false
+        customSkillDirs:
+          - !!js process.env.LINXI_STYLE_DIR
+    - id: linxi-skill-reader
+      name: '@deepseek-ai/dsh-tool-skill'
+      config:
+        excludedSkills: [diagnose-windows-sandbox-acl]

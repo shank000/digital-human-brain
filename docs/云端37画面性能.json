@@ -1,0 +1,115 @@
+{
+  "channel": "shell",
+  "dpr": 1.25,
+  "css": "",
+  "runs": [
+    {
+      "firstAnimation": 148,
+      "ms": 6038,
+      "frames": 181,
+      "faceFps": 30,
+      "faceP95": 42.5,
+      "rafP50": 19.5,
+      "rafP95": 25.3,
+      "late50": 0,
+      "late100": 0,
+      "longest": 35.5,
+      "inputRafP95": 21,
+      "inputSamples": 48,
+      "longTasks": 0,
+      "mutations": {
+        "memories": 2,
+        "tasks-list": 1,
+        "present": 18,
+        "caption": 5,
+        "room-peek": 1
+      },
+      "socket": {
+        "count": 9,
+        "bytes": 83487
+      },
+      "pixels": {
+        "rain": 552908,
+        "live-face": 1051392,
+        "wave": 10388,
+        "studio": 77539
+      },
+      "TaskDuration": 1581.1,
+      "ScriptDuration": 119.9,
+      "LayoutDuration": 14.2,
+      "RecalcStyleDuration": 6.1
+    },
+    {
+      "firstAnimation": 155,
+      "ms": 6012,
+      "frames": 180,
+      "faceFps": 29.9,
+      "faceP95": 44.2,
+      "rafP50": 19.4,
+      "rafP95": 25.2,
+      "late50": 0,
+      "late100": 0,
+      "longest": 31.4,
+      "inputRafP95": 20.5,
+      "inputSamples": 47,
+      "longTasks": 0,
+      "mutations": {
+        "memories": 1,
+        "tasks-list": 1,
+        "present": 12,
+        "caption": 4,
+        "room-peek": 2
+      },
+      "socket": {
+        "count": 9,
+        "bytes": 135328
+      },
+      "pixels": {
+        "rain": 552908,
+        "live-face": 1051392,
+        "wave": 10388,
+        "studio": 77539
+      },
+      "TaskDuration": 1561.4,
+      "ScriptDuration": 117.9,
+      "LayoutDuration": 7.8,
+      "RecalcStyleDuration": 4.7
+    },
+    {
+      "firstAnimation": 115,
+      "ms": 6024,
+      "frames": 180,
+      "faceFps": 29.9,
+      "faceP95": 43.1,
+      "rafP50": 19.6,
+      "rafP95": 25,
+      "late50": 0,
+      "late100": 0,
+      "longest": 27.7,
+      "inputRafP95": 20.3,
+      "inputSamples": 47,
+      "longTasks": 0,
+      "mutations": {
+        "memories": 1,
+        "tasks-list": 1,
+        "present": 11,
+        "caption": 6,
+        "room-peek": 2
+      },
+      "socket": {
+        "count": 8,
+        "bytes": 130999
+      },
+      "pixels": {
+        "rain": 552908,
+        "live-face": 1051392,
+        "wave": 10388,
+        "studio": 77539
+      },
+      "TaskDuration": 1554.4,
+      "ScriptDuration": 120.8,
+      "LayoutDuration": 7.6,
+      "RecalcStyleDuration": 4.8
+    }
+  ]
+}

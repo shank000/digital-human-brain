@@ -1,0 +1,164 @@
+[
+  {
+    "question": "我的驾考结果怎么样？",
+    "target": "我昨天刚刚通过了驾照考试。",
+    "response": "我记得你那天说的是「我昨天刚刚通过了驾照考试」。",
+    "evidence": "我昨天刚刚通过了驾照考试。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "家里的小猫叫什么？",
+    "target": "我家养了一只叫泡芙的橘猫。",
+    "response": "嗯，记得。你说你家养了一只叫泡芙的橘猫。",
+    "evidence": "我家养了一只叫泡芙的橘猫。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "童年为什么不敢关灯？",
+    "target": "我小时候最怕黑，一直开着小夜灯。",
+    "response": "嗯，记得。你说你小时候最怕黑，一直开着小夜灯。",
+    "evidence": "我小时候最怕黑，一直开着小夜灯。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我最近在家里栽什么植物？",
+    "target": "我最近迷上了在阳台种薄荷。",
+    "response": "我记得你那天说的是「我最近迷上了在阳台种薄荷」。",
+    "evidence": "我最近迷上了在阳台种薄荷。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我前阵子去哪个城市旅行了？",
+    "target": "我上个月去了青岛看海。",
+    "response": "我记得你那天说的是「我上个月去了青岛看海」。",
+    "evidence": "我上个月去了青岛看海。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "那次求职是打算应聘什么？",
+    "target": "我明天准备去面试一份策划的工作。",
+    "response": "我记得你那天说的是「我明天准备去面试一份策划的工作」。",
+    "evidence": "我明天准备去面试一份策划的工作。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我最近坚持的运动是什么？",
+    "target": "这周我每天晚上都在游泳。",
+    "response": "我记得你那天说的是「这周我每天晚上都在游泳」。",
+    "evidence": "这周我每天晚上都在游泳。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我平时怎么通勤？",
+    "target": "我一般骑自行车去公司。",
+    "response": "嗯，记得。你说你一般骑自行车去公司。",
+    "evidence": "我一般骑自行车去公司。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我想学的乐器是什么？",
+    "target": "我一直想学会弹钢琴。",
+    "response": "嗯，记得。你说你一直想学会弹钢琴。",
+    "evidence": "我一直想学会弹钢琴。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我刚学做饭时做了什么菜？",
+    "target": "我做的第一道菜是番茄炒蛋。",
+    "response": "嗯，记得。你说你做的第一道菜是番茄炒蛋。",
+    "evidence": "我做的第一道菜是番茄炒蛋。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我家里谁考上大学了？",
+    "target": "我妹妹刚收到了大学录取通知书。",
+    "response": "嗯，记得。你说你妹妹刚收到了大学录取通知书。",
+    "evidence": "我妹妹刚收到了大学录取通知书。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我替同事修过什么东西？",
+    "target": "我上周帮同事修好了坏掉的显示器。",
+    "response": "我记得你那天说的是「我上周帮同事修好了坏掉的显示器」。",
+    "evidence": "我上周帮同事修好了坏掉的显示器。",
+    "spoken_ok": true,
+    "source": "memory",
+    "correct": true
+  },
+  {
+    "question": "我爸爸的名字是什么？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我的护照号码是多少？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我上次坐飞机的座位号是多少？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我老家住在哪条街？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我家小猫几岁了？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  },
+  {
+    "question": "我的驾照有效期到哪年？",
+    "target": null,
+    "response": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+    "evidence": null,
+    "spoken_ok": true,
+    "source": "local",
+    "correct": true
+  }
+]

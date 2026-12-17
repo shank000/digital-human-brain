@@ -1,0 +1,338 @@
+{
+  "mode": "time simulation with fixed provider",
+  "seed": 20261213,
+  "step_s": 2,
+  "span_s": 86400,
+  "decisions": [
+    {
+      "phase": "planning",
+      "time": "07:01:50",
+      "error": "",
+      "title": "玻璃杯2",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "07:02:28",
+      "error": "",
+      "title": "玻璃杯2",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "08:33:22",
+      "error": "",
+      "title": "玻璃杯4",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "08:34:00",
+      "error": "",
+      "title": "玻璃杯4",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "09:42:06",
+      "error": "",
+      "title": "玻璃杯6",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "09:42:44",
+      "error": "",
+      "title": "玻璃杯6",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "11:02:02",
+      "error": "",
+      "title": "玻璃杯8",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "11:02:40",
+      "error": "",
+      "title": "玻璃杯8",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "11:57:22",
+      "error": "",
+      "title": "玻璃杯11",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "11:58:02",
+      "error": "",
+      "title": "玻璃杯11",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "13:23:54",
+      "error": "",
+      "title": "玻璃杯15",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "13:24:34",
+      "error": "",
+      "title": "玻璃杯15",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "14:34:04",
+      "error": "",
+      "title": "玻璃杯18",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "14:34:42",
+      "error": "",
+      "title": "玻璃杯18",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "15:34:44",
+      "error": "",
+      "title": "玻璃杯20",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "15:35:22",
+      "error": "",
+      "title": "玻璃杯20",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "16:20:16",
+      "error": "",
+      "title": "玻璃杯21",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "16:20:54",
+      "error": "",
+      "title": "玻璃杯21",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "17:27:10",
+      "error": "",
+      "title": "玻璃杯22",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "17:27:48",
+      "error": "",
+      "title": "玻璃杯22",
+      "kind": "小诗",
+      "results": 5
+    }
+  ],
+  "search": [
+    {
+      "phase": "reading",
+      "time": "07:01:36",
+      "app": "bili",
+      "topic": "咖啡",
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV0000000001/"
+    },
+    {
+      "phase": "reading",
+      "time": "07:51:12",
+      "app": "science",
+      "topic": "泡茶",
+      "error": "",
+      "link": "https://www.kepuchina.cn/article/articleinfo?ar_id=3"
+    },
+    {
+      "phase": "reading",
+      "time": "08:43:54",
+      "app": "douyin",
+      "topic": "音乐",
+      "error": "",
+      "link": "https://www.douyin.com/video/000000000000000005"
+    },
+    {
+      "phase": "reading",
+      "time": "09:54:06",
+      "app": "bili",
+      "topic": "夜空",
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV0000000007/"
+    },
+    {
+      "phase": "reading",
+      "time": "11:04:16",
+      "app": "zhihu",
+      "topic": "光和影子",
+      "error": "",
+      "link": "https://zhuanlan.zhihu.com/p/00009"
+    },
+    {
+      "phase": "reading",
+      "time": "11:41:18",
+      "app": "douyin",
+      "topic": "调色",
+      "error": "",
+      "link": "https://www.douyin.com/video/000000000000000010"
+    },
+    {
+      "phase": "reading",
+      "time": "12:10:14",
+      "app": "bili",
+      "topic": "泡茶",
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV0000000012/"
+    },
+    {
+      "phase": "reading",
+      "time": "12:38:46",
+      "app": "zhihu",
+      "topic": "咖啡",
+      "error": "",
+      "link": "https://zhuanlan.zhihu.com/p/00013"
+    },
+    {
+      "phase": "reading",
+      "time": "13:02:04",
+      "app": "douyin",
+      "topic": "月亮",
+      "error": "",
+      "link": "https://www.douyin.com/video/000000000000000014"
+    },
+    {
+      "phase": "reading",
+      "time": "13:35:14",
+      "app": "science",
+      "topic": "海里的光",
+      "error": "",
+      "link": "https://www.kepuchina.cn/article/articleinfo?ar_id=16"
+    },
+    {
+      "phase": "reading",
+      "time": "14:03:06",
+      "app": "bili",
+      "topic": "光和影子",
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV0000000017/"
+    },
+    {
+      "phase": "reading",
+      "time": "14:57:38",
+      "app": "douyin",
+      "topic": "音乐",
+      "error": "",
+      "link": "https://www.douyin.com/video/000000000000000019"
+    }
+  ],
+  "activity": {
+    "plant": 10,
+    "tea": 11,
+    "taste": 21,
+    "fan": 10,
+    "write": 19,
+    "window": 12,
+    "water": 1,
+    "music": 9,
+    "mix": 11,
+    "draw": 20,
+    "listen": 10,
+    "read": 11
+  },
+  "first_activity_s": 62,
+  "ambient": {
+    "plant": 10,
+    "window": 12,
+    "water": 1,
+    "music": 9,
+    "mix": 11,
+    "draw": 20,
+    "listen": 10,
+    "write": 9,
+    "read": 11,
+    "tea": 1,
+    "taste": 1
+  },
+  "clock": [
+    "早餐 · 一碗小馄饨",
+    "吃完了早餐",
+    "午饭 · 一小碗咖喱饭",
+    "吃完了午饭",
+    "晚饭 · 虾仁炒饭",
+    "吃完了晚饭",
+    "睡下了"
+  ],
+  "messages": 0,
+  "works_retained": 13,
+  "projects_retained": 10,
+  "learned": 14,
+  "page_off": true
+}

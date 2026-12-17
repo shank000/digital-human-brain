@@ -1,0 +1,237 @@
+{
+  "cases": [
+    {
+      "case": "松口气",
+      "script": "我还以为，今天也见不到你了呢。",
+      "seconds": 3.279,
+      "cues": [
+        {
+          "cursor": 1.323,
+          "kind": "pause",
+          "seconds": 0.27
+        },
+        {
+          "cursor": 1.593,
+          "kind": "resume",
+          "mood": "欣喜"
+        }
+      ],
+      "peak": 19327,
+      "lengthened": "以为",
+      "heard": "我还以为今天也见不到你了呢。",
+      "match": true
+    },
+    {
+      "case": "改口",
+      "script": "我刚才有点生气……不对，是有点委屈。",
+      "seconds": 4.09,
+      "cues": [
+        {
+          "cursor": 1.613,
+          "kind": "pause",
+          "seconds": 0.2
+        },
+        {
+          "cursor": 1.813,
+          "kind": "resume",
+          "mood": "难过"
+        }
+      ],
+      "peak": 32184,
+      "lengthened": "气",
+      "heard": "我刚才有点生气，不对，是有点委屈。",
+      "match": true
+    },
+    {
+      "case": "撒娇",
+      "script": "就五分钟嘛，再陪我待一会儿。",
+      "seconds": 2.52,
+      "cues": [],
+      "peak": 20157,
+      "lengthened": "嘛",
+      "heard": "就五分钟嘛，再陪我待一会儿。",
+      "match": true
+    },
+    {
+      "case": "犹豫",
+      "script": "嗯……我想想。要不，明天再去吧？",
+      "seconds": 5.25,
+      "cues": [
+        {
+          "cursor": 0.954,
+          "kind": "pause",
+          "seconds": 0.33
+        },
+        {
+          "cursor": 1.284,
+          "kind": "resume",
+          "mood": "平静"
+        }
+      ],
+      "peak": 23692,
+      "lengthened": "嗯",
+      "heard": "嗯，我想想，要不明天再去吧。",
+      "match": true
+    },
+    {
+      "case": "打趣",
+      "script": "你也有今天啊？谁让你老捉弄我！",
+      "seconds": 2.987,
+      "cues": [],
+      "peak": 32092,
+      "lengthened": "啊",
+      "heard": "你也有今天啊！谁让你老捉弄我？",
+      "match": true
+    },
+    {
+      "case": "惊住",
+      "script": "啊？你再说一遍，刚才那声是你学的？",
+      "seconds": 3.707,
+      "cues": [
+        {
+          "cursor": 0.84,
+          "kind": "pause",
+          "seconds": 0.15
+        },
+        {
+          "cursor": 0.99,
+          "kind": "resume",
+          "mood": "好奇"
+        }
+      ],
+      "peak": 23691,
+      "lengthened": "啊",
+      "heard": "啊！你再说一遍，刚才那声是你学的？",
+      "match": true
+    },
+    {
+      "case": "不服",
+      "script": "谁说我不敢了，我只是不干。",
+      "seconds": 2.348,
+      "cues": [],
+      "peak": 27989,
+      "lengthened": "",
+      "heard": "谁说我不敢了？我只是不干。",
+      "match": true
+    },
+    {
+      "case": "放轻",
+      "script": "别动，好像有人在敲门。",
+      "seconds": 2.259,
+      "cues": [],
+      "peak": 22067,
+      "lengthened": "好像",
+      "heard": "别动，好像有人在敲门。",
+      "match": true
+    },
+    {
+      "case": "时间",
+      "script": "是星期三下午三点十五分。",
+      "seconds": 2.366,
+      "cues": [],
+      "peak": 27279,
+      "lengthened": "",
+      "heard": "是星期三下午3:15。",
+      "match": false,
+      "original": "是星期三下午3:15。"
+    },
+    {
+      "case": "很短",
+      "script": "嗯？",
+      "seconds": 0.915,
+      "cues": [],
+      "peak": 16507,
+      "lengthened": "嗯",
+      "heard": "哦。",
+      "match": false,
+      "original": "哦。"
+    },
+    {
+      "case": "利落",
+      "script": "走吧。",
+      "seconds": 0.835,
+      "cues": [],
+      "peak": 22339,
+      "lengthened": "",
+      "heard": "走吧。",
+      "match": true
+    },
+    {
+      "case": "迟疑",
+      "script": "我……我其实挺想你的。",
+      "seconds": 2.473,
+      "cues": [
+        {
+          "cursor": 0.59,
+          "kind": "pause",
+          "seconds": 0.19
+        },
+        {
+          "cursor": 0.78,
+          "kind": "resume",
+          "mood": "亲近"
+        }
+      ],
+      "peak": 17979,
+      "lengthened": "挺",
+      "heard": "我，我其实挺想你的。",
+      "match": true
+    }
+  ],
+  "controls": [
+    {
+      "test": "转念",
+      "text": "我刚才其实想问你为什么偏偏把那张照片删了。",
+      "asr": "我刚才其实想问你，为什么偏偏把那张照片删了？",
+      "match": true
+    },
+    {
+      "test": "辩解",
+      "text": "我本来就没打算跟他们去那个地方。",
+      "asr": "我本来就没打算跟他们去那个地方。",
+      "match": true
+    },
+    {
+      "test": "加速",
+      "text": "我还以为今天也见不到你了呢。",
+      "asr": "我还以为今天也见不到你了呢。",
+      "match": true
+    },
+    {
+      "test": "反转",
+      "text": "你等一下，刚才是我听错了，还是你真打算这么做？",
+      "asr": "你等一下，刚才是我听错了，还是你真打算这么做？",
+      "match": true
+    },
+    {
+      "test": "回忆",
+      "text": "我有点舍不得，说不上来，可能是那天的风特别舒服。",
+      "asr": "我有点舍不得，说不上来，可能是那天的风特别舒服。",
+      "match": true
+    },
+    {
+      "test": "玩笑",
+      "text": "你刚才是不是故意晾着我，想看我着不着急呀？",
+      "asr": "你刚才是不是故意晾着我，想看我着不着急呀？",
+      "match": true
+    },
+    {
+      "test": "靠近",
+      "text": "你还记得这件事啊。我一直以为你早就忘了。",
+      "asr": "你还记得这件事啊？我一直以为你早就忘了。",
+      "match": true
+    },
+    {
+      "test": "猜测",
+      "text": "我一开始也这么想。等一下，我好像知道你为什么笑了。",
+      "asr": "我一开始也这么想，等一下，我好像知道你为什么笑了。",
+      "match": true
+    },
+    {
+      "test": "紧张",
+      "text": "你听见了吗？门外面，好像有个人。",
+      "asr": "你听见了吗？门外面好像有个人。",
+      "match": true
+    }
+  ]
+}

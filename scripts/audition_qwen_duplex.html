@@ -1,0 +1,70 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><title>林汐 · 千问 4.0 全双工测试</title>
+<style>body{font:18px system-ui;margin:48px auto;max-width:720px;padding:0 20px}button{font:inherit;padding:.5em 1em}pre{white-space:pre-wrap;color:#456}</style>
+<h1>千问 Audio 4.0 · 全双工测试</h1>
+<p>点开始才开麦，语音实时发给千问，本页不保存。每轮最长 60 秒，静音也计时。建议戴耳机，避免把扬声器声音送回麦克风。这一轮只测千问，不调用 DeepSeek。</p>
+<button id=start>开始测试</button> <button id=stop disabled>结束</button>
+<p id=status>尚未打开麦克风。</p><p>试一件事：等它正在回答时说「你先等等」，停一下。理想表现是收住旧回答，顶多回一句「好，你说」，就把话让给你。然后你再说「我改后天了」。</p>
+<label>对照路径：<select id=path><option value=raw>千问原声</option><option value=linxi>林汐音色处理</option></select></label>
+<p id=metrics>尚无播放统计。</p><p>只在页面统计帧数和声音间隙，不保存录音。音色对照共用同一套流式播放，暂未接入林汐的情绪状态。</p>
+<pre id=words></pre>
+<script type=module>
+import {voiceTone} from '/linxi-voice.js';
+'use strict';
+const $=x=>document.getElementById(x);
+let ctx,stream,ws,node,source,tone,stats,ready=false,playing=new Set(),next=0,run=0;
+function drawStats(){
+ if(!stats)return;
+ $('metrics').textContent='云端下行 '+stats.received+' 帧 · 已排入播放 '+stats.scheduled+
+  ' 帧 · 本机丢帧 '+stats.dropped+' 帧 · 最大下行间隔 '+Math.round(stats.maxGap)+' 毫秒';
+}
+function clean(message){run++;ready=false;if(ws){ws.onclose=null;ws.close();ws=null}
+  if(node){node.onaudioprocess=null;node.disconnect();node=null}if(source){source.disconnect();source=null}
+  if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}
+  for(const p of playing){try{p.stop()}catch{}}playing.clear();
+  if(tone){tone.disconnect();tone=null}drawStats();$('path').disabled=false;
+  if(ctx){ctx.close().catch(()=>{});ctx=null}$('start').disabled=false;$('stop').disabled=true;$('status').textContent=message;
+}
+$('stop').onclick=()=>clean('已结束，麦克风已关闭。');
+addEventListener('pagehide',()=>clean('已结束。'));
+$('start').onclick=async()=>{
+ const token=++run;
+ stats={received:0,scheduled:0,dropped:0,maxGap:0,last:0};$('path').disabled=true;drawStats();
+ $('start').disabled=true;$('stop').disabled=false;$('words').textContent='';$('status').textContent='正在请求麦克风权限…';
+ try{
+  ctx=new AudioContext();await ctx.resume();if(token!==run)return;
+  tone=voiceTone(ctx,$('path').value==='linxi'?'close':'raw',ctx.destination);
+  const mic=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}});
+  if(token!==run){mic.getTracks().forEach(t=>t.stop());return}
+  stream=mic;
+  ws=new WebSocket('ws://'+location.host+'/duplex');ws.binaryType='arraybuffer';
+  ws.onclose=()=>clean('连接已关闭，麦克风已关闭。');ws.onerror=()=>clean('无法连接本机测试服务。');
+  ws.onmessage=({data})=>{
+    if(typeof data==='string'){
+      const e=JSON.parse(data);
+      if(e.type==='ready'){ready=true;$('status').textContent='已连上原生全双工，可以说话。'}
+      else if(e.type==='end'){clean(e.message)}
+      else if(e.type==='text'){$('words').textContent=($('words').textContent+'\n'+e.who+'：'+e.value).slice(-2500)}
+      return
+    }
+    if(!ready||!ctx||!data.byteLength||data.byteLength%2)return;
+    const now=performance.now();if(stats.last)stats.maxGap=Math.max(stats.maxGap,now-stats.last);stats.last=now;stats.received++;
+    const pcm=new DataView(data),b=ctx.createBuffer(1,data.byteLength/2,24000),f=b.getChannelData(0);
+    for(let j=0;j<f.length;j++)f[j]=pcm.getInt16(j*2,true)/32768;
+    const p=ctx.createBufferSource();p.buffer=b;p.connect(tone.input);
+    if(next>ctx.currentTime+.5){stats.dropped++;drawStats();p.disconnect();return}stats.scheduled++;if(stats.received%10===0)drawStats();next=Math.max(ctx.currentTime+.04,next);
+    playing.add(p);p.onended=()=>playing.delete(p);p.start(next);next+=b.duration;
+  };
+  source=ctx.createMediaStreamSource(stream);node=ctx.createScriptProcessor(1024,1,1);
+  const gain=ctx.createGain();gain.gain.value=0;source.connect(node);node.connect(gain);gain.connect(ctx.destination);
+  let phase=0,sum=0,count=0,i=0;const packet=new DataView(new ArrayBuffer(640));next=0;
+  node.onaudioprocess=e=>{
+    if(!ready||!ws||ws.readyState!==1)return;
+    for(const x of e.inputBuffer.getChannelData(0)){
+      sum+=x;count++;phase+=16000;if(phase<ctx.sampleRate)continue;
+      phase-=ctx.sampleRate;packet.setInt16(i++*2,Math.max(-32768,Math.min(32767,sum/count*32768)),true);sum=count=0;
+      if(i===320){if(ws.bufferedAmount<16000)ws.send(packet.buffer.slice(0));i=0}
+    }
+  };
+ }catch(e){if(token===run)clean('启动失败：'+e.name+'。检查浏览器麦克风权限。')}
+};
+</script></html>

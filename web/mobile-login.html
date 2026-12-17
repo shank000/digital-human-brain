@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <meta name="theme-color" content="#101a1c">
+  <meta name="referrer" content="no-referrer">
+  <title>林汐 · 连接我的画室</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/assets/app-touch.png">
+  <meta name="apple-mobile-web-app-title" content="林汐">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="/mobile-login.css">
+  <script src="/mobile-login.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="symbol"><img src="/mark.svg" width="66" height="66" alt=""></div>
+    <h1>林汐</h1>
+    <p class="lead">在手机上，回到熟悉的画室。</p>
+    <form id="enter" autocomplete="off">
+      <label for="code">电脑上的配对码</label>
+      <input type="text" id="code" autocorrect="off" autocapitalize="characters" autocomplete="off"
+          inputmode="text" spellcheck="false" maxlength="40" placeholder="输入或粘贴配对码" required>
+      <p class="helper" id="helper">在电脑的「连接与设置」里打开「我的手机」，生成配对码。五分钟内有效。</p>
+      <button type="submit">连接画室 <span aria-hidden="true">→</span></button>
+      <p id="problem" role="status"></p>
+    </form>
+    <details>
+      <summary>添加到手机主屏幕</summary>
+      <p>iPhone 在 Safari 的分享菜单里选「添加到主屏幕」。安卓在浏览器菜单里选「安装应用」或「添加到主屏幕」。先从图标打开，再输入电脑上的配对码。</p>
+    </details>
+    <footer>只连接你自己的电脑。配对后，这台手机能查看对话和画室里的记录。电脑需要保持开机联网。</footer>
+  </main>
+</body>
+</html>

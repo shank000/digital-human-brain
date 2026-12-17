@@ -1,0 +1,188 @@
+{
+  "text": "原来你还记得啊。我以为你早就忘了。",
+  "speaker": "stella",
+  "intensity": 0.98,
+  "measurements": [
+    {
+      "mood": "平静",
+      "seconds": 3.373,
+      "pitch_p10_to_p90_hz": [
+        196.7,
+        315.8
+      ],
+      "rms_dbfs": -18.57,
+      "peak": 0.885,
+      "approx_median_hz": 260.9,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "欣喜",
+      "seconds": 3.064,
+      "pitch_p10_to_p90_hz": [
+        208.7,
+        347.8
+      ],
+      "rms_dbfs": -17.13,
+      "peak": 0.969,
+      "approx_median_hz": 285.7,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "难过",
+      "seconds": 3.882,
+      "pitch_p10_to_p90_hz": [
+        187.5,
+        296.3
+      ],
+      "rms_dbfs": -21.39,
+      "peak": 0.642,
+      "approx_median_hz": 244.9,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "惊讶",
+      "seconds": 3.417,
+      "pitch_p10_to_p90_hz": [
+        208.7,
+        338.5
+      ],
+      "rms_dbfs": -17.39,
+      "peak": 0.962,
+      "approx_median_hz": 280.7,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "生气",
+      "seconds": 3.346,
+      "pitch_p10_to_p90_hz": [
+        186.0,
+        322.2
+      ],
+      "rms_dbfs": -16.71,
+      "peak": 0.965,
+      "approx_median_hz": 268.2,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "慌张",
+      "seconds": 2.97,
+      "pitch_p10_to_p90_hz": [
+        210.5,
+        347.8
+      ],
+      "rms_dbfs": -17.74,
+      "peak": 0.959,
+      "approx_median_hz": 285.7,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "不耐烦",
+      "seconds": 2.982,
+      "pitch_p10_to_p90_hz": [
+        184.6,
+        319.2
+      ],
+      "rms_dbfs": -17.45,
+      "peak": 0.962,
+      "approx_median_hz": 263.7,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "亲近",
+      "seconds": 3.488,
+      "pitch_p10_to_p90_hz": [
+        197.7,
+        324.3
+      ],
+      "rms_dbfs": -19.25,
+      "peak": 0.852,
+      "approx_median_hz": 266.7,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    }
+  ],
+  "turns": [
+    {
+      "mood": "好奇",
+      "text": "喂，在不在呀？你忙什么呢？",
+      "word": "忙什么",
+      "seconds": 3.35,
+      "pitch_p10_to_p90_hz": [
+        223.9,
+        349.9
+      ],
+      "rms_dbfs": -18.11,
+      "peak": 0.762,
+      "approx_median_hz": 266.7,
+      "asr": "喂，在不在呀？你忙什么呢？",
+      "exact_words": true
+    },
+    {
+      "mood": "欣喜",
+      "text": "真的呀？太好了！你最想先告诉谁？",
+      "word": "太好",
+      "seconds": 3.196,
+      "pitch_p10_to_p90_hz": [
+        214.3,
+        444.4
+      ],
+      "rms_dbfs": -15.77,
+      "peak": 0.984,
+      "approx_median_hz": 275.9,
+      "asr": "真的呀，太好了！你最想先告诉谁？",
+      "exact_words": true
+    },
+    {
+      "mood": "生气",
+      "text": "我不想再猜了，先停一下吧。",
+      "word": "不想",
+      "seconds": 2.438,
+      "pitch_p10_to_p90_hz": [
+        202.4,
+        324.3
+      ],
+      "rms_dbfs": -19.07,
+      "peak": 0.886,
+      "approx_median_hz": 237.6,
+      "asr": "我不想再猜了，先停一下吧。",
+      "exact_words": true
+    },
+    {
+      "mood": "慌张",
+      "text": "哎，等一下……刚才那是什么声音？",
+      "word": "什么声音",
+      "seconds": 2.619,
+      "pitch_p10_to_p90_hz": [
+        242.4,
+        354.5
+      ],
+      "rms_dbfs": -18.28,
+      "peak": 0.771,
+      "approx_median_hz": 287.4,
+      "asr": "哎，等一下，刚才那是什么声音？",
+      "exact_words": true
+    },
+    {
+      "mood": "难过",
+      "text": "真替你高兴。可是……想到要分开，我也有点舍不得。",
+      "word": "舍不得",
+      "seconds": 5.443,
+      "pitch_p10_to_p90_hz": [
+        195.4,
+        307.7
+      ],
+      "rms_dbfs": -21.26,
+      "peak": 0.527,
+      "approx_median_hz": 235.3,
+      "asr": "真替你高兴，可是想到要分开，我也有点舍不得。",
+      "exact_words": true
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "mode": "time simulation with fixed provider",
+  "seed": 20261213,
+  "step_s": 2,
+  "span_s": 86400,
+  "decisions": [
+    {
+      "phase": "planning",
+      "time": "07:01:50",
+      "error": "",
+      "title": "玻璃杯2",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "07:02:28",
+      "error": "",
+      "title": "玻璃杯2",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "08:32:30",
+      "error": "",
+      "title": "玻璃杯4",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "08:33:08",
+      "error": "",
+      "title": "玻璃杯4",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "09:33:32",
+      "error": "",
+      "title": "玻璃杯6",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "09:34:10",
+      "error": "",
+      "title": "玻璃杯6",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "10:10:24",
+      "error": "",
+      "title": "玻璃杯8",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "10:11:02",
+      "error": "",
+      "title": "玻璃杯8",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "11:32:20",
+      "error": "",
+      "title": "玻璃杯10",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "11:32:58",
+      "error": "",
+      "title": "玻璃杯10",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "12:28:46",
+      "error": "",
+      "title": "玻璃杯13",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "12:29:24",
+      "error": "",
+      "title": "玻璃杯13",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "13:14:24",
+      "error": "",
+      "title": "玻璃杯15",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "13:15:02",
+      "error": "",
+      "title": "玻璃杯15",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "14:29:38",
+      "error": "",
+      "title": "玻璃杯17",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "14:30:18",
+      "error": "",
+      "title": "玻璃杯17",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "15:15:24",
+      "error": "",
+      "title": "玻璃杯20",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "15:16:02",
+      "error": "",
+      "title": "玻璃杯20",
+      "kind": "小诗",
+      "results": 5
+    },
+    {
+      "phase": "planning",
+      "time": "16:15:00",
+      "error": "",
+      "title": "玻璃杯22",
+      "steps": [
+        "tea",
+        "taste",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "16:15:38",
+      "error": "",
+      "title": "玻璃杯22",
+      "kind": "小诗",
+      "results": 5
+    }
+  ],
+  "search": [
+    {
+      "phase": "reading",
+      "time": "07:01:36",
+      "app": "news",
+      "topic": "近期新闻",
+      "local": false,
+      "error": "",
+      "link": "https://www.news.cn/tech/20261213/00000000000000000000000000000001/c.html"
+    },
+    {
+      "phase": "reading",
+      "time": "08:00:06",
+      "app": "douyin",
+      "topic": "泡茶",
+      "local": false,
+      "error": "",
+      "link": "https://www.douyin.com/video/000000000000000003"
+    },
+    {
+      "phase": "reading",
+      "time": "09:10:12",
+      "app": "culture",
+      "topic": "网络热梗",
+      "local": false,
+      "error": "",
+      "link": "https://www.thepaper.cn/newsDetail_forward_00000005"
+    },
+    {
+      "phase": "reading",
+      "time": "09:35:46",
+      "app": "bili",
+      "topic": "调色",
+      "local": false,
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV0000000007/"
+    },
+    {
+      "phase": "reading",
+      "time": "10:45:54",
+      "app": "douyin",
+      "topic": "植物",
+      "local": false,
+      "error": "",
+      "link": "https://www.douyin.com/video/000000000000000009"
+    },
+    {
+      "phase": "reading",
+      "time": "11:58:36",
+      "app": "zhihu",
+      "topic": "音乐",
+      "local": false,
+      "error": "",
+      "link": "https://zhuanlan.zhihu.com/p/00011"
+    },
+    {
+      "phase": "reading",
+      "time": "12:25:12",
+      "app": "bili",
+      "topic": "晚霞",
+      "local": false,
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV0000000012/"
+    },
+    {
+      "phase": "reading",
+      "time": "13:11:12",
+      "app": "science",
+      "topic": "泡茶",
+      "local": false,
+      "error": "",
+      "link": "https://www.kepuchina.cn/article/articleinfo?ar_id=14"
+    },
+    {
+      "phase": "reading",
+      "time": "13:59:00",
+      "app": "douyin",
+      "topic": "月亮",
+      "local": false,
+      "error": "",
+      "link": "https://www.douyin.com/video/000000000000000016"
+    },
+    {
+      "phase": "reading",
+      "time": "14:43:02",
+      "app": "bili",
+      "topic": "光和影子",
+      "local": false,
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV0000000018/"
+    },
+    {
+      "phase": "reading",
+      "time": "15:14:34",
+      "app": "science",
+      "topic": "夜空",
+      "local": false,
+      "error": "",
+      "link": "https://www.kepuchina.cn/article/articleinfo?ar_id=19"
+    },
+    {
+      "phase": "reading",
+      "time": "16:07:20",
+      "app": "zhihu",
+      "topic": "音乐",
+      "local": false,
+      "error": "",
+      "link": "https://zhuanlan.zhihu.com/p/00021"
+    }
+  ],
+  "desk": [
+    {
+      "phase": "reading",
+      "time": "07:03:36",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "07:27:48",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "07:54:42",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "08:15:32",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "08:31:44",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "09:23:58",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "10:19:40",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "10:47:54",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "11:18:44",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "12:08:56",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "12:43:38",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "13:13:12",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "14:06:30",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    },
+    {
+      "phase": "reading",
+      "time": "14:40:24",
+      "app": "weather",
+      "topic": "看看手机",
+      "local": true,
+      "action": "翻看",
+      "error": ""
+    }
+  ],
+  "activity": {
+    "water": 1,
+    "tea": 12,
+    "taste": 21,
+    "fan": 10,
+    "write": 15,
+    "window": 14,
+    "plant": 11,
+    "listen": 5,
+    "read": 11,
+    "music": 9,
+    "draw": 16,
+    "mix": 9,
+    "open": 5,
+    "shut": 4
+  },
+  "first_activity_s": 62,
+  "ambient": {
+    "water": 1,
+    "window": 14,
+    "plant": 11,
+    "listen": 5,
+    "read": 11,
+    "music": 9,
+    "draw": 16,
+    "mix": 9,
+    "write": 5,
+    "open": 5,
+    "shut": 4,
+    "tea": 2,
+    "taste": 1
+  },
+  "clock": [
+    "早餐 · 一碗小馄饨",
+    "吃完了早餐",
+    "午饭 · 一小碗咖喱饭",
+    "吃完了午饭",
+    "晚饭 · 虾仁炒饭",
+    "吃完了晚饭",
+    "睡下了"
+  ],
+  "messages": 0,
+  "works_retained": 13,
+  "projects_retained": 10,
+  "learned": 14,
+  "page_off": true
+}

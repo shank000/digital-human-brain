@@ -1,0 +1,472 @@
+[
+  {
+    "line": "一声很轻的叹息",
+    "reply": "嗯？刚才好像听见你叹了口气。怎么了？",
+    "reset": false,
+    "elapsed": 0.033,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "listen",
+          "label": "倾听",
+          "duration": 0.95
+        }
+      },
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "tilt",
+          "label": "侧耳",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "担心",
+      "tone": "凝神",
+      "expression": "concern",
+      "coexisting": [],
+      "intensity": 0.353
+    },
+    "holding": false,
+    "source": "hearing",
+    "day": true,
+    "life": "awake",
+    "duration": 4.84
+  },
+  {
+    "line": "没什么，开了四个小时的会。",
+    "reply": "四个小时啊，脑子估计都糊了。先别急着说别的，缓一缓。",
+    "reset": false,
+    "elapsed": 0.54,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "listen",
+          "label": "倾听",
+          "duration": 0.95
+        }
+      },
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "pause",
+          "label": "停顿",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.369
+    },
+    "holding": false,
+    "source": "model",
+    "day": true,
+    "life": "awake",
+    "duration": 5.76
+  },
+  {
+    "line": "你知道我们那儿的“月亮折纸日”是什么意思吗？",
+    "reply": "「月亮折纸日」？这个我还真拿不准。你们怎么用这个词呀？",
+    "reset": false,
+    "elapsed": 0.002,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "tilt",
+          "label": "侧耳",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "好奇",
+      "tone": "专注",
+      "expression": "curious",
+      "coexisting": [],
+      "intensity": 0.414
+    },
+    "holding": false,
+    "source": "curiosity",
+    "day": true,
+    "life": "awake",
+    "duration": 5.84
+  },
+  {
+    "line": "就是把没说出口的愿望折成纸船。",
+    "reply": "没说出口的愿望折成纸船，这个我挺喜欢。有些话确实不好直接讲，折起来反倒能放住。",
+    "reset": false,
+    "elapsed": 1.187,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "listen",
+          "label": "倾听",
+          "duration": 0.95
+        }
+      },
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "nod",
+          "label": "点头",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "好奇",
+      "tone": "专注",
+      "expression": "curious",
+      "coexisting": [],
+      "intensity": 0.424
+    },
+    "holding": false,
+    "source": "model",
+    "day": true,
+    "life": "awake",
+    "duration": 8.24
+  },
+  {
+    "line": "雨停后，她自己翻了翻 B 站。",
+    "reply": "咦，刚才 B 站有条简介说，雨后泥土清香其实是放线菌繁殖时散发的信号。放线菌产生的这种气味物质具体是什么化学成分？",
+    "reset": false,
+    "elapsed": 1.147,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "desk",
+          "xyz": [
+            -0.6,
+            0.74,
+            0.8
+          ],
+          "yaw": -36.9,
+          "pitch": -34,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "tilt",
+          "label": "侧耳",
+          "duration": 0.95
+        }
+      },
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "desk",
+          "xyz": [
+            -0.6,
+            0.74,
+            0.8
+          ],
+          "yaw": -36.9,
+          "pitch": -34,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "nod",
+          "label": "点头",
+          "duration": 0.95
+        }
+      },
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "tilt",
+          "label": "侧耳",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.402
+    },
+    "holding": false,
+    "source": "reading",
+    "day": true,
+    "life": "awake",
+    "link": "https://www.bilibili.com/video/BV1S341157JF/",
+    "topic": "雨后的气味",
+    "duration": 10.88
+  },
+  {
+    "line": "你先睡一会吧。",
+    "reply": "那我先眯一会儿。你叫我就好。",
+    "reset": false,
+    "elapsed": 0.002,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "desk",
+          "xyz": [
+            -0.6,
+            0.74,
+            0.8
+          ],
+          "yaw": -36.9,
+          "pitch": -34,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "pause",
+          "label": "停顿",
+          "duration": 0.95
+        }
+      },
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "desk",
+          "xyz": [
+            -0.6,
+            0.74,
+            0.8
+          ],
+          "yaw": -36.9,
+          "pitch": -34,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "pause",
+          "label": "停顿",
+          "duration": 0.95
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.402
+    },
+    "holding": false,
+    "source": "routine",
+    "day": true,
+    "life": "sleep",
+    "duration": 3.08
+  },
+  {
+    "line": "林汐，醒醒。",
+    "reply": "嗯……醒了。刚才叫我啦？",
+    "reset": false,
+    "elapsed": 0.002,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "blink",
+          "label": "眨眼",
+          "duration": 0.34
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.402
+    },
+    "holding": false,
+    "source": "routine",
+    "day": true,
+    "life": "awake",
+    "duration": 3.64
+  },
+  {
+    "line": "还记得月亮折纸日是什么意思吗？",
+    "reply": "按你教我的说法，「月亮折纸日」就是把没说出口的愿望折成纸船。",
+    "reset": true,
+    "elapsed": 0.002,
+    "moves": [
+      {
+        "kind": "gaze",
+        "args": {
+          "target": "user",
+          "xyz": [
+            0,
+            1.56,
+            1.65
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "duration": 0.46
+        }
+      },
+      {
+        "kind": "gesture",
+        "args": {
+          "name": "smile",
+          "label": "微笑",
+          "duration": 1.85
+        }
+      }
+    ],
+    "emotion": {
+      "name": "平静",
+      "tone": "放松",
+      "expression": "soft",
+      "coexisting": [],
+      "intensity": 0.402
+    },
+    "holding": false,
+    "source": "memory",
+    "day": true,
+    "life": "awake",
+    "duration": 5.48
+  }
+]

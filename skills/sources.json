@@ -1,0 +1,148 @@
+{
+  "bdi": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "revision": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+    "path": "skills/bdi-mental-states/SKILL.md",
+    "sha256": "2a68bf11815b166a508141c6ecb24a2007808e6d46557c0b111bb9b10b87cbe6",
+    "license": "licenses/muratcankoylan.txt"
+  },
+  "memory": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "revision": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+    "path": "skills/memory-systems/SKILL.md",
+    "sha256": "9e2b38ffe9474ba19c93b3d75c80e683705d82e8a4b59af16d603d133bab8d2f",
+    "license": "licenses/muratcankoylan.txt"
+  },
+  "compression": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "revision": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+    "path": "skills/context-compression/SKILL.md",
+    "sha256": "0af9be7b7f837997ab127fcecf1c8a62f1ae0116e0028e04f2b5b7ec72e84f15",
+    "license": "licenses/muratcankoylan.txt"
+  },
+  "degradation": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "revision": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+    "path": "skills/context-degradation/SKILL.md",
+    "sha256": "4e1896f641ddc99cc9cb14322606c6133b9fd520c84d3af0541e64f553c7f928",
+    "license": "licenses/muratcankoylan.txt"
+  },
+  "tools": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "revision": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+    "path": "skills/tool-design/SKILL.md",
+    "sha256": "14f5a12b69113bc6450da69c5b4d408fe91601832ab1055ae25311339c84a06b",
+    "license": "licenses/muratcankoylan.txt"
+  },
+  "learning": {
+    "repository": "alirezarezvani/claude-skills",
+    "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "engineering/agent-memory/skills/agent-memory/SKILL.md",
+    "sha256": "46e15849d87c5022c775a9e3cbe8bddd04239ca7759e16b9ef5e297af7ed807a",
+    "license": "licenses/alirezarezvani.txt"
+  },
+  "humanizer": {
+    "repository": "jiji262/humanizer-chinese",
+    "revision": "1d6c08e10fbfe0e1b36ac784834451c6aae0a92c",
+    "path": "SKILL.md",
+    "sha256": "d582f32dd18f5dfcba881a65b8718ab293761ec6ea0a5fad14d81e2fe0899c1a",
+    "license": "licenses/jiji262.txt"
+  },
+  "memos-guide": {
+    "repository": "MemTensor/MemOS",
+    "revision": "3a16e5fe3048a209f722806f4123fa2e533588fd",
+    "path": "apps/memos-local-openclaw/skill/memos-memory-guide/SKILL.md",
+    "sha256": "3c131ce68982846aad0f2b1f68c15a569ea5f71a44246a9d1f742510dac52a74",
+    "license": "licenses/memos-guide.txt",
+    "use": "机制参考，技能说明针对林汐重写"
+  },
+  "dsh-cortex": {
+    "repository": "DSH-Cortex-Lab/DSH-Cortex",
+    "revision": "5d4148fa44167bbfbf37dd46fa561972d85f8685",
+    "path": "README.md",
+    "sha256": "7e55bcd391ae38cf7f85d6d01bdf94959e26ba2b471bd1bb77318d433bf81565",
+    "license": "licenses/dsh-cortex.txt",
+    "use": "机制参考，技能说明针对林汐重写"
+  },
+  "dsh-memory-pro": {
+    "repository": "QIANLING-0831/dsh-memory-pro",
+    "revision": "3ca9234596a1df7b2a2b82470f0a8c15412e29f1",
+    "path": "README.md",
+    "sha256": "41b366b9a689e50e7a21404887ce770fa5cd7599df07f516c1e5d7ca3ee7a5dd",
+    "license": "licenses/dsh-memory-pro.txt",
+    "use": "机制参考，技能说明针对林汐重写"
+  },
+  "affective-astrbot": {
+    "repository": "qsbb/astrbot_plugin_relationship",
+    "revision": "1818e2a6d841e9ded32968782e8f5d689b19e551",
+    "path": "README.md",
+    "sha256": "3c0eb8751c93d36af1592bdcd47ab5de4c51342dd48ff4790c7883d0652f1731",
+    "license": "licenses/affective-astrbot.txt",
+    "use": "机制参考，技能说明针对林汐重写"
+  },
+  "natural-talk": {
+    "repository": "chengzhi-c/natural-talk",
+    "revision": "f7733a686e8756fd0981af308f41fe7a1fd2f879",
+    "path": "SKILL.md",
+    "sha256": "b51ad14d8308710334bf95bef462716efdc4d453ec3e91f56f2bab00385d6cc8",
+    "license": "licenses/natural-talk.txt"
+  },
+  "humanizer-zh": {
+    "repository": "syw2039/humanizer-zh",
+    "revision": "72d73f9c8132817e21f66369de6925a659f9a6a6",
+    "path": "SKILL.md",
+    "sha256": "171758fed76b0c5f70ff5e2284bf2bd951749ff097ddd05f33e94597f52434f5",
+    "license": "licenses/humanizer-zh.txt"
+  },
+  "dsh-rsi": {
+    "repository": "wakeupnotfound/dsh-rsi",
+    "revision": "983e5c8f367e6d04cc431b495250c69076bf095e",
+    "path": "skills/rsi/SKILL.md",
+    "sha256": "b548aff35455b7a149b0fb3b0934aca561e468b6211081c92f75992ce6d6153b",
+    "license": "licenses/dsh-rsi.txt",
+    "use": "仅载入受限模块，场景说明为林汐重写"
+  },
+  "dsh-emotion-engine": {
+    "repository": "OrdinaryTu/dsh-emotion-engine",
+    "revision": "23794aa9e099036bce8137c4d6dbb7cd1b17b1c2",
+    "path": "engine.js",
+    "sha256": "59d4b3814237c0c64954a1ce80a35bb02a3efa57620de0f0a00c01fefd6e98d3",
+    "license": "licenses/dsh-emotion-engine.txt",
+    "use": "仅载入受限模块，场景说明为林汐重写"
+  },
+  "self-improvement-loops": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "revision": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+    "path": "skills/self-improvement-loops/SKILL.md",
+    "sha256": "de088dd42e92de999da54c6d1a17bed7daf3404688888482735deaa4f482d846",
+    "license": "licenses/muratcankoylan.txt",
+    "use": "按反馈试用、核验和撤回的机制参考，场景说明重写"
+  },
+  "continuous-learning-v2": {
+    "repository": "affaan-m/ECC",
+    "revision": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+    "path": "skills/continuous-learning-v2/SKILL.md",
+    "sha256": "c5492cc51a42d231e2843b55851104868a2221a659db108530b228eed0c03af3",
+    "license": "licenses/continuous-learning-v2.txt",
+    "version": "2.1.0",
+    "use": "按原方法为林汐重写。只加载项目内的中文技能，不执行上游钩子。"
+  },
+  "claudeception": {
+    "repository": "blader/Claudeception",
+    "revision": "62dbb91d1183a866b5cf40079265c825b2695843",
+    "path": "SKILL.md",
+    "sha256": "a2b636da2fc3464bf1cc7078a8753416188d6d5c798f540e81620a6e634b0067",
+    "license": "licenses/claudeception.txt",
+    "version": "3.0.0",
+    "use": "按原方法为林汐重写。只加载项目内的中文技能，不执行上游钩子。"
+  },
+  "reme-memory": {
+    "repository": "agentscope-ai/ReMe",
+    "revision": "0f2f673494a5f601462ae470d065e9597e56e9d8",
+    "path": "skills/reme_memory/SKILL.md",
+    "sha256": "f70bcd8b5d615bcd1b0fe4f7229b0c500e8fbe313ca7a1c65eb8bc6975a1c322",
+    "license": "licenses/reme-memory.txt",
+    "version": "0f2f6734",
+    "use": "按检索、回看原文和归纳的工作流重写中文提示，未安装 ReMe 的独立服务或工具。"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "mode": "live",
+  "seed": 8301,
+  "step_s": 2,
+  "span_s": 360,
+  "decisions": [
+    {
+      "phase": "planning",
+      "time": "07:01:14",
+      "error": "",
+      "title": "雨天的土色",
+      "steps": [
+        "window",
+        "plant",
+        "mix",
+        "draw",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "07:01:54",
+      "error": "",
+      "title": "雨天的土色",
+      "kind": "观察札记",
+      "results": 5,
+      "body": "窗玻璃还挂着雨水。房间里的台灯亮着。\n看了眼花盆，土壤湿度 33%。有些干了。\n我在数码画板把月白和松绿各取一半，得到 #8ab3a1。\n画了一幅雨里的桥，用了 #8ab3a1。\n我把刚才的观察写进了自己的小本子。",
+      "evidence": [
+        "窗玻璃还挂着雨水。房间里的台灯亮着。",
+        "看了眼花盆，土壤湿度 33%。有些干了。",
+        "我在数码画板把月白和松绿各取一半，得到 #8ab3a1。",
+        "画了一幅雨里的桥，用了 #8ab3a1。",
+        "我把刚才的观察写进了自己的小本子。"
+      ],
+      "feeling": "平静",
+      "share": "我把月白和松绿对半调开，画雨里的桥时，那颜色像盆土被雨水轻轻压暗了一点。",
+      "revisit": "mix"
+    }
+  ],
+  "search": [
+    {
+      "phase": "reading",
+      "time": "07:03:30",
+      "app": "bili",
+      "topic": "夜空",
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV1kT41187kD/"
+    }
+  ],
+  "activity": {
+    "music": 2,
+    "window": 1,
+    "plant": 1,
+    "mix": 1,
+    "draw": 1,
+    "write": 1
+  },
+  "first_activity_s": 62,
+  "ambient": {
+    "music": 2
+  },
+  "clock": [],
+  "messages": 0,
+  "works_retained": 2,
+  "projects_retained": 1,
+  "learned": 1,
+  "page_off": true,
+  "logic": {
+    "question": "请认真推理一下。甲乙丙三个盒子中只有一个装着画笔。甲上写着“画笔不在甲”，乙上写着“画笔在甲”，丙上写着“画笔不在丙”。恰好一句是真的。画笔在哪？说说关键依据。",
+    "answer": "画笔在丙盒。关键依据是甲和乙的话正好互相否定，所以两句话里必有一句真、一句假；既然总共只有一句真，丙的话就必须是假。“画笔不在丙”为假，就说明画笔在丙。验证一下：在丙时，甲真、乙假、丙假，正好只有一句真。",
+    "source": "model",
+    "seconds": 1.75
+  },
+  "interruption": "cancelled, no late speech"
+}

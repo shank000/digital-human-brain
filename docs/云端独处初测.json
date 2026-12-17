@@ -1,0 +1,68 @@
+{
+  "mode": "live",
+  "seed": 20261213,
+  "step_s": 2,
+  "span_s": 360,
+  "decisions": [
+    {
+      "phase": "planning",
+      "time": "07:01:50",
+      "error": "",
+      "title": "浇下去的水声",
+      "steps": [
+        "water",
+        "window",
+        "listen",
+        "write"
+      ]
+    },
+    {
+      "phase": "creating",
+      "time": "07:02:28",
+      "error": "",
+      "title": "浇下去的水声",
+      "kind": "观察札记",
+      "results": 4,
+      "body": "水从盆沿下去，先冒出一串小泡，土面慢慢暗下来。湿度计从 33 跳到 79，我盯着那几秒，听见的是窗玻璃上雨水滑落的细响，不是土里的声音。台灯照着盆边一圈湿痕。雨还在下，我把本子摊在沙发扶手上，记下：这次没浇到满格。",
+      "evidence": [
+        "浇过水，盆土湿度从 33% 到了 79%。",
+        "窗玻璃还挂着雨水。房间里的台灯亮着。",
+        "坐在沙发上听了一阵。窗外的雨还在下。",
+        "我把刚才的观察写进了自己的小本子。"
+      ]
+    }
+  ],
+  "search": [
+    {
+      "phase": "reading",
+      "time": "07:01:36",
+      "app": "bili",
+      "topic": "咖啡",
+      "error": "",
+      "link": "https://www.bilibili.com/video/BV1mA4y1U7tj/"
+    }
+  ],
+  "activity": {
+    "plant": 1,
+    "water": 1,
+    "window": 1,
+    "listen": 1,
+    "write": 1,
+    "music": 1,
+    "draw": 1
+  },
+  "first_activity_s": 62,
+  "clock": [],
+  "messages": 0,
+  "works_retained": 3,
+  "projects_retained": 1,
+  "learned": 1,
+  "page_off": true,
+  "logic": {
+    "question": "请认真推理一下。甲乙丙三个盒子中只有一个装着画笔。甲上写着“画笔不在甲”，乙上写着“画笔在甲”，丙上写着“画笔不在丙”。恰好一句是真的。画笔在哪？说说关键依据。",
+    "answer": "画笔在丙盒。关键依据是：甲说“不在甲”，乙说“在甲”，这两句正好互相否定，所以甲、乙里必有且只有一句真。题目又说三句里恰好一句真，那丙那句就必须是假。“画笔不在丙”为假，反过来就是画笔在丙。再代回去看，笔在丙时，甲真、乙假、丙假，正好一句真。",
+    "source": "model",
+    "seconds": 2.27
+  },
+  "interruption": "cancelled, no late speech"
+}

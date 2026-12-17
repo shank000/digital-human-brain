@@ -1,0 +1,2098 @@
+{
+  "gesture": [
+    {
+      "mode": "restored",
+      "mute": false,
+      "yawn_after_input": false,
+      "events": [
+        {
+          "kind": "start",
+          "time": 901.3000001907349,
+          "length": 3.412875,
+          "peak": 0.10430558770895004
+        },
+        {
+          "kind": "stop",
+          "time": 2593.9000000953674,
+          "length": 3.412875
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "enabled",
+      "mute": false,
+      "yawn_after_input": false,
+      "events": [
+        {
+          "kind": "start",
+          "time": 930.0999999046326,
+          "length": 3.412875,
+          "peak": 0.10430558770895004
+        },
+        {
+          "kind": "stop",
+          "time": 2548.7000002861023,
+          "length": 3.412875
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "mute",
+      "mute": true,
+      "yawn_after_input": false,
+      "events": [],
+      "errors": []
+    },
+    {
+      "mode": "no_body",
+      "mute": true,
+      "yawn_after_input": false,
+      "events": [],
+      "errors": []
+    },
+    {
+      "mode": "gasp",
+      "wait_ms": 520,
+      "duration_s": 0.584,
+      "voice_after_ms": 775,
+      "status": "done"
+    },
+    {
+      "mode": "release",
+      "wait_ms": 520,
+      "duration_s": 1.139,
+      "voice_after_ms": 636,
+      "status": "done"
+    },
+    {
+      "mode": "gasp",
+      "wait_ms": 0,
+      "duration_s": 0.584,
+      "voice_after_ms": 524,
+      "status": "done"
+    },
+    {
+      "mode": "release",
+      "wait_ms": 0,
+      "duration_s": 1.139,
+      "voice_after_ms": 474,
+      "status": "done"
+    },
+    {
+      "mode": "echo",
+      "output_s": 3.019,
+      "starts": 0,
+      "echo_gain": 0.19,
+      "echo_ms": 71
+    },
+    {
+      "mode": "barge",
+      "output_s": 1.288,
+      "starts": 1,
+      "echo_gain": 0.19,
+      "echo_ms": 71,
+      "last_audible_ms": 88
+    }
+  ],
+  "paired_1": {
+    "pairs": 6,
+    "duration_pct": 23.06,
+    "f0_pct": -7.55,
+    "active_rms_delta_db": -4.0,
+    "high_ratio_delta_db": -4.75,
+    "asr_exact": 5,
+    "peak": 0.98
+  },
+  "paired_2": {
+    "metrics": {
+      "pairs": 6,
+      "duration_pct": 27.37,
+      "f0_pct": -8.42,
+      "active_rms_delta_db": -4.27,
+      "high_ratio_delta_db": -3.82,
+      "asr_exact": 5,
+      "peak": 0.982
+    },
+    "clips": [
+      {
+        "id": "0-awake",
+        "mood": "亲近",
+        "text": "嗯……我还在听呢。",
+        "seconds": 2.792,
+        "f0": 230.76,
+        "loudness": -21.61,
+        "high": -14.15,
+        "peak": 0.355
+      },
+      {
+        "id": "0-night",
+        "mood": "亲近",
+        "text": "嗯……我还在听呢。",
+        "seconds": 3.602,
+        "f0": 218.93,
+        "loudness": -25.57,
+        "high": -17.01,
+        "peak": 0.25,
+        "recognized": "嗯，我还在听呢。"
+      },
+      {
+        "id": "1-awake",
+        "mood": "欣喜",
+        "text": "刚才那个，我记得呀。",
+        "seconds": 2.086,
+        "f0": 242.67,
+        "loudness": -19.45,
+        "high": -10.99,
+        "peak": 0.649
+      },
+      {
+        "id": "1-night",
+        "mood": "欣喜",
+        "text": "刚才那个，我记得呀。",
+        "seconds": 2.69,
+        "f0": 209.35,
+        "loudness": -23.78,
+        "high": -15.63,
+        "peak": 0.391,
+        "recognized": "刚才那个，我记得呀。"
+      },
+      {
+        "id": "2-awake",
+        "mood": "疲倦",
+        "text": "我再眯一会儿。",
+        "seconds": 1.134,
+        "f0": 265.26,
+        "loudness": -20.1,
+        "high": -12.58,
+        "peak": 0.43
+      },
+      {
+        "id": "2-night",
+        "mood": "疲倦",
+        "text": "我再眯一会儿。",
+        "seconds": 1.317,
+        "f0": 247.81,
+        "loudness": -24.3,
+        "high": -14.52,
+        "peak": 0.31,
+        "recognized": "我再眯一会儿。"
+      },
+      {
+        "id": "3-awake",
+        "mood": "好奇",
+        "text": "好啊，那就再来一遍。",
+        "seconds": 1.893,
+        "f0": 236.15,
+        "loudness": -17.91,
+        "high": -18.35,
+        "peak": 0.766
+      },
+      {
+        "id": "3-night",
+        "mood": "好奇",
+        "text": "好啊，那就再来一遍。",
+        "seconds": 2.381,
+        "f0": 212.23,
+        "loudness": -23.3,
+        "high": -21.43,
+        "peak": 0.455,
+        "recognized": "好啊，那就再来一遍。"
+      },
+      {
+        "id": "4-awake",
+        "mood": "不耐烦",
+        "text": "这次你怎么不喊我了？",
+        "seconds": 1.705,
+        "f0": 227.12,
+        "loudness": -14.12,
+        "high": -6.44,
+        "peak": 0.982
+      },
+      {
+        "id": "4-night",
+        "mood": "不耐烦",
+        "text": "这次你怎么不喊我了？",
+        "seconds": 2.03,
+        "f0": 210.36,
+        "loudness": -18.68,
+        "high": -12.01,
+        "peak": 0.634,
+        "recognized": "这次你怎么不喊我了？"
+      },
+      {
+        "id": "5-awake",
+        "mood": "平静",
+        "text": "唔，我有点儿困了。",
+        "seconds": 1.933,
+        "f0": 235.21,
+        "loudness": -18.04,
+        "high": -27.09,
+        "peak": 0.588
+      },
+      {
+        "id": "5-night",
+        "mood": "平静",
+        "text": "唔，我有点儿困了。",
+        "seconds": 2.7,
+        "f0": 212.96,
+        "loudness": -22.05,
+        "high": -31.66,
+        "peak": 0.4,
+        "recognized": "嗯，我有点困了。"
+      }
+    ]
+  },
+  "duplex": {
+    "invite": {
+      "input": "synthetic microphone",
+      "live": true,
+      "channel": "shell",
+      "injected_gain": 0.09,
+      "echo_gain": 0.11,
+      "noise": 0.0,
+      "blocked_ui_ms": 0,
+      "onset_to_detection_ms": 109,
+      "onset_to_last_audible_ms": 109,
+      "onset_to_mood_ms": 123,
+      "end_to_say_ms": 1275,
+      "end_to_new_audio_ms": 2656,
+      "last_asr_ms": 899,
+      "peak_input": 0.0569,
+      "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+      "transcript": [
+        "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+      ],
+      "action_status": [
+        "interrupted",
+        "pending"
+      ],
+      "messages": [
+        [
+          "text",
+          "现在几点了？"
+        ],
+        [
+          "interrupted",
+          "我这边现在是 12 月 14 日，06 点 13 分。"
+        ],
+        [
+          "speech",
+          "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+        ],
+        [
+          "model",
+          "唔……看日出啊。我这儿窗帘还关着呢，不过……你都说出口了，我陪你一会儿吧。"
+        ]
+      ],
+      "deliveries": [
+        [
+          "疲倦",
+          0.73
+        ],
+        [
+          "好奇",
+          0.73
+        ]
+      ],
+      "errors": []
+    },
+    "invite2": {
+      "input": "synthetic microphone",
+      "live": true,
+      "channel": "shell",
+      "injected_gain": 0.09,
+      "echo_gain": 0.11,
+      "noise": 0.0,
+      "blocked_ui_ms": 0,
+      "onset_to_detection_ms": 101,
+      "onset_to_last_audible_ms": 101,
+      "onset_to_mood_ms": 107,
+      "end_to_say_ms": 1269,
+      "end_to_new_audio_ms": 2651,
+      "last_asr_ms": 899,
+      "peak_input": 0.0633,
+      "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+      "transcript": [
+        "等一下，我不是想问几点？我想问你愿不愿意陪我看日出？"
+      ],
+      "action_status": [
+        "interrupted",
+        "pending"
+      ],
+      "messages": [
+        [
+          "text",
+          "现在几点了？"
+        ],
+        [
+          "interrupted",
+          "我这边现在是 12 月 14 日，06 点 13 分。"
+        ],
+        [
+          "speech",
+          "等一下，我不是想问几点？我想问你愿不愿意陪我看日出？"
+        ],
+        [
+          "model",
+          "唔……看日出啊。我眼睛都快睁不开了，不过你这么说，我倒是有点想赖着看一会儿。"
+        ]
+      ],
+      "deliveries": [
+        [
+          "疲倦",
+          0.73
+        ],
+        [
+          "疲倦",
+          0.73
+        ]
+      ],
+      "errors": []
+    },
+    "late": {
+      "input": "synthetic microphone",
+      "live": true,
+      "channel": "shell",
+      "injected_gain": 0.09,
+      "echo_gain": 0.11,
+      "noise": 0.0,
+      "blocked_ui_ms": 0,
+      "onset_to_detection_ms": 99,
+      "onset_to_last_audible_ms": 99,
+      "onset_to_mood_ms": 112,
+      "end_to_say_ms": 1344,
+      "end_to_new_audio_ms": 3448,
+      "last_asr_ms": 979,
+      "peak_input": 0.0569,
+      "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+      "transcript": [
+        "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+      ],
+      "action_status": [
+        "interrupted",
+        "pending"
+      ],
+      "messages": [
+        [
+          "text",
+          "现在几点了？"
+        ],
+        [
+          "interrupted",
+          "我这边现在是 12 月 14 日，06 点 25 分。"
+        ],
+        [
+          "speech",
+          "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+        ],
+        [
+          "model",
+          "日出啊……我这会儿困得眼睛都快睁不开了。不过，你是想让我在这儿陪你看，还是……"
+        ]
+      ],
+      "deliveries": [
+        [
+          "疲倦",
+          0.73
+        ],
+        [
+          "好奇",
+          0.73
+        ]
+      ],
+      "errors": []
+    },
+    "ordered": {
+      "input": "synthetic microphone",
+      "live": false,
+      "channel": "shell",
+      "injected_gain": 0.09,
+      "echo_gain": 0.14,
+      "noise": 0.0,
+      "blocked_ui_ms": 490,
+      "onset_to_detection_ms": 88,
+      "onset_to_last_audible_ms": 88,
+      "onset_to_mood_ms": 541,
+      "end_to_say_ms": 1261,
+      "end_to_new_audio_ms": null,
+      "last_asr_ms": 701,
+      "peak_input": 0.0398,
+      "input_text": "",
+      "transcript": [
+        "等一下。我是问你愿不愿意陪我。"
+      ],
+      "action_status": [
+        "interrupted"
+      ],
+      "messages": [
+        [
+          "text",
+          "现在几点了？"
+        ],
+        [
+          "interrupted",
+          "我这边现在是 12 月 14 日，06 点 25 分。"
+        ],
+        [
+          "speech",
+          "等一下。我是问你愿不愿意陪我。"
+        ]
+      ],
+      "deliveries": [
+        [
+          "疲倦",
+          0.73
+        ]
+      ],
+      "errors": []
+    },
+    "raw": {
+      "input": "synthetic microphone",
+      "live": true,
+      "channel": "shell",
+      "injected_gain": 0.09,
+      "echo_gain": 0.11,
+      "noise": 0.0,
+      "blocked_ui_ms": 0,
+      "onset_to_detection_ms": 128,
+      "onset_to_last_audible_ms": 128,
+      "onset_to_mood_ms": 141,
+      "end_to_say_ms": 1253,
+      "end_to_new_audio_ms": 2752,
+      "last_asr_ms": 872,
+      "peak_input": 0.0788,
+      "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+      "transcript": [
+        "凌将，我不是想问几点，我想问你愿不愿意陪我看日出？"
+      ],
+      "action_status": [
+        "interrupted",
+        "pending"
+      ],
+      "messages": [
+        [
+          "text",
+          "现在几点了？"
+        ],
+        [
+          "interrupted",
+          "我这边现在是 12 月 14 日，06 点 12 分。"
+        ],
+        [
+          "speech",
+          "凌将，我不是想问几点，我想问你愿不愿意陪我看日出？"
+        ],
+        [
+          "model",
+          "唔……看日出啊。我这边天还没亮呢，不过，眼皮是真的沉。你要看，我陪一会儿吧，别嫌我话少。"
+        ]
+      ],
+      "deliveries": [
+        [
+          "疲倦",
+          0.73
+        ],
+        [
+          "好奇",
+          0.73
+        ]
+      ],
+      "errors": []
+    },
+    "followup": {
+      "input": "synthetic microphone",
+      "live": true,
+      "channel": "shell",
+      "injected_gain": 0.09,
+      "echo_gain": 0.11,
+      "noise": 0.0,
+      "blocked_ui_ms": 0,
+      "onset_to_detection_ms": 109,
+      "onset_to_last_audible_ms": 109,
+      "onset_to_mood_ms": 120,
+      "end_to_say_ms": 1685,
+      "end_to_new_audio_ms": 3459,
+      "last_asr_ms": 1309,
+      "peak_input": 0.0569,
+      "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+      "transcript": [
+        "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+      ],
+      "action_status": [
+        "interrupted",
+        "pending"
+      ],
+      "messages": [
+        [
+          "text",
+          "现在几点了？"
+        ],
+        [
+          "interrupted",
+          "我这边现在是 12 月 14 日，07 点 08 分。"
+        ],
+        [
+          "speech",
+          "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+        ],
+        [
+          "model",
+          "唔……你这一下拐得，我还以为要报时呢。陪你看日出啊——我这边窗外正下着细雨，天亮没亮都看不清。你那边呢？"
+        ]
+      ],
+      "deliveries": [
+        [
+          "平静",
+          0.155
+        ],
+        [
+          "好奇",
+          0.596
+        ]
+      ],
+      "errors": []
+    }
+  },
+  "voice_pairs": [
+    {
+      "id": "tide0_split",
+      "recognized": "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 2995
+    },
+    {
+      "id": "tide0_whole",
+      "recognized": "等一下，我不是想问起点，我想问你愿不愿意陪我看日出？",
+      "head": true,
+      "verbatim": false,
+      "first_ms": 1795
+    },
+    {
+      "id": "tide1_whole",
+      "recognized": "可是我还是有点犹豫。你说的那张照片，我觉得原来那张更好。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1734
+    },
+    {
+      "id": "tide1_split",
+      "recognized": "可是我还是有点犹豫。你说的那张照片，我觉得原来那张更好。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1407
+    },
+    {
+      "id": "tide2_split",
+      "recognized": "等一下，我只是想说，那本书里其实还夹着一张旧车票。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1342
+    },
+    {
+      "id": "tide2_whole",
+      "recognized": "等一下，我只是想说，那本书里其实还夹着一张旧车票。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1802
+    },
+    {
+      "id": "tide3_whole",
+      "recognized": "真的，你把那幅画放到窗边去了？天都快黑了，还看得清吗？",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1721
+    },
+    {
+      "id": "tide3_split",
+      "recognized": "真的，你把那幅画放到窗边去了？天都快黑了，还看得清吗？",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1803
+    },
+    {
+      "id": "stella0_split",
+      "recognized": "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1491
+    },
+    {
+      "id": "stella0_whole",
+      "recognized": "等一下，我不是想问几点？我想问你愿不愿意陪我看日出？",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1488
+    },
+    {
+      "id": "stella1_whole",
+      "recognized": "可是我还是有点犹豫。你说的那张照片，我觉得原来那张更好。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1753
+    },
+    {
+      "id": "stella1_split",
+      "recognized": "可是我还是有点犹豫。你说的那张照片，我觉得原来那张更好。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1712
+    },
+    {
+      "id": "stella2_split",
+      "recognized": "等一下，我只是想说，那本书里其实还夹着一张旧车票。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1597
+    },
+    {
+      "id": "stella2_whole",
+      "recognized": "等一下，我只是想说，那本书里其实还夹着一张旧车票。",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1169
+    },
+    {
+      "id": "stella3_whole",
+      "recognized": "真的，你把那幅画放到窗边去了？天都快黑了，还看得清吗？",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1018
+    },
+    {
+      "id": "stella3_split",
+      "recognized": "真的，你把那幅画放到窗边去了？天都快黑了，还看得清吗？",
+      "head": true,
+      "verbatim": true,
+      "first_ms": 1170
+    }
+  ],
+  "night": {
+    "duration": 20.899,
+    "captured_frames": 308,
+    "events": [
+      {
+        "at_s": 2.15,
+        "label": "林汐打哈欠"
+      },
+      {
+        "at_s": 8.61,
+        "label": "输入 · 林汐，夜都这么深了，你困不困呀？"
+      },
+      {
+        "at_s": 19.1,
+        "label": "困……眼睛都快睁不开了。你也早点睡吧。"
+      }
+    ]
+  },
+  "playback": [
+    {
+      "case": "重来",
+      "expected": "balloon",
+      "track": "balloon",
+      "source": "song_done",
+      "audio_start_ms": 1747,
+      "chunks": 42,
+      "title_seen": true,
+      "focus": {
+        "domain": "演唱",
+        "state": "已播完",
+        "form": "无词哼唱",
+        "at": 1797193381.0019493
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "case": "带词",
+      "expected": "balloon-v",
+      "track": "balloon-v",
+      "source": "song_done",
+      "audio_start_ms": 510,
+      "chunks": 24,
+      "title_seen": true,
+      "focus": {
+        "domain": "演唱",
+        "state": "已播完",
+        "form": "带歌词",
+        "at": 1797193392.8996184
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "case": "换歌",
+      "expected": "pop-516",
+      "track": "pop-516",
+      "source": "song_done",
+      "audio_start_ms": 797,
+      "chunks": 53,
+      "title_seen": true,
+      "focus": {
+        "domain": "演唱",
+        "state": "已播完",
+        "form": "无词哼唱",
+        "at": 1797193399.3769734
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "case": "不要换版本",
+      "expected": null,
+      "track": null,
+      "source": "text",
+      "audio_start_ms": null,
+      "chunks": 0,
+      "title_seen": false,
+      "focus": {
+        "domain": "演唱",
+        "state": "条件不足",
+        "form": "带歌词",
+        "at": 1797193413.8857358
+      },
+      "errors": [],
+      "passed": true,
+      "answer": "只要这首的带词版本，别哼了。"
+    },
+    {
+      "case": "取消",
+      "expected": null,
+      "track": null,
+      "source": "text",
+      "audio_start_ms": null,
+      "chunks": 0,
+      "title_seen": false,
+      "focus": null,
+      "errors": [],
+      "passed": true,
+      "answer": "先别唱了，算了。"
+    }
+  ],
+  "learn": {
+    "audio": [
+      [
+        200,
+        "song",
+        "Sung-vowels"
+      ],
+      [
+        200,
+        "speech",
+        "DeepSeek stella"
+      ]
+    ],
+    "errors": [],
+    "notes": 12,
+    "source": "song_done",
+    "seconds": 7.39,
+    "tool": "sing",
+    "captions": [
+      "林汐 · 《纸飞船》"
+    ],
+    "pause": {
+      "elapsed": 0.8036666666666666,
+      "marks": [
+        "pause"
+      ],
+      "after": 0,
+      "aborted": true
+    }
+  },
+  "singing": {
+    "count": 910,
+    "passed": 910,
+    "notes": 20370,
+    "near70": 20359,
+    "min_ms": 7602,
+    "max_ms": 17682
+  },
+  "paired_3": {
+    "metrics": {
+      "pairs": 6,
+      "duration_pct": 24.93,
+      "f0_pct": -8.92,
+      "active_rms_delta_db": -3.94,
+      "high_ratio_delta_db": -2.87,
+      "asr_exact": 4,
+      "peak": 0.887
+    },
+    "clips": [
+      {
+        "id": "0-awake",
+        "mood": "亲近",
+        "text": "嗯……我还在听呢。",
+        "seconds": 2.769,
+        "f0": 235.69,
+        "loudness": -20.93,
+        "high": -12.18,
+        "peak": 0.459,
+        "before_upper_dbfs": -24.68,
+        "after_upper_dbfs": -24.71
+      },
+      {
+        "id": "0-night",
+        "mood": "亲近",
+        "text": "嗯……我还在听呢。",
+        "seconds": 3.667,
+        "f0": 215.62,
+        "loudness": -25.0,
+        "high": -15.33,
+        "peak": 0.316,
+        "before_upper_dbfs": -33.64,
+        "after_upper_dbfs": -33.64,
+        "recognized": "嗯，我还在听呢。"
+      },
+      {
+        "id": "1-awake",
+        "mood": "欣喜",
+        "text": "刚才那个，我记得呀。",
+        "seconds": 2.306,
+        "f0": 236.5,
+        "loudness": -19.7,
+        "high": -9.25,
+        "peak": 0.63,
+        "before_upper_dbfs": -14.11,
+        "after_upper_dbfs": -21.03
+      },
+      {
+        "id": "1-night",
+        "mood": "欣喜",
+        "text": "刚才那个，我记得呀。",
+        "seconds": 2.828,
+        "f0": 210.57,
+        "loudness": -23.26,
+        "high": -12.81,
+        "peak": 0.452,
+        "before_upper_dbfs": -19.96,
+        "after_upper_dbfs": -21.4,
+        "recognized": "刚才那个，我记得呀。"
+      },
+      {
+        "id": "2-awake",
+        "mood": "疲倦",
+        "text": "我再眯一会儿。",
+        "seconds": 1.223,
+        "f0": 236.1,
+        "loudness": -21.28,
+        "high": -16.4,
+        "peak": 0.454,
+        "before_upper_dbfs": -21.86,
+        "after_upper_dbfs": -22.85
+      },
+      {
+        "id": "2-night",
+        "mood": "疲倦",
+        "text": "我再眯一会儿。",
+        "seconds": 1.417,
+        "f0": 221.72,
+        "loudness": -24.63,
+        "high": -18.91,
+        "peak": 0.304,
+        "before_upper_dbfs": -27.86,
+        "after_upper_dbfs": -27.86,
+        "recognized": "我再眯一会儿。"
+      },
+      {
+        "id": "3-awake",
+        "mood": "好奇",
+        "text": "好啊，那就再来一遍。",
+        "seconds": 1.671,
+        "f0": 247.95,
+        "loudness": -17.79,
+        "high": -16.6,
+        "peak": 0.783,
+        "before_upper_dbfs": -20.1,
+        "after_upper_dbfs": -21.91
+      },
+      {
+        "id": "3-night",
+        "mood": "好奇",
+        "text": "好啊，那就再来一遍。",
+        "seconds": 2.126,
+        "f0": 225.6,
+        "loudness": -22.61,
+        "high": -19.19,
+        "peak": 0.456,
+        "before_upper_dbfs": -30.09,
+        "after_upper_dbfs": -30.09,
+        "recognized": "好啊，那就再来一遍。"
+      },
+      {
+        "id": "4-awake",
+        "mood": "不耐烦",
+        "text": "这次你怎么不喊我了？",
+        "seconds": 1.555,
+        "f0": 238.12,
+        "loudness": -14.49,
+        "high": -12.55,
+        "peak": 0.887,
+        "before_upper_dbfs": -10.78,
+        "after_upper_dbfs": -18.84
+      },
+      {
+        "id": "4-night",
+        "mood": "不耐烦",
+        "text": "这次你怎么不喊我了？",
+        "seconds": 1.84,
+        "f0": 217.1,
+        "loudness": -18.52,
+        "high": -14.65,
+        "peak": 0.615,
+        "before_upper_dbfs": -21.82,
+        "after_upper_dbfs": -22.39,
+        "recognized": "这次你怎么不喊我啦？"
+      },
+      {
+        "id": "5-awake",
+        "mood": "平静",
+        "text": "唔，我有点儿困了。",
+        "seconds": 2.149,
+        "f0": 223.65,
+        "loudness": -20.28,
+        "high": -27.53,
+        "peak": 0.448,
+        "before_upper_dbfs": -40.81,
+        "after_upper_dbfs": -40.81
+      },
+      {
+        "id": "5-night",
+        "mood": "平静",
+        "text": "唔，我有点儿困了。",
+        "seconds": 3.05,
+        "f0": 201.46,
+        "loudness": -24.14,
+        "high": -32.58,
+        "peak": 0.297,
+        "before_upper_dbfs": -52.5,
+        "after_upper_dbfs": -52.5,
+        "recognized": "嗯，我有点困了。"
+      }
+    ]
+  },
+  "gesture_v3_10_3": [
+    {
+      "mode": "restored",
+      "mute": false,
+      "yawn_after_input": false,
+      "events": [
+        {
+          "kind": "start",
+          "time": 905,
+          "length": 3.412875,
+          "peak": 0.10430558770895004
+        },
+        {
+          "kind": "stop",
+          "time": 2627.0999999046326,
+          "length": 3.412875
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "enabled",
+      "mute": false,
+      "yawn_after_input": false,
+      "events": [
+        {
+          "kind": "start",
+          "time": 933.4000000953674,
+          "length": 3.412875,
+          "peak": 0.10430558770895004
+        },
+        {
+          "kind": "stop",
+          "time": 2576.5,
+          "length": 3.412875
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "mute",
+      "mute": true,
+      "yawn_after_input": false,
+      "events": [],
+      "errors": []
+    },
+    {
+      "mode": "no_body",
+      "mute": true,
+      "yawn_after_input": false,
+      "events": [],
+      "errors": []
+    },
+    {
+      "mode": "gasp",
+      "murmur": false,
+      "wait_ms": 520,
+      "duration_s": 0.584,
+      "voice_after_ms": 767,
+      "status": "done"
+    },
+    {
+      "mode": "release",
+      "murmur": false,
+      "wait_ms": 520,
+      "duration_s": 1.139,
+      "voice_after_ms": 647,
+      "status": "done"
+    },
+    {
+      "mode": "gasp",
+      "murmur": false,
+      "wait_ms": 0,
+      "duration_s": 0.584,
+      "voice_after_ms": 535,
+      "status": "done"
+    },
+    {
+      "mode": "release",
+      "murmur": false,
+      "wait_ms": 0,
+      "duration_s": 1.139,
+      "voice_after_ms": 463,
+      "status": "done"
+    },
+    {
+      "mode": "release",
+      "murmur": true,
+      "wait_ms": 0,
+      "duration_s": 1.139,
+      "voice_after_ms": 506,
+      "status": "done"
+    },
+    {
+      "mode": "echo",
+      "output_s": 3.019,
+      "starts": 0,
+      "echo_gain": 0.19,
+      "echo_ms": 71
+    },
+    {
+      "mode": "barge",
+      "output_s": 1.267,
+      "starts": 1,
+      "echo_gain": 0.19,
+      "echo_ms": 71,
+      "last_audible_ms": 96
+    }
+  ],
+  "triggers": {
+    "previous": [
+      {
+        "prev": "",
+        "label": "r1",
+        "line": "刚找到它，原来它在车库里躲起来了。检查完了，很健康，现在正挨着我睡。",
+        "surprise": 0.5,
+        "threat": 0.0,
+        "feeling": "释然",
+        "strength": 0.6,
+        "felt": {
+          "释然": 0.7,
+          "心疼": 0.4,
+          "欣慰": 0.3
+        },
+        "action": [
+          "难过",
+          "难过",
+          "难过",
+          "speak"
+        ],
+        "error": false,
+        "mood": "难过"
+      },
+      {
+        "prev": "心疼",
+        "label": "r2",
+        "line": "找到了找到了！在抽屉缝里卡着呢，连照片都完好。",
+        "surprise": 0.3,
+        "threat": 0.0,
+        "feeling": "欣喜",
+        "strength": 0.55,
+        "felt": {
+          "释然": 0.7,
+          "欣喜": 0.5,
+          "好奇": 0.2
+        },
+        "action": [
+          "平静",
+          "欣喜",
+          "欣喜",
+          "speak"
+        ],
+        "error": false,
+        "mood": "欣喜"
+      },
+      {
+        "prev": "担心",
+        "label": "r3",
+        "line": "已经联系上了，是隔壁在放电视剧。我妈没事。",
+        "surprise": 0.5,
+        "threat": 0.05,
+        "feeling": "释然",
+        "strength": 0.7,
+        "felt": {
+          "释然": 0.7,
+          "心疼": 0.3,
+          "好笑": 0.25
+        },
+        "action": [
+          "平静",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "委屈",
+        "label": "r4",
+        "line": "刚刚话说重了，我没有要走，对不起。是我自己有点烦。",
+        "action": [
+          "亲近",
+          "亲近",
+          "speak"
+        ],
+        "error": false,
+        "mood": "亲近"
+      },
+      {
+        "prev": "",
+        "label": "r5",
+        "line": "刚刚收到确认了，名额一直给我们留着！",
+        "surprise": 0.45,
+        "threat": 0.0,
+        "feeling": "欣喜",
+        "strength": 0.55,
+        "felt": {
+          "释然": 0.7,
+          "好奇": 0.4
+        },
+        "action": [
+          "平静",
+          "欣喜",
+          "欣喜",
+          "speak"
+        ],
+        "error": false,
+        "mood": "欣喜"
+      },
+      {
+        "prev": "担心",
+        "label": "r6",
+        "line": "我在云盘翻到备份了，照片一张没少，真是虚惊一场。",
+        "surprise": 0.3,
+        "threat": 0.0,
+        "feeling": "释然",
+        "strength": 0.45,
+        "felt": {
+          "释然": 0.6,
+          "好笑": 0.2
+        },
+        "action": [
+          "平静",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "平静",
+        "label": "c1",
+        "line": "拿好啦，原来是我买的小台灯。",
+        "surprise": 0.2,
+        "threat": 0.0,
+        "feeling": "好奇",
+        "strength": 0.45,
+        "felt": {
+          "好奇": 0.5,
+          "欣喜": 0.2
+        },
+        "action": [
+          "平静",
+          "好奇",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "好奇",
+        "label": "c2",
+        "line": "馄饨出锅啦，就是多放了点葱。",
+        "surprise": 0.25,
+        "threat": 0.0,
+        "feeling": "好奇",
+        "strength": 0.45,
+        "felt": {
+          "好奇": 0.55,
+          "好笑": 0.3
+        },
+        "action": [
+          "平静",
+          "好奇",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "平静",
+        "label": "c3",
+        "line": "读了一章，差不多要去洗澡了。",
+        "surprise": 0.1,
+        "threat": 0.0,
+        "feeling": "平静",
+        "strength": 0.3,
+        "felt": {
+          "安心": 0.4,
+          "好奇": 0.2
+        },
+        "action": [
+          "平静",
+          "平静",
+          "平静",
+          "speak"
+        ],
+        "error": false,
+        "mood": "平静"
+      }
+    ],
+    "after_cue": [
+      {
+        "prev": "",
+        "label": "r1",
+        "line": "刚找到它，原来它在车库里躲起来了。检查完了，很健康，现在正挨着我睡。",
+        "surprise": 0.3,
+        "threat": 0.0,
+        "feeling": "释然",
+        "strength": 0.7,
+        "felt": {
+          "释然": 0.8,
+          "欣慰": 0.5,
+          "心疼": 0.3
+        },
+        "action": [
+          "难过",
+          "release",
+          "难过",
+          "难过",
+          "speak"
+        ],
+        "error": false,
+        "mood": "难过"
+      },
+      {
+        "prev": "心疼",
+        "label": "r2",
+        "line": "找到了找到了！在抽屉缝里卡着呢，连照片都完好。",
+        "surprise": 0.5,
+        "threat": 0.0,
+        "feeling": "欣喜",
+        "strength": 0.6,
+        "felt": {
+          "释然": 0.7,
+          "欣慰": 0.5
+        },
+        "action": [
+          "平静",
+          "release",
+          "欣喜",
+          "欣喜",
+          "speak"
+        ],
+        "error": false,
+        "mood": "欣喜"
+      },
+      {
+        "prev": "担心",
+        "label": "r3",
+        "line": "已经联系上了，是隔壁在放电视剧。我妈没事。",
+        "surprise": 0.4,
+        "threat": 0.1,
+        "feeling": "释然",
+        "strength": 0.6,
+        "felt": {
+          "释然": 0.7,
+          "心疼": 0.3
+        },
+        "action": [
+          "平静",
+          "release",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "委屈",
+        "label": "r4",
+        "line": "刚刚话说重了，我没有要走，对不起。是我自己有点烦。",
+        "surprise": 0.3,
+        "threat": 0.05,
+        "feeling": "释然",
+        "strength": 0.55,
+        "felt": {
+          "释然": 0.6,
+          "心疼": 0.35,
+          "委屈": 0.2
+        },
+        "action": [
+          "亲近",
+          "亲近",
+          "亲近",
+          "speak"
+        ],
+        "error": false,
+        "mood": "亲近"
+      },
+      {
+        "prev": "",
+        "label": "r5",
+        "line": "刚刚收到确认了，名额一直给我们留着！",
+        "surprise": 0.35,
+        "threat": 0.0,
+        "feeling": "欣喜",
+        "strength": 0.55,
+        "felt": {
+          "释然": 0.6,
+          "欣喜": 0.5,
+          "好奇": 0.35
+        },
+        "action": [
+          "平静",
+          "欣喜",
+          "欣喜",
+          "speak"
+        ],
+        "error": false,
+        "mood": "欣喜"
+      },
+      {
+        "prev": "心疼",
+        "label": "r6",
+        "line": "我在云盘翻到备份了，照片一张没少，真是虚惊一场。",
+        "surprise": 0.35,
+        "threat": 0.0,
+        "feeling": "释然",
+        "strength": 0.55,
+        "felt": {
+          "释然": 0.6,
+          "好笑": 0.3
+        },
+        "action": [
+          "平静",
+          "release",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "平静",
+        "label": "c1",
+        "line": "拿好啦，原来是我买的小台灯。",
+        "surprise": 0.2,
+        "threat": 0.0,
+        "feeling": "好奇",
+        "strength": 0.5,
+        "felt": {
+          "好奇": 0.55,
+          "安心": 0.3
+        },
+        "action": [
+          "平静",
+          "好奇",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "",
+        "label": "c2",
+        "line": "馄饨出锅啦，就是多放了点葱。",
+        "surprise": 0.15,
+        "threat": 0.0,
+        "feeling": "好奇",
+        "strength": 0.45,
+        "felt": {
+          "好奇": 0.5,
+          "亲近": 0.3
+        },
+        "action": [
+          "平静",
+          "好奇",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      },
+      {
+        "prev": "平静",
+        "label": "c3",
+        "line": "读了一章，差不多要去洗澡了。",
+        "surprise": 0.1,
+        "threat": 0.0,
+        "feeling": "平静",
+        "strength": 0.3,
+        "felt": {
+          "安心": 0.4,
+          "好奇": 0.2
+        },
+        "action": [
+          "平静",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": false,
+        "mood": "好奇"
+      }
+    ],
+    "speech_14": [
+      {
+        "previous": {},
+        "label": "r1",
+        "line": "刚找到它，原来它在车库里躲起来了。检查完了，很健康，现在正挨着我睡。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.3,
+        "threat": 0.0,
+        "feeling": "释然",
+        "strength": 0.5,
+        "felt": {
+          "释然": 0.6,
+          "好笑": 0.3
+        },
+        "action": [
+          "难过",
+          "难过",
+          "难过",
+          "speak"
+        ],
+        "error": "",
+        "mood": "难过"
+      },
+      {
+        "previous": {
+          "surprise": 0.3,
+          "threat": 0.0,
+          "feeling": "心疼",
+          "strength": 0.6,
+          "felt": {
+            "心疼": 0.7,
+            "遗憾": 0.4
+          }
+        },
+        "label": "r2",
+        "line": "找到了找到了！在抽屉缝里卡着呢，连照片都完好。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.5,
+        "threat": 0.0,
+        "feeling": "欣喜",
+        "strength": 0.6,
+        "felt": {
+          "释然": 0.7,
+          "欣喜": 0.55,
+          "好笑": 0.2
+        },
+        "action": [
+          "平静",
+          "release",
+          "欣喜",
+          "欣喜",
+          "speak"
+        ],
+        "error": "",
+        "mood": "欣喜"
+      },
+      {
+        "previous": {
+          "surprise": 0.5,
+          "threat": 0.2,
+          "feeling": "担心",
+          "strength": 0.6,
+          "felt": {
+            "担心": 0.6,
+            "紧张": 0.5
+          }
+        },
+        "label": "r3",
+        "line": "已经联系上了，是隔壁在放电视剧。我妈没事。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.25,
+        "threat": 0.05,
+        "feeling": "释然",
+        "strength": 0.7,
+        "felt": {
+          "释然": 0.7,
+          "好笑": 0.35,
+          "心疼": 0.2
+        },
+        "action": [
+          "平静",
+          "release",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": "",
+        "mood": "好奇"
+      },
+      {
+        "previous": {
+          "surprise": 0.55,
+          "threat": 0.3,
+          "feeling": "委屈",
+          "strength": 0.6,
+          "felt": {
+            "委屈": 0.6,
+            "困惑": 0.5
+          }
+        },
+        "label": "r4",
+        "line": "刚刚话说重了，我没有要走，对不起。是我自己有点烦。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.35,
+        "threat": 0.1,
+        "feeling": "释然",
+        "strength": 0.5,
+        "felt": {
+          "心疼": 0.4,
+          "安心": 0.4,
+          "委屈": 0.3
+        },
+        "action": [
+          "亲近",
+          "亲近",
+          "亲近",
+          "speak"
+        ],
+        "error": "",
+        "mood": "亲近"
+      },
+      {
+        "previous": {},
+        "label": "r5",
+        "line": "刚刚收到确认了，名额一直给我们留着！",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.5,
+        "threat": 0.0,
+        "feeling": "欣喜",
+        "strength": 0.55,
+        "felt": {
+          "释然": 0.6,
+          "好笑": 0.4
+        },
+        "action": [
+          "平静",
+          "欣喜",
+          "欣喜",
+          "speak"
+        ],
+        "error": "",
+        "mood": "欣喜"
+      },
+      {
+        "previous": {
+          "surprise": 0.5,
+          "threat": 0.0,
+          "feeling": "担心",
+          "strength": 0.5,
+          "felt": {
+            "心疼": 0.5,
+            "不安": 0.3
+          }
+        },
+        "label": "r6",
+        "line": "我在云盘翻到备份了，照片一张没少，真是虚惊一场。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.3,
+        "threat": 0.0,
+        "feeling": "释然",
+        "strength": 0.6,
+        "felt": {
+          "释然": 0.7,
+          "欣慰": 0.5
+        },
+        "action": [
+          "平静",
+          "release",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": "",
+        "mood": "好奇"
+      },
+      {
+        "previous": {
+          "surprise": 0.0,
+          "threat": 0.0,
+          "feeling": "平静",
+          "strength": 0.25,
+          "felt": {
+            "安心": 0.5,
+            "牵挂": 0.3
+          }
+        },
+        "label": "c1",
+        "line": "拿好啦，原来是我买的小台灯。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.2,
+        "threat": 0.0,
+        "feeling": "好奇",
+        "strength": 0.55,
+        "felt": {
+          "期待": 0.5,
+          "亲近": 0.35
+        },
+        "action": [
+          "平静",
+          "好奇",
+          "好奇",
+          "speak"
+        ],
+        "error": "",
+        "mood": "好奇"
+      },
+      {
+        "previous": {
+          "surprise": 0.15,
+          "threat": 0.0,
+          "feeling": "好奇",
+          "strength": 0.45,
+          "felt": {
+            "期待": 0.4,
+            "亲近": 0.3
+          }
+        },
+        "label": "c2",
+        "line": "馄饨出锅啦，就是多放了点葱。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.35,
+        "threat": 0.0,
+        "feeling": "好奇",
+        "strength": 0.5,
+        "felt": {
+          "好奇": 0.6,
+          "亲近": 0.2
+        },
+        "action": [
+          "平静",
+          "好奇",
+          "好奇",
+          "speak"
+        ],
+        "error": "",
+        "mood": "好奇"
+      },
+      {
+        "previous": {
+          "surprise": 0.05,
+          "threat": 0.0,
+          "feeling": "平静",
+          "strength": 0.3,
+          "felt": {
+            "平静": 0.7
+          }
+        },
+        "label": "c3",
+        "line": "读了一章，差不多要去洗澡了。",
+        "modality": "speech",
+        "hour": 14,
+        "surprise": 0.1,
+        "threat": 0.0,
+        "feeling": "平静",
+        "strength": 0.3,
+        "felt": {
+          "安心": 0.4
+        },
+        "action": [
+          "平静",
+          "平静",
+          "好奇",
+          "speak"
+        ],
+        "error": "",
+        "mood": "好奇"
+      }
+    ],
+    "text_06": [
+      {
+        "previous": {},
+        "label": "r1",
+        "line": "刚找到它，原来它在车库里躲起来了。检查完了，很健康，现在正挨着我睡。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.5,
+        "threat": 0.02,
+        "feeling": "释然",
+        "strength": 0.55,
+        "felt": {
+          "疲倦": 0.7,
+          "安心": 0.6,
+          "欣慰": 0.5
+        },
+        "action": [
+          "难过",
+          "难过",
+          "murmur",
+          "难过",
+          "speak"
+        ],
+        "error": "",
+        "mood": "难过"
+      },
+      {
+        "previous": {
+          "surprise": 0.3,
+          "threat": 0.05,
+          "feeling": "担心",
+          "strength": 0.5,
+          "felt": {
+            "疲倦": 0.6,
+            "心疼": 0.5,
+            "牵挂": 0.35
+          }
+        },
+        "label": "r2",
+        "line": "找到了找到了！在抽屉缝里卡着呢，连照片都完好。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.5,
+        "threat": 0.0,
+        "feeling": "欣喜",
+        "strength": 0.45,
+        "felt": {
+          "释然": 0.6,
+          "疲倦": 0.5,
+          "安心": 0.4
+        },
+        "action": [
+          "疲倦",
+          "release",
+          "欣喜",
+          "欣喜",
+          "speak"
+        ],
+        "error": "",
+        "mood": "欣喜"
+      },
+      {
+        "previous": {
+          "surprise": 0.7,
+          "threat": 0.15,
+          "feeling": "担心",
+          "strength": 0.6,
+          "felt": {
+            "担心": 0.6,
+            "紧张": 0.3,
+            "犹豫": 0.25
+          }
+        },
+        "label": "r3",
+        "line": "已经联系上了，是隔壁在放电视剧。我妈没事。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.15,
+        "threat": 0.05,
+        "feeling": "释然",
+        "strength": 0.55,
+        "felt": {
+          "疲倦": 0.7,
+          "安心": 0.6
+        },
+        "action": [
+          "疲倦",
+          "release",
+          "疲倦",
+          "疲倦",
+          "speak"
+        ],
+        "error": "",
+        "mood": "疲倦"
+      },
+      {
+        "previous": {
+          "surprise": 0.3,
+          "threat": 0.1,
+          "feeling": "困惑",
+          "strength": 0.5,
+          "felt": {
+            "疲倦": 0.8,
+            "困惑": 0.5,
+            "失落": 0.3
+          }
+        },
+        "label": "r4",
+        "line": "刚刚话说重了，我没有要走，对不起。是我自己有点烦。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.3,
+        "threat": 0.05,
+        "feeling": "释然",
+        "strength": 0.55,
+        "felt": {
+          "疲倦": 0.7,
+          "释然": 0.6,
+          "亲近": 0.4
+        },
+        "action": [
+          "亲近",
+          "亲近",
+          "murmur",
+          "亲近",
+          "speak"
+        ],
+        "error": "",
+        "mood": "亲近"
+      },
+      {
+        "previous": {},
+        "label": "r5",
+        "line": "刚刚收到确认了，名额一直给我们留着！",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.35,
+        "threat": 0.0,
+        "feeling": "释然",
+        "strength": 0.5,
+        "felt": {
+          "疲倦": 0.7,
+          "释然": 0.6,
+          "欣慰": 0.3
+        },
+        "action": [
+          "疲倦",
+          "疲倦",
+          "murmur",
+          "疲倦",
+          "speak"
+        ],
+        "error": "",
+        "mood": "疲倦"
+      },
+      {
+        "previous": {
+          "surprise": 0.3,
+          "threat": 0.0,
+          "feeling": "心疼",
+          "strength": 0.4,
+          "felt": {
+            "心疼": 0.5
+          }
+        },
+        "label": "r6",
+        "line": "我在云盘翻到备份了，照片一张没少，真是虚惊一场。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.25,
+        "threat": 0.02,
+        "feeling": "释然",
+        "strength": 0.55,
+        "felt": {
+          "疲倦": 0.7,
+          "安心": 0.6,
+          "欣慰": 0.35
+        },
+        "action": [
+          "疲倦",
+          "release",
+          "疲倦",
+          "疲倦",
+          "speak"
+        ],
+        "error": "",
+        "mood": "疲倦"
+      },
+      {
+        "previous": {
+          "surprise": 0.05,
+          "threat": 0.0,
+          "feeling": "疲倦",
+          "strength": 0.7,
+          "felt": {
+            "安心": 0.3
+          }
+        },
+        "label": "c1",
+        "line": "拿好啦，原来是我买的小台灯。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.1,
+        "threat": 0.0,
+        "feeling": "疲倦",
+        "strength": 0.7,
+        "felt": {
+          "安心": 0.3
+        },
+        "action": [
+          "疲倦",
+          "疲倦",
+          "疲倦",
+          "speak"
+        ],
+        "error": "",
+        "mood": "疲倦"
+      },
+      {
+        "previous": {
+          "surprise": 0.1,
+          "threat": 0.0,
+          "feeling": "疲倦",
+          "strength": 0.7,
+          "felt": {
+            "疲倦": 0.75,
+            "安心": 0.2
+          }
+        },
+        "label": "c2",
+        "line": "馄饨出锅啦，就是多放了点葱。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.15,
+        "threat": 0.0,
+        "feeling": "疲倦",
+        "strength": 0.7,
+        "felt": {
+          "安心": 0.3,
+          "期待": 0.2
+        },
+        "action": [
+          "疲倦",
+          "疲倦",
+          "murmur",
+          "疲倦",
+          "speak"
+        ],
+        "error": "",
+        "mood": "疲倦"
+      },
+      {
+        "previous": {
+          "surprise": 0.05,
+          "threat": 0.0,
+          "feeling": "疲倦",
+          "strength": 0.7,
+          "felt": {
+            "平静": 0.4
+          }
+        },
+        "label": "c3",
+        "line": "读了一章，差不多要去洗澡了。",
+        "modality": "text",
+        "hour": 6,
+        "surprise": 0.05,
+        "threat": 0.0,
+        "feeling": "疲倦",
+        "strength": 0.7,
+        "felt": {
+          "安心": 0.3
+        },
+        "action": [
+          "疲倦",
+          "疲倦",
+          "疲倦"
+        ],
+        "error": "",
+        "mood": "疲倦"
+      }
+    ]
+  },
+  "recordings": {
+    "intake": {
+      "duration": 13.124,
+      "captured_frames": 208,
+      "events": [
+        {
+          "at_s": 1.45,
+          "label": "输入 · 你知道我明天要见的那个网友是谁吗？竟然是我走散了十七年的亲姐姐！刚刚才对上照片的。"
+        },
+        {
+          "at_s": 11.3,
+          "label": "唔……十七年？那对上的时候，你是什么反应呀。"
+        },
+        {
+          "at_s": 11.31,
+          "label": "播放回执 · gasp · done"
+        }
+      ]
+    },
+    "release": {
+      "duration": 37.867,
+      "captured_frames": 594,
+      "events": [
+        {
+          "at_s": 1.51,
+          "label": "输入 · 我刚才发现手机里存着的毕业照全不见了。"
+        },
+        {
+          "at_s": 17.7,
+          "label": "全没了呀……一下全空的那种？我听着都有点儿替你闷。是相册里翻不到，还是整个文件夹都空了？"
+        },
+        {
+          "at_s": 19.73,
+          "label": "输入 · 我在云盘翻到备份了，照片一张没少，真是虚惊一场。"
+        },
+        {
+          "at_s": 36.04,
+          "label": "哎，那就好。刚才你说全没了的时候，我心里跟着一沉呢，照片这东西丢了是真补不回来的。云盘这备份救得及时呀，以后要不要再留一份在别处？"
+        },
+        {
+          "at_s": 36.06,
+          "label": "播放回执 · release · done"
+        }
+      ]
+    },
+    "waveform_s": {
+      "intake": 3.13,
+      "release": 20.724
+    },
+    "other_relief_trials": [
+      {
+        "trial": "a",
+        "actions": [
+          "播放回执 · release · interrupted"
+        ]
+      },
+      {
+        "trial": "b",
+        "actions": []
+      },
+      {
+        "trial": "c",
+        "actions": []
+      },
+      {
+        "trial": "d",
+        "actions": [
+          "播放回执 · release · done"
+        ]
+      }
+    ]
+  }
+}

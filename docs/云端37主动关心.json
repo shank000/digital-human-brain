@@ -1,0 +1,2693 @@
+[
+  {
+    "tag": "原句",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "我在呢。今天累在哪儿了，是事情多，还是心里堵得慌？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.644,
+            "困惑": 0.181,
+            "亲近": 0.169,
+            "好奇": 0.136
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.644,
+            "puzzled": 0.181,
+            "warm": 0.169,
+            "curious": 0.136
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4,
+            "犹豫": 0.3
+          },
+          "aims": {
+            "倾听": 0.7,
+            "陪伴": 0.672,
+            "了解": 0.558,
+            "求证": 0.249
+          },
+          "conflict": [],
+          "positive": 0.05,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.684,
+            "困惑": 0.192,
+            "亲近": 0.18,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "不想说就先不说，缓口气也行。我坐这儿呢，不着急。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.384,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.384,
+          "blend": {
+            "担心": 0.442,
+            "亲近": 0.121,
+            "好奇": 0.097,
+            "困惑": 0.095
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.442,
+            "warm": 0.121,
+            "curious": 0.097,
+            "puzzled": 0.095
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.366,
+            "牵挂": 0.294,
+            "犹豫": 0.162
+          },
+          "aims": {
+            "倾听": 0.532,
+            "陪伴": 0.52,
+            "了解": 0.43,
+            "求证": 0.143
+          },
+          "conflict": [],
+          "positive": 0.037,
+          "negative": 0.267,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.682,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.481,
+            "亲近": 0.132,
+            "好奇": 0.106,
+            "困惑": 0.104
+          }
+        },
+        "seconds": 25.25
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "六遍……改到第六遍还被退回来，那一下是真泄气吧。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.653,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.383,
+          "pulse": {
+            "seq": 3,
+            "at": 1797160652.33,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.653,
+            "hold": 1.114,
+            "decay": 4.19,
+            "age": 0.0,
+            "value": 0.653,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.645,
+            "亲近": 0.211,
+            "疲倦": 0.179,
+            "困惑": 0.168
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.645,
+            "warm": 0.211,
+            "rest": 0.179,
+            "puzzled": 0.168
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.63,
+            "牵挂": 0.39,
+            "无奈": 0.3,
+            "犹豫": 0.113
+          },
+          "aims": {
+            "倾听": 0.629,
+            "陪伴": 0.61,
+            "了解": 0.39,
+            "表达": 0.202
+          },
+          "conflict": [],
+          "positive": 0.063,
+          "negative": 0.46,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.725,
+            "主见": 0.687,
+            "敏感": 0.723,
+            "玩心": 0.39
+          },
+          "channels": {
+            "担心": 0.693,
+            "亲近": 0.227,
+            "疲倦": 0.192,
+            "困惑": 0.18
+          }
+        },
+        "seconds": 32.329999923706055
+      }
+    ]
+  },
+  {
+    "tag": "语音",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "累成这样了啊……我这不是在嘛。是今天哪件事把你耗的？还是攒了好些天了？我听着呢，你说。",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.612,
+            "亲近": 0.206,
+            "好奇": 0.138
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.612,
+            "warm": 0.206,
+            "curious": 0.138
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.6,
+            "牵挂": 0.4
+          },
+          "aims": {
+            "倾听": 0.8,
+            "陪伴": 0.773,
+            "了解": 0.558,
+            "求证": 0.152
+          },
+          "conflict": [],
+          "positive": 0.06,
+          "negative": 0.438,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.64,
+            "亲近": 0.216,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "嗯，不催你。想说哪句就说哪句，不想说就……先坐会儿也行。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.384,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.384,
+          "blend": {
+            "担心": 0.417,
+            "亲近": 0.141,
+            "好奇": 0.095
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.417,
+            "warm": 0.141,
+            "curious": 0.095
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.421,
+            "牵挂": 0.282
+          },
+          "aims": {
+            "倾听": 0.588,
+            "陪伴": 0.582,
+            "了解": 0.417
+          },
+          "conflict": [],
+          "positive": 0.042,
+          "negative": 0.307,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.682,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.45,
+            "亲近": 0.152,
+            "好奇": 0.102
+          }
+        },
+        "seconds": 28.30999994277954
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "连着两个夜班啊……那哪是累，是整个人被抽空了。难怪你说不想动。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.682,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.382,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160656.07,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.682,
+            "hold": 1.132,
+            "decay": 4.255,
+            "age": 0.0,
+            "value": 0.682,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.67,
+            "亲近": 0.512,
+            "好奇": 0.147
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.67,
+            "warm": 0.512,
+            "curious": 0.147
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.681,
+            "牵挂": 0.435,
+            "亲近": 0.3
+          },
+          "aims": {
+            "陪伴": 0.66,
+            "倾听": 0.623,
+            "了解": 0.395,
+            "亲近": 0.195
+          },
+          "conflict": [],
+          "positive": 0.225,
+          "negative": 0.497,
+          "traits": {
+            "好奇心": 0.697,
+            "体贴": 0.722,
+            "主见": 0.679,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.714,
+            "亲近": 0.545,
+            "好奇": 0.157
+          }
+        },
+        "seconds": 36.0699999332428
+      }
+    ]
+  },
+  {
+    "tag": "埋怨",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "累成什么样了呀，今天？我听着呢——你说说，是哪件事把你磨成这样了。",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.799,
+            "不安": 0.149,
+            "亲近": 0.134,
+            "困惑": 0.084
+          },
+          "reserved": 0,
+          "shade": "担心",
+          "expressions": {
+            "concern": 0.948,
+            "warm": 0.134,
+            "puzzled": 0.084
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "担心": 0.6,
+            "心疼": 0.4,
+            "心虚": 0.25
+          },
+          "aims": {
+            "倾听": 0.7,
+            "了解": 0.625,
+            "陪伴": 0.62,
+            "求证": 0.202
+          },
+          "conflict": [],
+          "positive": 0.06,
+          "negative": 0.414,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.856,
+            "不安": 0.16,
+            "亲近": 0.144,
+            "困惑": 0.09
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "嗯……那“不理你”这半句，我也记着呢。等你说完累，再说这个吧。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.384,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.384,
+          "blend": {
+            "担心": 0.498,
+            "不安": 0.1,
+            "亲近": 0.094,
+            "困惑": 0.056
+          },
+          "reserved": 0,
+          "shade": "担心",
+          "expressions": {
+            "concern": 0.598,
+            "warm": 0.094,
+            "puzzled": 0.056
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "担心": 0.363,
+            "心疼": 0.287,
+            "心虚": 0.172
+          },
+          "aims": {
+            "倾听": 0.524,
+            "陪伴": 0.471,
+            "了解": 0.468
+          },
+          "conflict": [],
+          "positive": 0.036,
+          "negative": 0.25,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.682,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.547,
+            "不安": 0.11,
+            "亲近": 0.103,
+            "困惑": 0.062
+          }
+        },
+        "seconds": 26.609999895095825
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "四趟……那可真不是嘴上说说的累。搬的都是什么呀，大件多不多？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.653,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.383,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160654.8799999,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.653,
+            "hold": 1.114,
+            "decay": 4.19,
+            "age": 0.0,
+            "value": 0.653,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.542,
+            "好奇": 0.249,
+            "亲近": 0.187,
+            "不安": 0.121
+          },
+          "reserved": 0.157,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.663,
+            "curious": 0.249,
+            "warm": 0.187
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.624,
+            "好奇": 0.3,
+            "担心": 0.255,
+            "心虚": 0.228
+          },
+          "aims": {
+            "倾听": 0.62,
+            "陪伴": 0.512,
+            "了解": 0.477,
+            "保留": 0.157
+          },
+          "conflict": [],
+          "positive": 0.165,
+          "negative": 0.456,
+          "traits": {
+            "好奇心": 0.697,
+            "体贴": 0.722,
+            "主见": 0.679,
+            "敏感": 0.725,
+            "玩心": 0.402
+          },
+          "channels": {
+            "担心": 0.654,
+            "好奇": 0.3,
+            "亲近": 0.225,
+            "不安": 0.146
+          }
+        },
+        "seconds": 34.87999987602234
+      }
+    ]
+  },
+  {
+    "tag": "原因已讲",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "熬了一整晚啊……那现在人还撑得住吗？方案是卡在哪一步了，还是就单纯被时间逼得喘不过气？我在这儿呢，你说。",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.542,
+            "亲近": 0.499,
+            "好奇": 0.136
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.542,
+            "warm": 0.499,
+            "curious": 0.136
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4,
+            "亲近": 0.35
+          },
+          "aims": {
+            "倾听": 0.7,
+            "陪伴": 0.672,
+            "了解": 0.558,
+            "亲近": 0.227
+          },
+          "conflict": [],
+          "positive": 0.262,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.576,
+            "亲近": 0.53,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "……其实我一直在的，就是没出声。你这一说我倒有点心虚了，刚才光顾着琢磨你那句“累得不行”，忘了先应一声。现在呢，缓过来一点没有？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.384,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.384,
+          "blend": {
+            "担心": 0.363,
+            "亲近": 0.294,
+            "好奇": 0.09
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.363,
+            "warm": 0.294,
+            "curious": 0.09
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.344,
+            "牵挂": 0.276,
+            "亲近": 0.198
+          },
+          "aims": {
+            "倾听": 0.506,
+            "陪伴": 0.495,
+            "了解": 0.41,
+            "亲近": 0.129
+          },
+          "conflict": [],
+          "positive": 0.149,
+          "negative": 0.251,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.682,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.397,
+            "亲近": 0.322,
+            "好奇": 0.099
+          }
+        },
+        "seconds": 29.83999991416931
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "啊……绕了一大圈又回到第一版，这口气最难咽了。熬的不是夜，是白熬。不过话说回来，第一版能被你绕回来还认它，说明它本来就站得住，只是你当时没底气信它。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.653,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.381,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160663.72,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.653,
+            "hold": 1.114,
+            "decay": 4.19,
+            "flash": 0.202,
+            "age": 0.0,
+            "value": 0.653,
+            "expression": "concern"
+          },
+          "blend": {
+            "亲近": 0.509,
+            "担心": 0.484,
+            "欣喜": 0.148,
+            "困惑": 0.083
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "warm": 0.509,
+            "concern": 0.484,
+            "joy": 0.148,
+            "puzzled": 0.083
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.627,
+            "亲近": 0.325,
+            "好笑": 0.25,
+            "牵挂": 0.192
+          },
+          "aims": {
+            "陪伴": 0.562,
+            "倾听": 0.534,
+            "了解": 0.362,
+            "亲近": 0.211
+          },
+          "conflict": [],
+          "positive": 0.244,
+          "negative": 0.458,
+          "traits": {
+            "好奇心": 0.697,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.402
+          },
+          "channels": {
+            "亲近": 0.551,
+            "担心": 0.524,
+            "欣喜": 0.16,
+            "困惑": 0.09
+          }
+        },
+        "seconds": 43.72000002861023
+      }
+    ]
+  },
+  {
+    "tag": "状态和情绪",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "忙完了还难受，那这一天挺沉的吧。不用急着说清楚，我在这儿呢——今天哪一刻最不好过呀？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "难过",
+          "tone": "低落",
+          "expression": "sad",
+          "coexisting": [],
+          "intensity": 0.644,
+          "background": "难过",
+          "baseline": "sad",
+          "floor": 0.48,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160620.0,
+            "cue": "loss",
+            "name": "难过",
+            "peak": 0.644,
+            "hold": 1.637,
+            "decay": 5.343,
+            "age": 0.0,
+            "value": 0.644,
+            "expression": "sad"
+          },
+          "blend": {
+            "担心": 0.534,
+            "亲近": 0.167,
+            "好奇": 0.133
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.534,
+            "warm": 0.167,
+            "curious": 0.133
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4
+          },
+          "aims": {
+            "倾听": 0.707,
+            "陪伴": 0.577,
+            "了解": 0.271,
+            "求证": 0.152
+          },
+          "conflict": [],
+          "positive": 0.05,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.725,
+            "主见": 0.657,
+            "敏感": 0.722,
+            "玩心": 0.354
+          },
+          "channels": {
+            "担心": 0.576,
+            "亲近": 0.18,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "gap",
+        "said": "刚才那句话，你还没答我呢。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.622,
+          "background": "难过",
+          "baseline": "sad",
+          "floor": 0.478,
+          "pulse": {
+            "seq": 3,
+            "at": 1797160635.14,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.622,
+            "hold": 1.096,
+            "decay": 4.122,
+            "age": 0.0,
+            "value": 0.622,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.448,
+            "亲近": 0.14,
+            "好奇": 0.112
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.448,
+            "warm": 0.14,
+            "curious": 0.112
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.425,
+            "牵挂": 0.341
+          },
+          "aims": {
+            "倾听": 0.6,
+            "陪伴": 0.495,
+            "了解": 0.231
+          },
+          "conflict": [],
+          "positive": 0.043,
+          "negative": 0.31,
+          "traits": {
+            "好奇心": 0.695,
+            "体贴": 0.725,
+            "主见": 0.656,
+            "敏感": 0.722,
+            "玩心": 0.355
+          },
+          "channels": {
+            "担心": 0.49,
+            "亲近": 0.153,
+            "好奇": 0.123
+          }
+        },
+        "seconds": 15.140000104904175
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "欢送会啊……热闹完了，人一散，那种空落落的感觉最磨人。是舍不得谁呀，还是就……散场那一下，心里突然凉了？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.622,
+          "background": "难过",
+          "baseline": "sad",
+          "floor": 0.477,
+          "pulse": {
+            "seq": 4,
+            "at": 1797160640.3500001,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.622,
+            "hold": 1.096,
+            "decay": 4.122,
+            "age": 0.0,
+            "value": 0.622,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.533,
+            "亲近": 0.167,
+            "好奇": 0.133
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.533,
+            "warm": 0.167,
+            "curious": 0.133
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.499,
+            "牵挂": 0.397
+          },
+          "aims": {
+            "倾听": 0.632,
+            "陪伴": 0.597,
+            "了解": 0.269,
+            "求证": 0.228
+          },
+          "conflict": [],
+          "positive": 0.05,
+          "negative": 0.364,
+          "traits": {
+            "好奇心": 0.695,
+            "体贴": 0.725,
+            "主见": 0.654,
+            "敏感": 0.722,
+            "玩心": 0.355
+          },
+          "channels": {
+            "担心": 0.573,
+            "亲近": 0.18,
+            "好奇": 0.143
+          }
+        },
+        "seconds": 20.350000143051147
+      }
+    ]
+  },
+  {
+    "tag": "先听",
+    "events": [
+      {
+        "kind": "first",
+        "source": "silent",
+        "said": "",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.406,
+            "不安": 0.176,
+            "亲近": 0.127,
+            "好奇": 0.101
+          },
+          "reserved": 0.423,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.582,
+            "warm": 0.127,
+            "curious": 0.101
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4,
+            "不安": 0.25
+          },
+          "aims": {
+            "倾听": 0.809,
+            "陪伴": 0.672,
+            "保留": 0.423,
+            "了解": 0.271
+          },
+          "conflict": [
+            "了解",
+            "保留"
+          ],
+          "positive": 0.05,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.576,
+            "不安": 0.25,
+            "亲近": 0.18,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      }
+    ]
+  },
+  {
+    "tag": "想换话题",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "行，那就不提了。你来得正好，我这儿窗外从下午就开始下雨，到现在还没停。我趴在地毯上听了好一会儿，雨点打在檐上的声音一阵密一阵疏的，比什么曲子都耐听。你那边呢，今天有没有哪一刻是能喘口气的？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "亲近": 0.49,
+            "担心": 0.329,
+            "平静": 0.12
+          },
+          "reserved": 0,
+          "shade": "亲近",
+          "expressions": {
+            "warm": 0.49,
+            "concern": 0.329,
+            "soft": 0.12
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "亲近": 0.45,
+            "担心": 0.35,
+            "安心": 0.2
+          },
+          "aims": {
+            "陪伴": 0.66,
+            "倾听": 0.518,
+            "分享": 0.3,
+            "亲近": 0.293
+          },
+          "conflict": [],
+          "positive": 0.338,
+          "negative": 0.241,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "亲近": 0.522,
+            "担心": 0.35,
+            "平静": 0.128
+          }
+        },
+        "seconds": 0.0
+      }
+    ]
+  },
+  {
+    "tag": "恢复",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "嗯，那就好，我刚才也没往心里去。想说话就说呗，我正好闲着，听你讲。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "亲近",
+          "tone": "柔和",
+          "expression": "warm",
+          "coexisting": [],
+          "intensity": 0.57,
+          "background": "平静",
+          "baseline": "soft",
+          "floor": 0.166,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "praise",
+            "name": "亲近",
+            "peak": 0.57,
+            "hold": 1.034,
+            "decay": 2.413,
+            "age": 0.0,
+            "value": 0.57,
+            "expression": "warm"
+          },
+          "blend": {
+            "亲近": 0.566,
+            "平静": 0.353
+          },
+          "reserved": 0,
+          "shade": "安心",
+          "expressions": {
+            "warm": 0.566,
+            "soft": 0.353
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "安心": 0.6,
+            "亲近": 0.4
+          },
+          "aims": {
+            "倾听": 0.644,
+            "陪伴": 0.527,
+            "亲近": 0.26,
+            "求证": 0.126
+          },
+          "conflict": [],
+          "positive": 0.378,
+          "negative": 0.016,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.72,
+            "主见": 0.701,
+            "敏感": 0.727,
+            "玩心": 0.423
+          },
+          "channels": {
+            "亲近": 0.616,
+            "平静": 0.384
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "gap",
+        "said": "想说话就说呗——话头都给你了，怎么反倒没声了呀。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "好奇",
+          "tone": "专注",
+          "expression": "curious",
+          "coexisting": [],
+          "intensity": 0.487,
+          "background": "平静",
+          "baseline": "soft",
+          "floor": 0.17,
+          "pulse": {
+            "seq": 3,
+            "at": 1797160637.61,
+            "cue": "curious",
+            "name": "好奇",
+            "peak": 0.487,
+            "hold": 0.803,
+            "decay": 2.241,
+            "age": 0.0,
+            "value": 0.487,
+            "expression": "curious"
+          },
+          "blend": {
+            "亲近": 0.425,
+            "平静": 0.283
+          },
+          "reserved": 0,
+          "shade": "安心",
+          "expressions": {
+            "warm": 0.425,
+            "soft": 0.283
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "安心": 0.489,
+            "亲近": 0.294
+          },
+          "aims": {
+            "倾听": 0.54,
+            "陪伴": 0.435,
+            "亲近": 0.191
+          },
+          "conflict": [],
+          "positive": 0.308,
+          "negative": 0.012,
+          "traits": {
+            "好奇心": 0.695,
+            "体贴": 0.72,
+            "主见": 0.701,
+            "敏感": 0.727,
+            "玩心": 0.423
+          },
+          "channels": {
+            "亲近": 0.47,
+            "平静": 0.313
+          }
+        },
+        "seconds": 17.609999895095825
+      }
+    ]
+  },
+  {
+    "tag": "原句",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "我在呢。你说累，是今天从什么时候开始累起来的呀？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.644,
+            "困惑": 0.181,
+            "亲近": 0.169,
+            "好奇": 0.136
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.644,
+            "puzzled": 0.181,
+            "warm": 0.169,
+            "curious": 0.136
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4,
+            "犹豫": 0.3
+          },
+          "aims": {
+            "倾听": 0.7,
+            "陪伴": 0.672,
+            "了解": 0.558,
+            "求证": 0.249
+          },
+          "conflict": [],
+          "positive": 0.05,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.684,
+            "困惑": 0.192,
+            "亲近": 0.18,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "不想说具体的事也行，就……随便讲点你现在脑子里转的，我听着。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.385,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.385,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 20.08,
+            "value": 0.016,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.482,
+            "亲近": 0.131,
+            "困惑": 0.111,
+            "好奇": 0.105
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.482,
+            "warm": 0.131,
+            "puzzled": 0.111,
+            "curious": 0.105
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.395,
+            "牵挂": 0.317,
+            "犹豫": 0.187
+          },
+          "aims": {
+            "倾听": 0.563,
+            "陪伴": 0.548,
+            "了解": 0.455,
+            "求证": 0.161
+          },
+          "conflict": [],
+          "positive": 0.04,
+          "negative": 0.288,
+          "traits": {
+            "好奇心": 0.695,
+            "体贴": 0.722,
+            "主见": 0.681,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.523,
+            "亲近": 0.142,
+            "困惑": 0.12,
+            "好奇": 0.114
+          }
+        },
+        "seconds": 20.079999923706055
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "六遍……最后那一遍最磨人吧，改到都快不认得自己写的东西了，结果一句话打回来。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.653,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.384,
+          "pulse": {
+            "seq": 3,
+            "at": 1797160648.1799998,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.653,
+            "hold": 1.114,
+            "decay": 4.19,
+            "age": 0.0,
+            "value": 0.653,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.657,
+            "亲近": 0.214,
+            "疲倦": 0.18,
+            "困惑": 0.176
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.657,
+            "warm": 0.214,
+            "rest": 0.18,
+            "puzzled": 0.176
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.632,
+            "牵挂": 0.392,
+            "无奈": 0.3,
+            "犹豫": 0.125
+          },
+          "aims": {
+            "倾听": 0.723,
+            "陪伴": 0.656,
+            "了解": 0.391,
+            "表达": 0.202
+          },
+          "conflict": [],
+          "positive": 0.063,
+          "negative": 0.461,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.725,
+            "主见": 0.686,
+            "敏感": 0.723,
+            "玩心": 0.39
+          },
+          "channels": {
+            "担心": 0.7,
+            "亲近": 0.228,
+            "疲倦": 0.192,
+            "困惑": 0.188
+          }
+        },
+        "seconds": 28.179999828338623
+      }
+    ]
+  },
+  {
+    "tag": "语音",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "累啊……听着就沉。是今天哪件事把你磨成这样了？说给我听听，我这会儿在呢。",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.581,
+            "亲近": 0.206,
+            "好奇": 0.12
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.581,
+            "warm": 0.206,
+            "curious": 0.12
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.6,
+            "牵挂": 0.35
+          },
+          "aims": {
+            "倾听": 0.8,
+            "陪伴": 0.773,
+            "了解": 0.651,
+            "求证": 0.202
+          },
+          "conflict": [],
+          "positive": 0.06,
+          "negative": 0.438,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.608,
+            "亲近": 0.216,
+            "好奇": 0.126
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "不想说也没事，就这么坐一会儿也行。我在这儿呢，不催你。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.384,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.384,
+          "blend": {
+            "担心": 0.404,
+            "亲近": 0.143,
+            "好奇": 0.084
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.404,
+            "warm": 0.143,
+            "curious": 0.084
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.428,
+            "牵挂": 0.251
+          },
+          "aims": {
+            "倾听": 0.596,
+            "陪伴": 0.59,
+            "了解": 0.492
+          },
+          "conflict": [],
+          "positive": 0.043,
+          "negative": 0.312,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.682,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.435,
+            "亲近": 0.154,
+            "好奇": 0.09
+          }
+        },
+        "seconds": 27.119999885559082
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "两个夜班……难怪声音都透着没力气。换我早撑不住了。那这会儿别费劲讲话了，靠着就行，我陪你安静待着。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.682,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.383,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160654.7099998,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.682,
+            "hold": 1.132,
+            "decay": 4.255,
+            "age": 0.0,
+            "value": 0.682,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.669,
+            "亲近": 0.298,
+            "好奇": 0.146,
+            "平静": 0.12
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.669,
+            "warm": 0.298,
+            "curious": 0.146,
+            "soft": 0.12
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.681,
+            "牵挂": 0.431,
+            "安心": 0.2
+          },
+          "aims": {
+            "陪伴": 0.661,
+            "倾听": 0.645,
+            "了解": 0.341,
+            "求证": 0.127
+          },
+          "conflict": [],
+          "positive": 0.126,
+          "negative": 0.497,
+          "traits": {
+            "好奇心": 0.697,
+            "体贴": 0.722,
+            "主见": 0.679,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.712,
+            "亲近": 0.317,
+            "好奇": 0.155,
+            "平静": 0.128
+          }
+        },
+        "seconds": 34.709999799728394
+      }
+    ]
+  },
+  {
+    "tag": "埋怨",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "我在这儿呢，刚才没顾上应你，是我不好。今天怎么累成这样了？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.475,
+            "不安": 0.158,
+            "亲近": 0.148,
+            "好奇": 0.119
+          },
+          "reserved": 0.206,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.633,
+            "warm": 0.148,
+            "curious": 0.119
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4,
+            "心虚": 0.3
+          },
+          "aims": {
+            "倾听": 0.7,
+            "陪伴": 0.672,
+            "了解": 0.558,
+            "保留": 0.206
+          },
+          "conflict": [],
+          "positive": 0.05,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.576,
+            "不安": 0.192,
+            "亲近": 0.18,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "不想说就先不说吧，我陪着你坐一会儿也行。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.385,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.385,
+          "blend": {
+            "担心": 0.376,
+            "不安": 0.121,
+            "亲近": 0.117,
+            "好奇": 0.094
+          },
+          "reserved": 0.155,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.497,
+            "warm": 0.117,
+            "curious": 0.094
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.39,
+            "牵挂": 0.313,
+            "心虚": 0.226
+          },
+          "aims": {
+            "倾听": 0.558,
+            "陪伴": 0.544,
+            "了解": 0.45,
+            "保留": 0.155
+          },
+          "conflict": [],
+          "positive": 0.039,
+          "negative": 0.285,
+          "traits": {
+            "好奇心": 0.695,
+            "体贴": 0.722,
+            "主见": 0.682,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.45,
+            "不安": 0.145,
+            "亲近": 0.14,
+            "好奇": 0.113
+          }
+        },
+        "seconds": 20.930000066757202
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "四趟……一个人搬的？那难怪累成这样。我原先还当你遇上什么糟心事了，结果是实打实的力气活。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.622,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.384,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160647.3300002,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.622,
+            "hold": 1.096,
+            "decay": 4.122,
+            "age": 0.0,
+            "value": 0.622,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.454,
+            "好奇": 0.352,
+            "亲近": 0.179,
+            "平静": 0.117
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.454,
+            "curious": 0.352,
+            "warm": 0.179,
+            "soft": 0.117
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.541,
+            "好奇": 0.3,
+            "牵挂": 0.233,
+            "释然": 0.2,
+            "心虚": 0.166
+          },
+          "aims": {
+            "倾听": 0.63,
+            "陪伴": 0.512,
+            "了解": 0.498,
+            "表达": 0.134
+          },
+          "conflict": [],
+          "positive": 0.165,
+          "negative": 0.395,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.679,
+            "敏感": 0.725,
+            "玩心": 0.402
+          },
+          "channels": {
+            "担心": 0.495,
+            "好奇": 0.384,
+            "亲近": 0.195,
+            "平静": 0.128
+          }
+        },
+        "seconds": 27.330000162124634
+      }
+    ]
+  },
+  {
+    "tag": "原因已讲",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "熬了一整晚啊，那现在眼睛还撑得住吗？方案是卡在哪儿了，还是就纯粹量太大，怎么弄都弄不完？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.542,
+            "亲近": 0.169,
+            "好奇": 0.136
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.542,
+            "warm": 0.169,
+            "curious": 0.136
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4
+          },
+          "aims": {
+            "倾听": 0.7,
+            "陪伴": 0.672,
+            "了解": 0.558,
+            "求证": 0.202
+          },
+          "conflict": [],
+          "positive": 0.05,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.576,
+            "亲近": 0.18,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "care",
+        "said": "……嗯，我不催你。其实你要是不想说方案，就随便说点别的也行，我在这儿呢。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.385,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.385,
+          "blend": {
+            "担心": 0.399,
+            "亲近": 0.124,
+            "好奇": 0.1
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.399,
+            "warm": 0.124,
+            "curious": 0.1
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.376,
+            "牵挂": 0.302
+          },
+          "aims": {
+            "倾听": 0.542,
+            "陪伴": 0.529,
+            "了解": 0.439,
+            "求证": 0.121
+          },
+          "conflict": [],
+          "positive": 0.038,
+          "negative": 0.274,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.682,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.434,
+            "亲近": 0.135,
+            "好奇": 0.109
+          }
+        },
+        "seconds": 23.480000019073486
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "哎哟，绕了一整圈又回到起点。这一晚上熬得……我听着都替你觉得冤。那第一版是你一开始就觉得对的吧？还是当时被否了，现在又捡回来？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "欣喜",
+          "tone": "笑意",
+          "expression": "joy",
+          "coexisting": [],
+          "intensity": 0.664,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.383,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160652.6,
+            "cue": "good_news",
+            "name": "欣喜",
+            "peak": 0.664,
+            "hold": 1.379,
+            "decay": 3.619,
+            "age": 0.0,
+            "value": 0.664,
+            "expression": "joy"
+          },
+          "blend": {
+            "担心": 0.394,
+            "欣喜": 0.357,
+            "困惑": 0.301,
+            "疲倦": 0.178
+          },
+          "reserved": 0,
+          "shade": "好笑",
+          "expressions": {
+            "concern": 0.394,
+            "joy": 0.357,
+            "puzzled": 0.301,
+            "rest": 0.178
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "好笑": 0.6,
+            "心疼": 0.445,
+            "无奈": 0.3,
+            "牵挂": 0.218
+          },
+          "aims": {
+            "倾听": 0.637,
+            "陪伴": 0.592,
+            "了解": 0.368,
+            "玩闹": 0.343
+          },
+          "conflict": [],
+          "positive": 0.498,
+          "negative": 0.325,
+          "traits": {
+            "好奇心": 0.696,
+            "体贴": 0.722,
+            "主见": 0.683,
+            "敏感": 0.725,
+            "玩心": 0.386
+          },
+          "channels": {
+            "担心": 0.424,
+            "欣喜": 0.384,
+            "困惑": 0.324,
+            "疲倦": 0.192
+          }
+        },
+        "seconds": 32.59999990463257
+      }
+    ]
+  },
+  {
+    "tag": "状态和情绪",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "忙完了呀。那……今天哪一刻最难受？你要是不想说细的，就随便说说也行，我听着呢。",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "难过",
+          "tone": "低落",
+          "expression": "sad",
+          "coexisting": [],
+          "intensity": 0.644,
+          "background": "难过",
+          "baseline": "sad",
+          "floor": 0.48,
+          "pulse": {
+            "seq": 2,
+            "at": 1797160620.0,
+            "cue": "loss",
+            "name": "难过",
+            "peak": 0.644,
+            "hold": 1.637,
+            "decay": 5.343,
+            "age": 0.0,
+            "value": 0.644,
+            "expression": "sad"
+          },
+          "blend": {
+            "担心": 0.534,
+            "亲近": 0.445,
+            "好奇": 0.133
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.534,
+            "warm": 0.445,
+            "curious": 0.133
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4,
+            "亲近": 0.3
+          },
+          "aims": {
+            "倾听": 0.707,
+            "陪伴": 0.577,
+            "了解": 0.462,
+            "求证": 0.202
+          },
+          "conflict": [],
+          "positive": 0.225,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.725,
+            "主见": 0.657,
+            "敏感": 0.722,
+            "玩心": 0.354
+          },
+          "channels": {
+            "担心": 0.576,
+            "亲近": 0.48,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      },
+      {
+        "kind": "silence",
+        "source": "gap",
+        "said": "……你还在吗？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.59,
+          "background": "难过",
+          "baseline": "sad",
+          "floor": 0.478,
+          "pulse": {
+            "seq": 3,
+            "at": 1797160634.63,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.59,
+            "hold": 1.077,
+            "decay": 4.05,
+            "age": 0.0,
+            "value": 0.59,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.453,
+            "亲近": 0.357,
+            "好奇": 0.113
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.453,
+            "warm": 0.357,
+            "curious": 0.113
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.429,
+            "牵挂": 0.344,
+            "亲近": 0.236
+          },
+          "aims": {
+            "倾听": 0.603,
+            "陪伴": 0.498,
+            "了解": 0.398,
+            "亲近": 0.153
+          },
+          "conflict": [],
+          "positive": 0.177,
+          "negative": 0.313,
+          "traits": {
+            "好奇心": 0.695,
+            "体贴": 0.725,
+            "主见": 0.657,
+            "敏感": 0.722,
+            "玩心": 0.355
+          },
+          "channels": {
+            "担心": 0.495,
+            "亲近": 0.39,
+            "好奇": 0.124
+          }
+        },
+        "seconds": 14.630000114440918
+      },
+      {
+        "kind": "answer",
+        "source": "model",
+        "said": "哦，欢送会啊。那种场合，人笑着说话，心里可能早就飘到别处去了。是送谁走呀？跟你关系近不近？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.622,
+          "background": "难过",
+          "baseline": "sad",
+          "floor": 0.477,
+          "pulse": {
+            "seq": 4,
+            "at": 1797160638.8200002,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.622,
+            "hold": 1.096,
+            "decay": 4.122,
+            "age": 0.0,
+            "value": 0.622,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.535,
+            "好奇": 0.412,
+            "亲近": 0.33
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.535,
+            "curious": 0.412,
+            "warm": 0.33
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.398,
+            "好奇": 0.3,
+            "亲近": 0.175
+          },
+          "aims": {
+            "倾听": 0.632,
+            "陪伴": 0.597,
+            "了解": 0.468,
+            "求证": 0.228
+          },
+          "conflict": [],
+          "positive": 0.165,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.695,
+            "体贴": 0.725,
+            "主见": 0.654,
+            "敏感": 0.722,
+            "玩心": 0.37
+          },
+          "channels": {
+            "担心": 0.575,
+            "好奇": 0.443,
+            "亲近": 0.355
+          }
+        },
+        "seconds": 18.820000171661377
+      }
+    ]
+  },
+  {
+    "tag": "先听",
+    "events": [
+      {
+        "kind": "first",
+        "source": "silent",
+        "said": "",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.406,
+            "不安": 0.176,
+            "亲近": 0.127,
+            "好奇": 0.101
+          },
+          "reserved": 0.423,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.582,
+            "warm": 0.127,
+            "curious": 0.101
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.5,
+            "牵挂": 0.4,
+            "不安": 0.25
+          },
+          "aims": {
+            "倾听": 0.809,
+            "陪伴": 0.672,
+            "保留": 0.423,
+            "了解": 0.271
+          },
+          "conflict": [
+            "了解",
+            "保留"
+          ],
+          "positive": 0.05,
+          "negative": 0.365,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.576,
+            "不安": 0.25,
+            "亲近": 0.18,
+            "好奇": 0.144
+          }
+        },
+        "seconds": 0.0
+      }
+    ]
+  },
+  {
+    "tag": "想换话题",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "行，那就不聊那个了。我这儿窗外正下着雨呢，你那边呢？……累成这样，是今天走了很多路，还是脑子一直没停过呀？",
+        "error": "",
+        "question": true,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "担心",
+          "tone": "凝神",
+          "expression": "concern",
+          "coexisting": [],
+          "intensity": 0.88,
+          "background": "担心",
+          "baseline": "concern",
+          "floor": 0.388,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "strain",
+            "name": "担心",
+            "peak": 0.88,
+            "hold": 1.25,
+            "decay": 4.7,
+            "age": 0.0,
+            "value": 0.88,
+            "expression": "concern"
+          },
+          "blend": {
+            "担心": 0.427,
+            "亲近": 0.137,
+            "好奇": 0.103
+          },
+          "reserved": 0,
+          "shade": "心疼",
+          "expressions": {
+            "concern": 0.427,
+            "warm": 0.137,
+            "curious": 0.103
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "心疼": 0.4,
+            "牵挂": 0.3
+          },
+          "aims": {
+            "陪伴": 0.762,
+            "倾听": 0.5,
+            "了解": 0.203
+          },
+          "conflict": [],
+          "positive": 0.04,
+          "negative": 0.292,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.722,
+            "主见": 0.68,
+            "敏感": 0.725,
+            "玩心": 0.385
+          },
+          "channels": {
+            "担心": 0.448,
+            "亲近": 0.144,
+            "好奇": 0.108
+          }
+        },
+        "seconds": 0.0
+      }
+    ]
+  },
+  {
+    "tag": "恢复",
+    "events": [
+      {
+        "kind": "first",
+        "source": "model",
+        "said": "嗯，那就好。我刚才也没往那儿想，就是有点摸不准你。那你想说什么呀，我听着呢。",
+        "error": "",
+        "question": false,
+        "busy": false,
+        "quiet": false,
+        "feeling": {
+          "name": "亲近",
+          "tone": "柔和",
+          "expression": "warm",
+          "coexisting": [],
+          "intensity": 0.57,
+          "background": "平静",
+          "baseline": "soft",
+          "floor": 0.166,
+          "pulse": {
+            "seq": 1,
+            "at": 1797160620.0,
+            "cue": "praise",
+            "name": "亲近",
+            "peak": 0.57,
+            "hold": 1.034,
+            "decay": 2.413,
+            "age": 0.0,
+            "value": 0.57,
+            "expression": "warm"
+          },
+          "blend": {
+            "亲近": 0.658,
+            "平静": 0.353
+          },
+          "reserved": 0,
+          "shade": "安心",
+          "expressions": {
+            "warm": 0.658,
+            "soft": 0.353
+          }
+        },
+        "psyche": {
+          "feelings": {
+            "安心": 0.6,
+            "亲近": 0.5
+          },
+          "aims": {
+            "倾听": 0.644,
+            "陪伴": 0.527,
+            "亲近": 0.325,
+            "求证": 0.152
+          },
+          "conflict": [],
+          "positive": 0.378,
+          "negative": 0.02,
+          "traits": {
+            "好奇心": 0.694,
+            "体贴": 0.72,
+            "主见": 0.701,
+            "敏感": 0.727,
+            "玩心": 0.423
+          },
+          "channels": {
+            "亲近": 0.716,
+            "平静": 0.384
+          }
+        },
+        "seconds": 0.0
+      }
+    ]
+  }
+]

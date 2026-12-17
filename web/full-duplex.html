@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>林汐 · 千问实时语音对照</title>
+<style>html{color-scheme:dark}body{margin:3rem auto;max-width:42rem;padding:0 1rem;background:#14171b;color:#e8edf4;font:17px/1.55 system-ui}button,a{margin:0 .6rem .6rem 0}button{padding:.5rem .9rem}a{color:#bad9ff}#captions{white-space:pre-wrap;overflow-wrap:anywhere;max-height:18em;overflow:auto}small{display:block;color:#b9c1ce}</style>
+<main><a href="/">返回原版林汐</a><h1>千问实时语音对照</h1><p>千问 Audio 3.0 智能轮次 · DeepSeek 回答实质问题</p>
+<small>点开始后，麦克风音频实时发往阿里云百炼，必要的当轮文字发给 DeepSeek。本入口不保存录音、不读取旧记忆、不执行外部操作。不要与原版语音同时开。此入口是语义轮次对照，不是千问 Audio 4.0 原生 duplex。</small>
+<p><button id="start" disabled>开始对话</button><button id="stop" disabled>结束对话</button></p>
+<p id="status" role="status">正在查看本机配置…</p><audio id="audio" autoplay controls></audio><p id="captions"></p>
+</main><script type="module" src="./full-duplex.js"></script></html>

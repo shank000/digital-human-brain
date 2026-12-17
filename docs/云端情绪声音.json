@@ -1,0 +1,43 @@
+{
+  "text": "原来你还记得啊。我以为你早就忘了。",
+  "speaker": "stella",
+  "intensity": 0.98,
+  "measurements": [
+    {
+      "mood": "平静",
+      "seconds": 3.52,
+      "rms_dbfs": -19.53,
+      "peak": 0.738,
+      "approx_median_hz": 250.0,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "欣喜",
+      "seconds": 3.273,
+      "rms_dbfs": -18.4,
+      "peak": 0.898,
+      "approx_median_hz": 260.9,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "难过",
+      "seconds": 3.921,
+      "rms_dbfs": -22.0,
+      "peak": 0.496,
+      "approx_median_hz": 240.0,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    },
+    {
+      "mood": "惊讶",
+      "seconds": 3.546,
+      "rms_dbfs": -18.54,
+      "peak": 0.901,
+      "approx_median_hz": 255.3,
+      "asr": "原来你还记得啊！我以为你早就忘了。",
+      "exact_words": true
+    }
+  ]
+}

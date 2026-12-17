@@ -1,0 +1,741 @@
+[
+  {
+    "case": "trial01",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 200,
+    "onset_to_last_audible_ms": 200,
+    "onset_to_mood_ms": 213,
+    "end_to_say_ms": 288,
+    "end_to_new_audio_ms": 2592,
+    "last_asr_ms": 901,
+    "peak_input": 0.0591,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点，我想问你愿不愿意陪我。"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 38 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点，我想问你愿不愿意陪我。"
+      ],
+      [
+        "model",
+        "哦——原来不是问钟点呀。你这一口气，我差点真去报时间了。陪你说说话，我倒是愿意的；不过我想先知道，这么晚还没睡，是心里有事，还是单纯睡不着？"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.544
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "trial02",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 109,
+    "onset_to_last_audible_ms": 109,
+    "onset_to_mood_ms": 131,
+    "end_to_say_ms": 165,
+    "end_to_new_audio_ms": 2189,
+    "last_asr_ms": 880,
+    "peak_input": 0.0632,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点啊？",
+      "我想问你，愿不愿意陪？"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 38 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点啊？"
+      ],
+      [
+        "speech",
+        "我想问你，愿不愿意陪？"
+      ],
+      [
+        "model",
+        "陪？陪什么呀，你这一句话说得没头没尾的。"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.544
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "fresh37",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 155,
+    "onset_to_last_audible_ms": 155,
+    "onset_to_mood_ms": 168,
+    "end_to_say_ms": 1211,
+    "end_to_new_audio_ms": 3723,
+    "last_asr_ms": 829,
+    "peak_input": 0.0719,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "停下。",
+      "我不是想问几点啊，我想问你愿不愿意陪我看日出啊？"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 43 分。"
+      ],
+      [
+        "speech",
+        "停下。"
+      ],
+      [
+        "speech",
+        "我不是想问几点啊，我想问你愿不愿意陪我看日出啊？"
+      ],
+      [
+        "model",
+        "哦——原来是这个呀。我刚才还以为你嫌我吵呢。看日出……现在离天亮还有几个钟头呢，你打算就这么熬着等？"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.571
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "tryA",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 152,
+    "onset_to_last_audible_ms": 152,
+    "onset_to_mood_ms": 173,
+    "end_to_say_ms": 1219,
+    "end_to_new_audio_ms": 3552,
+    "last_asr_ms": 829,
+    "peak_input": 0.0591,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 41 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+      ],
+      [
+        "model",
+        "哦——原来不是问时间呀。看日出……我这边窗外还黑着，不过要真等到天亮，我倒挺想的。就是现在才十二点四十，离天亮还有一阵子呢，你打算怎么熬？"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.596
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "tryB",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 120,
+    "onset_to_last_audible_ms": 120,
+    "onset_to_mood_ms": 131,
+    "end_to_say_ms": 1336,
+    "end_to_new_audio_ms": 3664,
+    "last_asr_ms": 960,
+    "peak_input": 0.0632,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点啊？我想问你愿不愿意陪我看日出。"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 41 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点啊？我想问你愿不愿意陪我看日出。"
+      ],
+      [
+        "model",
+        "哦——原来不是问时间呀，我还真去看了眼钟。看日出……现在离天亮还有好几个钟头呢，你是打算就这么熬着等？"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.571
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "testA37",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 152,
+    "onset_to_last_audible_ms": 152,
+    "onset_to_mood_ms": 173,
+    "end_to_say_ms": 1277,
+    "end_to_new_audio_ms": 4224,
+    "last_asr_ms": 909,
+    "peak_input": 0.0591,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 44 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+      ],
+      [
+        "model",
+        "啊，原来是这个呀。刚才我还真去看了眼时间……现在离天亮还有好几个钟头呢。你是本来就没打算睡，还是突然想出来的？"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "惊讶",
+        0.749
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "testB37",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 120,
+    "onset_to_last_audible_ms": 120,
+    "onset_to_mood_ms": 123,
+    "end_to_say_ms": 1227,
+    "end_to_new_audio_ms": 4371,
+    "last_asr_ms": 851,
+    "peak_input": 0.0632,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点啊？我想问你愿不愿意陪我看日出。"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 44 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点啊？我想问你愿不愿意陪我看日出。"
+      ],
+      [
+        "model",
+        "啊，原来是这个呀。刚才那半句我还没说完呢，就被你截了。日出……你怎么突然想起看日出了？这会儿都快一点了，你是没睡，还是特意等着？"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.596
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "join37",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 152,
+    "onset_to_last_audible_ms": 152,
+    "onset_to_mood_ms": 155,
+    "end_to_say_ms": 1200,
+    "end_to_new_audio_ms": 3899,
+    "last_asr_ms": 829,
+    "peak_input": 0.0719,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "停下！我不是想问几点啊，我想问你愿不愿意陪我看日出啊？"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 44 分。"
+      ],
+      [
+        "speech",
+        "停下！我不是想问几点啊，我想问你愿不愿意陪我看日出啊？"
+      ],
+      [
+        "model",
+        "啊，绕这么大一圈呀。看日出……你是熬到天亮，还是特意早起？我这儿窗外还黑着呢。"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "惊讶",
+        0.865
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "free37",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 195,
+    "onset_to_last_audible_ms": 195,
+    "onset_to_mood_ms": 208,
+    "end_to_say_ms": 1499,
+    "end_to_new_audio_ms": 4395,
+    "last_asr_ms": 1141,
+    "peak_input": 0.063,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "停下！我不是想问几点，我想问你愿不愿意陪我看日出。"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 45 分。"
+      ],
+      [
+        "speech",
+        "停下！我不是想问几点，我想问你愿不愿意陪我看日出。"
+      ],
+      [
+        "model",
+        "哦——原来不是问时间呀。日出……现在才凌晨快一点，你打算熬到几点？我倒是醒着，就是有点困。"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "惊讶",
+        0.865
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "dA",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.065,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 261,
+    "onset_to_last_audible_ms": 261,
+    "onset_to_mood_ms": 283,
+    "end_to_say_ms": 1259,
+    "end_to_new_audio_ms": 3659,
+    "last_asr_ms": 869,
+    "peak_input": 0.0427,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 42 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点，我想问你愿不愿意陪我看日出？"
+      ],
+      [
+        "model",
+        "诶，你这弯拐得……我还以为你赶时间呢。看日出啊——现在离天亮还早吧？你怎么突然想起这个的呀。"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.596
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "dB",
+    "input": "synthetic microphone",
+    "live": true,
+    "channel": "shell",
+    "injected_gain": 0.13,
+    "echo_gain": 0.12,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 99,
+    "onset_to_last_audible_ms": 99,
+    "onset_to_mood_ms": 101,
+    "end_to_say_ms": 1397,
+    "end_to_new_audio_ms": 3691,
+    "last_asr_ms": 1040,
+    "peak_input": 0.0912,
+    "input_text": "等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？",
+    "transcript": [
+      "等一下，我不是想问几点啊？我想问你愿不愿意陪我看日出。"
+    ],
+    "action_status": [
+      "interrupted",
+      "pending"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 43 分。"
+      ],
+      [
+        "speech",
+        "等一下，我不是想问几点啊？我想问你愿不愿意陪我看日出。"
+      ],
+      [
+        "model",
+        "哦——原来不是问钟点呀。看日出……我倒是挺想的。是现在出发，还是先在这儿等天快亮？"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ],
+      [
+        "好奇",
+        0.596
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "double37",
+    "input": "synthetic microphone",
+    "live": false,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.0,
+    "noise": 0.0,
+    "blocked_ui_ms": 310,
+    "onset_to_detection_ms": 99,
+    "onset_to_last_audible_ms": 99,
+    "onset_to_mood_ms": 360,
+    "end_to_say_ms": 1251,
+    "end_to_new_audio_ms": null,
+    "last_asr_ms": 731,
+    "peak_input": 0.0398,
+    "input_text": "",
+    "transcript": [
+      "等一下。我是问你愿不愿意陪我。"
+    ],
+    "action_status": [
+      "interrupted"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 41 分。"
+      ],
+      [
+        "speech",
+        "等一下。我是问你愿不愿意陪我。"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "noise37",
+    "input": "synthetic microphone",
+    "live": false,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.0,
+    "noise": 0.005,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 80,
+    "onset_to_last_audible_ms": 80,
+    "onset_to_mood_ms": 85,
+    "end_to_say_ms": 635,
+    "end_to_new_audio_ms": null,
+    "last_asr_ms": 0,
+    "peak_input": 0.0398,
+    "input_text": "",
+    "transcript": [
+      "等一下。"
+    ],
+    "action_status": [
+      "interrupted"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 41 分。"
+      ],
+      [
+        "speech",
+        "等一下。"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ]
+    ],
+    "errors": []
+  },
+  {
+    "case": "manual37",
+    "input": "synthetic microphone",
+    "live": false,
+    "channel": "shell",
+    "injected_gain": 0.09,
+    "echo_gain": 0.0,
+    "noise": 0.0,
+    "blocked_ui_ms": 0,
+    "onset_to_detection_ms": 88,
+    "onset_to_last_audible_ms": 88,
+    "onset_to_mood_ms": 91,
+    "end_to_say_ms": -117,
+    "end_to_new_audio_ms": null,
+    "last_asr_ms": 0,
+    "peak_input": 0.0398,
+    "input_text": "",
+    "transcript": [
+      "等一下。"
+    ],
+    "action_status": [
+      "interrupted"
+    ],
+    "messages": [
+      [
+        "text",
+        "现在几点了？"
+      ],
+      [
+        "interrupted",
+        "我这边现在是 12 月 14 日，00 点 45 分。"
+      ],
+      [
+        "speech",
+        "等一下。"
+      ]
+    ],
+    "deliveries": [
+      [
+        "平静",
+        0.155
+      ]
+    ],
+    "errors": []
+  }
+]

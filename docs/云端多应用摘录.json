@@ -1,0 +1,42 @@
+{
+  "seed": 12,
+  "model": "deepseek-flash",
+  "projects": [],
+  "apps": [
+    {
+      "app": "bili",
+      "topic": "夜空",
+      "cards": 3,
+      "selected": 2,
+      "url": "https://www.bilibili.com/video/BV1kT41187kD/",
+      "take": "它们离我们很远，所以它们发出的光很容易被不规则的大气折射出去",
+      "excerpt": "它们离我们很远，所以它们发出的光很容易被不规则的大气折射出去"
+    },
+    {
+      "app": "zhihu",
+      "topic": "音乐",
+      "cards": 4,
+      "selected": 1,
+      "url": "https://zhuanlan.zhihu.com/p/164953406",
+      "take": "音色是伴随着主音高一些附加的频率，与乐器的种类、材质、状态等有关",
+      "excerpt": "音色是伴随着主音高一些附加的频率，与乐器的种类、材质、状态等有关"
+    },
+    {
+      "app": "science",
+      "topic": "月亮",
+      "cards": 4,
+      "selected": 2,
+      "url": "https://www.kepuchina.cn/article/articleinfo?ar_id=702221",
+      "take": "任何时候，太阳只能照亮月球的半个球面",
+      "excerpt": "任何时候，太阳只能照亮月球的半个球面"
+    },
+    {
+      "app": "douyin",
+      "topic": "夜空",
+      "cards": 4,
+      "selected": 0,
+      "error": "读后记录格式不完整，未保存。"
+    }
+  ],
+  "reopened": 0
+}

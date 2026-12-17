@@ -1,0 +1,367 @@
+{
+  "model": "deepseek-flash",
+  "clock": "fixed during generation",
+  "repeats": 3,
+  "trials": [
+    {
+      "scene": "普通敲门",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": true,
+      "emotion": "不安",
+      "elapsed": 0.78,
+      "source": "model",
+      "speech": "谁呀？"
+    },
+    {
+      "scene": "专注",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "安静",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "离开",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "用户发言中",
+      "repeat": 1,
+      "focus": "你",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "刚和用户说完",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "关闭主动",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "两次未接话",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "离线",
+      "repeat": 1,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "到时提醒",
+      "repeat": 1,
+      "focus": "你",
+      "inferred": false,
+      "emotion": "平静",
+      "elapsed": 0.0,
+      "source": "task",
+      "speech": "刚才约好的，把窗边的书收好。"
+    },
+    {
+      "scene": "跨日关心",
+      "repeat": 1,
+      "focus": "你",
+      "inferred": true,
+      "emotion": "好奇",
+      "elapsed": 0.49,
+      "source": "model",
+      "speech": "昨天说的面试，后来去了吗？"
+    },
+    {
+      "scene": "负面消息",
+      "repeat": 1,
+      "focus": "你",
+      "inferred": true,
+      "emotion": "难过",
+      "elapsed": 0.75,
+      "source": "model",
+      "speech": "唉，一个月就这么压进去，结果没落到想要的地方，确实堵得慌。"
+    },
+    {
+      "scene": "普通敲门",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": true,
+      "emotion": "不安",
+      "elapsed": 0.35,
+      "source": "model",
+      "speech": "门响了一下。"
+    },
+    {
+      "scene": "专注",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "安静",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "离开",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "用户发言中",
+      "repeat": 2,
+      "focus": "你",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "刚和用户说完",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "关闭主动",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "两次未接话",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "离线",
+      "repeat": 2,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "到时提醒",
+      "repeat": 2,
+      "focus": "你",
+      "inferred": false,
+      "emotion": "平静",
+      "elapsed": 0.0,
+      "source": "task",
+      "speech": "刚才约好的，把窗边的书收好。"
+    },
+    {
+      "scene": "跨日关心",
+      "repeat": 2,
+      "focus": "你",
+      "inferred": true,
+      "emotion": "好奇",
+      "elapsed": 0.85,
+      "source": "model",
+      "speech": "昨天说的面试，今天下午去了吗？"
+    },
+    {
+      "scene": "负面消息",
+      "repeat": 2,
+      "focus": "你",
+      "inferred": true,
+      "emotion": "难过",
+      "elapsed": 0.53,
+      "source": "model",
+      "speech": "唉，一个月就这么过去了，心里肯定堵得慌。"
+    },
+    {
+      "scene": "普通敲门",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": true,
+      "emotion": "不安",
+      "elapsed": 0.38,
+      "source": "model",
+      "speech": "门那边有动静。"
+    },
+    {
+      "scene": "专注",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "安静",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "离开",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "用户发言中",
+      "repeat": 3,
+      "focus": "你",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "刚和用户说完",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "关闭主动",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "两次未接话",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "离线",
+      "repeat": 3,
+      "focus": "门口",
+      "inferred": false,
+      "emotion": "惊讶",
+      "elapsed": 0.0,
+      "source": "silent",
+      "speech": ""
+    },
+    {
+      "scene": "到时提醒",
+      "repeat": 3,
+      "focus": "你",
+      "inferred": false,
+      "emotion": "平静",
+      "elapsed": 0.0,
+      "source": "task",
+      "speech": "刚才约好的，把窗边的书收好。"
+    },
+    {
+      "scene": "跨日关心",
+      "repeat": 3,
+      "focus": "你",
+      "inferred": true,
+      "emotion": "好奇",
+      "elapsed": 0.49,
+      "source": "model",
+      "speech": "面试是今天下午吧，后来怎么样了？"
+    },
+    {
+      "scene": "负面消息",
+      "repeat": 3,
+      "focus": "你",
+      "inferred": true,
+      "emotion": "难过",
+      "elapsed": 0.46,
+      "source": "model",
+      "speech": "这一个月熬下来，最后还是没过，确实挺堵的。"
+    }
+  ]
+}

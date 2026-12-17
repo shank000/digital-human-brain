@@ -1,0 +1,28 @@
+Body sounds used by Linxi
+
+Source collection: FSD50K, Zenodo record 4060432 (https://zenodo.org/records/4060432).
+All original recordings below are individually listed under CC0 1.0 in FSD50K.metadata (MD5 b9ea0c829a411c1d42adb9da539ed237).
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Adaptations: excerpt, 24 kHz mono, bandwidth, gain, fade, tempo. No performer endorsement or voice cloning.
+
+yawn-stella.wav  /  #221519  /  yawning  /  Danieka
+  0.37–3.13s  /  tempo 0.83x  /  SHA256 (input) 9973cfbf4865679aa173261ba38e831683f60ae6135fc79f74f818fb434e4b7d
+yawn-tide.wav  /  #388774  /  YAWN 1  /  ThatMisfit
+  0.37–3.96s  /  tempo 0.997x  /  SHA256 (input) ea1806bdb74303064534c93cc09f61d4bfab2af039186c14a121c15a38b19f68
+gasp.wav  /  #418396  /  Aspiration - female voice.mp3  /  Mynk-01
+  0.56–1.185s  /  tempo 1.09x  /  SHA256 (input) 04a7304630b8e749d7c779d03131af04d9c3f1c867102c37edc8f97d5d39e5ca
+nose.wav  /  #389632  /  Huff 3  /  _stubb
+  0.145–1.26s  /  tempo 1.0x  /  SHA256 (input) cb3cf947ae619ef6d5a746049b878065ad680e21eecbc1516c1f341e40ce4d17
+exhale.wav  /  #18631  /  female deep breathing.aif  /  Walter_Odington
+  1.29–2.19s  /  tempo 1.04x  /  SHA256 (input) 3ff3b94f876b048d2dc6c5cfe444f26c65de901321fa642d38369b7278a24798
+release.wav  /  #377736  /  Girl sighs  /  BlueSiren
+  0.789–1.942s  /  tempo 1.02x  /  SHA256 (input) dd1a7ee2f4b153860d850567eaeefcc00f8d21e3cc77357bcea81746e0ddbf52
+light.wav  /  #245948  /  Nasal Breathing.wav  /  sophiehall3535
+  0.21–0.558s  /  tempo 0.76x  /  SHA256 (input) 439e532bb703afdd54024dad38ca029a8e4bd07e5cd1153576d9a8587a598b14
+
+yawn-stella-soft.wav  /  #252226  /  long yawn.wav  /  Reitanna
+  0–2.23s  /  tempo 0.95x, resampled for lower register  /  SHA256 (input) 49155a3eed1384af3d6faae00f1b54166b1ad7b0a4e7accff702bcf8d9f9436d
+  Intro uses #18631 above (0.861–1.439s, tempo 0.809x).
+yawn-tide-soft.wav  /  #422653  /  SFX Player Action: Yawn One  /  trullilulli
+  0.342–1.21s, 2–2.676s and 2.656–4.4s  /  retimed, dynamic compression  /  SHA256 (input) 1104622084f04f69568883e5c8875e102fc5c33dc78145a6ff2584e8fefc60d5
+cycle.wav  /  #18631 above, 0.856–2.29s  /  tempo 0.84x, dynamic compression

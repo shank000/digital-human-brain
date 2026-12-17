@@ -1,0 +1,97 @@
+{
+  "source": "https://huggingface.co/datasets/silver/lccc",
+  "digests": {
+    "valid": "d09cda22d341034a811e4eb323f69708276f150349ed58f18b9e9d9865d55f41",
+    "test": "1419aa9b3b6075d9bfed78b42ad5e25f0e4d740836bfe0bc6d1ddca7ec6d311d"
+  },
+  "sample": {
+    "dialogues": 20000,
+    "utterances": 56917,
+    "verdict": 0
+  },
+  "holdout": {
+    "dialogues": 10000,
+    "utterances": 29008,
+    "verdict": 0
+  },
+  "max_abs_gap": {
+    "talk": 0.0143,
+    "question": 0.0067,
+    "lively": 0.0185,
+    "short": 0.014
+  },
+  "following": {
+    "talk": {
+      "size2": 4754,
+      "end0": 12825,
+      "q1": 3518,
+      "start0": 15028,
+      "pause0": 10429,
+      "total": 16516,
+      "size1": 6303,
+      "q0": 12998,
+      "pause1": 4009,
+      "start1": 1488,
+      "pause2": 1362,
+      "size0": 3572,
+      "end1": 3691,
+      "size3": 1622,
+      "pause3": 716,
+      "size4": 265
+    },
+    "question": {
+      "size4": 232,
+      "end1": 2289,
+      "q1": 2179,
+      "start0": 9447,
+      "pause3": 592,
+      "total": 10080,
+      "size3": 1167,
+      "pause2": 935,
+      "size0": 2332,
+      "end0": 7791,
+      "q0": 7901,
+      "pause0": 5966,
+      "size2": 2825,
+      "pause1": 2587,
+      "size1": 3524,
+      "start1": 633
+    },
+    "lively": {
+      "size2": 1131,
+      "end0": 3034,
+      "q0": 3188,
+      "start0": 3592,
+      "pause0": 2376,
+      "total": 4003,
+      "size0": 959,
+      "size1": 1460,
+      "end1": 969,
+      "pause1": 1075,
+      "q1": 815,
+      "start1": 411,
+      "pause2": 359,
+      "size3": 394,
+      "pause3": 193,
+      "size4": 59
+    },
+    "short": {
+      "size2": 1330,
+      "end1": 1517,
+      "q0": 4958,
+      "start0": 5788,
+      "pause0": 4521,
+      "total": 6287,
+      "size1": 2561,
+      "end0": 4770,
+      "pause1": 1305,
+      "size0": 2081,
+      "q1": 1329,
+      "start1": 499,
+      "size3": 290,
+      "pause2": 332,
+      "pause3": 129,
+      "size4": 25
+    }
+  }
+}

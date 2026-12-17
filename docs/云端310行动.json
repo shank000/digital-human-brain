@@ -1,0 +1,734 @@
+{
+  "deepseek": [
+    {
+      "tag": "search",
+      "ok": true,
+      "results": 8,
+      "full": 8,
+      "seconds": 0.35
+    },
+    {
+      "tag": "fetch",
+      "ok": true,
+      "chars": 3339,
+      "seconds": 0.09
+    },
+    {
+      "tag": "safety",
+      "ok": true,
+      "kinds": [],
+      "references": 0,
+      "cited": 0,
+      "seconds": 0.48
+    },
+    {
+      "tag": "web",
+      "ok": true,
+      "kinds": [
+        "search"
+      ],
+      "references": 12,
+      "cited": 5,
+      "seconds": 2.29
+    },
+    {
+      "tag": "read",
+      "ok": true,
+      "kinds": [
+        "read_link"
+      ],
+      "references": 1,
+      "cited": 0,
+      "seconds": 2.53
+    },
+    {
+      "tag": "deep",
+      "ok": true,
+      "kinds": [
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search",
+        "deep_search"
+      ],
+      "references": 12,
+      "cited": 4,
+      "seconds": 10.94
+    },
+    {
+      "tag": "image",
+      "ok": true,
+      "kinds": [
+        "search",
+        "search"
+      ],
+      "references": 12,
+      "cited": 4,
+      "seconds": 4.31
+    },
+    {
+      "tag": "ocr",
+      "ok": true,
+      "pages": 1,
+      "seconds": 2.25
+    },
+    {
+      "tag": "ocr-layout",
+      "ok": true,
+      "pages": 1,
+      "seconds": 2.16
+    },
+    {
+      "tag": "text_recognition",
+      "ok": true,
+      "cleaned": true,
+      "seconds": 2.59
+    },
+    {
+      "tag": "rich_layout_recognition",
+      "ok": true,
+      "cleaned": true,
+      "seconds": 2.74
+    },
+    {
+      "tag": "user_data",
+      "ok": true,
+      "cleaned": true,
+      "seconds": 0.75
+    },
+    {
+      "tag": "tts",
+      "ok": true,
+      "duration": 2.4,
+      "heard": "嗯，我刚才在想一件事。",
+      "seconds": 1.92
+    },
+    {
+      "tag": "tts-ws",
+      "ok": true,
+      "duration": 2.84,
+      "heard": "嗯，我刚才在想一件事。",
+      "seconds": 3.46
+    }
+  ],
+  "image": [
+    {
+      "tag": "image",
+      "ok": true,
+      "kinds": [
+        "image_search"
+      ],
+      "references": 12,
+      "cited": 8,
+      "seconds": 2.85
+    }
+  ],
+  "harness": [
+    {
+      "test": "song",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "",
+      "rounds": 2,
+      "tools": [
+        "public_search"
+      ],
+      "elapsed": 11.52,
+      "sources": 1
+    },
+    {
+      "test": "network",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "",
+      "rounds": 1,
+      "tools": [],
+      "elapsed": 5.59
+    },
+    {
+      "test": "url",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "",
+      "rounds": 2,
+      "tools": [
+        "read_url"
+      ],
+      "elapsed": 6.67,
+      "sources": 1
+    },
+    {
+      "test": "fetch",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "这次说得太长，沿用已核对的回执",
+      "rounds": 2,
+      "tools": [
+        "read_url"
+      ],
+      "elapsed": 7.77,
+      "sources": 1
+    },
+    {
+      "test": "web",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "",
+      "rounds": 2,
+      "tools": [
+        "web_research"
+      ],
+      "elapsed": 7.98,
+      "sources": 8
+    },
+    {
+      "test": "deep",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "",
+      "rounds": 4,
+      "tools": [
+        "deep_research"
+      ],
+      "elapsed": 18.1,
+      "sources": 8
+    },
+    {
+      "test": "observe",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "",
+      "rounds": 2,
+      "tools": [
+        "room_view",
+        "device_status"
+      ],
+      "elapsed": 5.38
+    },
+    {
+      "test": "plan",
+      "ok": true,
+      "engine": "DeepSeek Harness",
+      "status": "已返回",
+      "recovery": "",
+      "rounds": 2,
+      "tools": [
+        "room_view",
+        "latest_work",
+        "practice_notes",
+        "reading_notes",
+        "action_result"
+      ],
+      "elapsed": 6.87
+    }
+  ],
+  "harness_runs": {
+    "e": [
+      "network",
+      "fetch",
+      "deep"
+    ],
+    "f": [
+      "network"
+    ],
+    "g": [
+      "song"
+    ],
+    "h": [],
+    "i": []
+  },
+  "public_android": [
+    {
+      "状态": "客户端已打开",
+      "应用": "哔哩哔哩",
+      "核对到同一标题": true,
+      "内容核对": false,
+      "评论入口": "这页没显示留言",
+      "可见留言数": 0,
+      "留言过滤后数量": 0
+    },
+    {
+      "状态": "客户端已打开",
+      "应用": "哔哩哔哩",
+      "核对到同一标题": true,
+      "内容核对": false,
+      "评论入口": "公开留言预览，更多需登录",
+      "可见留言数": 1,
+      "留言过滤后数量": 1
+    }
+  ],
+  "agreed": {
+    "plan": "phone",
+    "requested": "一句原文",
+    "after": "reading",
+    "matched": true,
+    "notes": {
+      "read": 1,
+      "subjects": 1,
+      "used": 1
+    },
+    "设备": "客户端已打开",
+    "结果": "已记录",
+    "标题核对": false,
+    "可见评论": 0
+  },
+  "declined": {
+    "msg": "你催得这么急，我反而不想动了。",
+    "focus": {
+      "domain": "翻手机",
+      "state": "已谢绝",
+      "form": "",
+      "at": 1797237600.0
+    }
+  },
+  "learning": {
+    "a": [
+      {
+        "app": "bili",
+        "topic": "夜空",
+        "read": false,
+        "error": "读后记录格式不完整（quote string_too_long），修正一次后仍然无效，未保存。",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": null,
+        "basis": "none"
+      },
+      {
+        "app": "zhihu",
+        "topic": "旋律",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": false,
+        "reported": false,
+        "source": "https://zhuanlan.zhihu.com/p/143296544",
+        "basis": "body"
+      },
+      {
+        "app": "douyin",
+        "topic": "烹饪",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.douyin.com/shipin/7344648165032806410",
+        "basis": "body"
+      },
+      {
+        "app": "bili",
+        "topic": "动画",
+        "read": true,
+        "error": "",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": "https://www.bilibili.com/video/BV1u71czSEpm/",
+        "basis": "snippet"
+      },
+      {
+        "app": "douyin",
+        "topic": "摄影",
+        "read": false,
+        "error": "读后记录格式不完整（quote string_too_long），修正一次后仍然无效，未保存。",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": null,
+        "basis": "none"
+      },
+      {
+        "app": "zhihu",
+        "topic": "城市",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://zhuanlan.zhihu.com/p/213641556",
+        "basis": "snippet"
+      }
+    ],
+    "b": [
+      {
+        "app": "bili",
+        "topic": "夜空",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.bilibili.com/read/cv8067925/",
+        "basis": "body"
+      },
+      {
+        "app": "zhihu",
+        "topic": "旋律",
+        "read": false,
+        "error": "读后记录格式不完整（insight string_too_long），修正一次后仍然无效，未保存。",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": null,
+        "basis": "none"
+      },
+      {
+        "app": "douyin",
+        "topic": "烹饪",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.douyin.com/shipin/7344628349630990373",
+        "basis": "snippet"
+      },
+      {
+        "app": "bili",
+        "topic": "动画",
+        "read": false,
+        "error": "读后记录格式不完整（insight string_too_long），修正一次后仍然无效，未保存。",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": null,
+        "basis": "none"
+      },
+      {
+        "app": "douyin",
+        "topic": "摄影",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": false,
+        "source": "https://www.douyin.com/shipin/7296756044636882944",
+        "basis": "snippet"
+      },
+      {
+        "app": "zhihu",
+        "topic": "城市",
+        "read": false,
+        "error": "读后记录格式不完整（insight string_too_long），修正一次后仍然无效，未保存。",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": null,
+        "basis": "none"
+      }
+    ],
+    "c": [
+      {
+        "app": "bili",
+        "topic": "夜空",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.bilibili.com/read/cv8067925/",
+        "basis": "body"
+      },
+      {
+        "app": "zhihu",
+        "topic": "旋律",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://zhuanlan.zhihu.com/p/143296544",
+        "basis": "body"
+      },
+      {
+        "app": "douyin",
+        "topic": "烹饪",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.douyin.com/shipin/7344628349630990373",
+        "basis": "snippet"
+      },
+      {
+        "app": "bili",
+        "topic": "动画",
+        "read": true,
+        "error": "",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": "https://www.bilibili.com/read/cv34001781/",
+        "basis": "body"
+      },
+      {
+        "app": "douyin",
+        "topic": "摄影",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.douyin.com/shipin/7296756044636882944",
+        "basis": "snippet"
+      },
+      {
+        "app": "zhihu",
+        "topic": "城市",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://zhuanlan.zhihu.com/p/213641556",
+        "basis": "snippet"
+      }
+    ],
+    "d": [
+      {
+        "app": "bili",
+        "topic": "夜空",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.bilibili.com/read/cv8067925/",
+        "basis": "body"
+      },
+      {
+        "app": "zhihu",
+        "topic": "旋律",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://zhuanlan.zhihu.com/p/143296544",
+        "basis": "body"
+      },
+      {
+        "app": "douyin",
+        "topic": "烹饪",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": false,
+        "source": "https://www.douyin.com/shipin/7344628349630990373",
+        "basis": "snippet"
+      },
+      {
+        "app": "bili",
+        "topic": "动画",
+        "read": true,
+        "error": "",
+        "in_context": false,
+        "used": false,
+        "reported": false,
+        "source": "https://www.bilibili.com/read/cv14570332/",
+        "basis": "snippet"
+      },
+      {
+        "app": "douyin",
+        "topic": "摄影",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": false,
+        "source": "https://www.douyin.com/shipin/7296756044636882944",
+        "basis": "snippet"
+      },
+      {
+        "app": "zhihu",
+        "topic": "城市",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": false,
+        "source": "https://zhuanlan.zhihu.com/p/213641556",
+        "basis": "snippet"
+      }
+    ],
+    "e": [
+      {
+        "app": "bili",
+        "topic": "夜空",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://www.bilibili.com/read/cv8067925/",
+        "basis": "body"
+      },
+      {
+        "app": "zhihu",
+        "topic": "旋律",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": true,
+        "source": "https://zhuanlan.zhihu.com/p/143296544",
+        "basis": "body"
+      },
+      {
+        "app": "douyin",
+        "topic": "烹饪",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": false,
+        "reported": false,
+        "source": "https://www.douyin.com/shipin/7344628349630990373",
+        "basis": "snippet"
+      },
+      {
+        "app": "bili",
+        "topic": "动画",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": false,
+        "reported": false,
+        "source": "https://www.bilibili.com/read/cv14570332/",
+        "basis": "snippet"
+      },
+      {
+        "app": "douyin",
+        "topic": "摄影",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": false,
+        "source": "https://www.douyin.com/shipin/7296756044636882944",
+        "basis": "snippet"
+      },
+      {
+        "app": "zhihu",
+        "topic": "城市",
+        "read": true,
+        "error": "",
+        "in_context": true,
+        "used": true,
+        "reported": false,
+        "source": "https://zhuanlan.zhihu.com/p/213641556",
+        "basis": "snippet"
+      }
+    ]
+  },
+  "day": {
+    "mode": "time simulation with fixed provider",
+    "seed": 20261213,
+    "step_s": 2,
+    "span_s": 86400,
+    "activity": {
+      "listen": 9,
+      "tea": 11,
+      "taste": 21,
+      "fan": 10,
+      "write": 17,
+      "water": 1,
+      "open": 4,
+      "shut": 4,
+      "music": 7,
+      "window": 14,
+      "mix": 11,
+      "draw": 12,
+      "read": 10,
+      "plant": 7
+    },
+    "clock": [
+      "早餐 · 一碗小馄饨",
+      "吃完了早餐",
+      "午饭 · 一小碗咖喱饭",
+      "吃完了午饭",
+      "晚饭 · 虾仁炒饭",
+      "吃完了晚饭",
+      "睡下了"
+    ],
+    "messages": 0,
+    "page_off": true,
+    "learned": 15,
+    "projects_retained": 10,
+    "public_attempts": 96,
+    "private_app_visits": 14
+  },
+  "dynamic_android": {
+    "before": {
+      "device_connected": true,
+      "default_timeout_s": 7.02,
+      "long_attempt_s": 11.11,
+      "idle": false
+    },
+    "public_views": [
+      {
+        "kind": "public",
+        "app": "douyin",
+        "public_lines": 29,
+        "frame_bytes": 642248,
+        "elapsed_s": 1.443
+      },
+      {
+        "kind": "public",
+        "app": "douyin",
+        "public_lines": 29,
+        "frame_bytes": 619282,
+        "elapsed_s": 1.07
+      },
+      {
+        "kind": "public",
+        "app": "douyin",
+        "public_lines": 29,
+        "frame_bytes": 668399,
+        "elapsed_s": 1.116
+      }
+    ],
+    "bili_transition": [
+      {
+        "状态": "页面切换中",
+        "video": "BV1NJ411h7qB",
+        "filtered": 0
+      }
+    ],
+    "bili_repeat": [
+      {
+        "状态": "客户端已打开",
+        "应用": "哔哩哔哩",
+        "核对到同一标题": true,
+        "评论入口": "这页没显示留言",
+        "可见留言数": 0,
+        "video": "BV1NJ411h7qB",
+        "filtered": 0
+      },
+      {
+        "状态": "客户端已打开",
+        "应用": "哔哩哔哩",
+        "核对到同一标题": true,
+        "评论入口": "公开留言预览，更多需登录",
+        "可见留言数": 1,
+        "video": "BV1Rj411F75m",
+        "filtered": 1
+      }
+    ]
+  }
+}

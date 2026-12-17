@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.linxi.reader"
+    android:versionCode="4" android:versionName="1.3">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="林汐 · 网页"
+      android:theme="@android:style/Theme.Material.Light.NoActionBar">
+    <activity android:name=".ReaderActivity" android:exported="true" android:launchMode="singleTask"
+        android:excludeFromRecents="true"/>
+  </application>
+</manifest>

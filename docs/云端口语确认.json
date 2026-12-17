@@ -1,0 +1,207 @@
+{
+  "model": "deepseek-flash",
+  "dialogue": [
+    {
+      "input": "我叫齐安，喜欢喝乌龙茶，明天上午九点提醒我带伞。",
+      "answer": "好，齐安。明天早上九点提醒你带伞。",
+      "gesture": "nod",
+      "emotion": "平静",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": false,
+      "source": "local",
+      "elapsed": 0.01
+    },
+    {
+      "input": "把带伞的提醒改到下周三下午三点一刻。",
+      "answer": "好，改到12月16号下午三点一刻提醒你带伞。",
+      "gesture": "nod",
+      "emotion": "平静",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": false,
+      "source": "task-edit",
+      "elapsed": 0.0
+    },
+    {
+      "input": "嗨，今天收到第一份录用通知了！能跟我挥挥手庆祝一下吗？",
+      "answer": "太好了，第一份录用通知！齐安，这值得好好高兴一下。",
+      "gesture": "wave",
+      "emotion": "欣喜",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": true,
+      "source": "model",
+      "elapsed": 0.54
+    },
+    {
+      "input": "说起来有点矛盾，我也舍不得现在的同事。先听我说，别给我建议。",
+      "answer": "嗯，我听着。舍不得是真的，高兴也是真的，这两样不冲突。",
+      "gesture": "listen",
+      "emotion": "难过",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "说起来有点矛盾，我也舍不得现在的同事。先听我说，别给我建议",
+        "stance": "倾听",
+        "missing": ""
+      },
+      "model_call": true,
+      "source": "model",
+      "elapsed": 1.05
+    },
+    {
+      "input": "午休一起去散步这件小事，我以后应该会挺想念的。",
+      "answer": "午休散步这种小事，往往最让人惦记。",
+      "gesture": "listen",
+      "emotion": "难过",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "午休一起去散步这件小事，我以后应该会挺想念的",
+        "stance": "倾听",
+        "missing": ""
+      },
+      "model_call": true,
+      "source": "model",
+      "elapsed": 0.98
+    },
+    {
+      "input": "嗯，我说完了。现在可以帮我想想怎么跟他们告别吗？",
+      "answer": "可以。先挑一两个最舍不得的人，单独约一次饭或者喝杯东西，把想说的话当面讲。别等到最后一天才匆匆道别，那样反而容易说不出口。",
+      "gesture": "nod",
+      "emotion": "难过",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "午休一起去散步这件小事，我以后应该会挺想念的",
+        "stance": "一起想办法",
+        "missing": ""
+      },
+      "model_call": true,
+      "source": "model",
+      "elapsed": 1.45
+    },
+    {
+      "input": "你刚才在想什么？",
+      "answer": "刚才在想，告别这件事你愿意认真去做，说明这段关系对你挺重要的。",
+      "gesture": "listen",
+      "emotion": "难过",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "午休一起去散步这件小事，我以后应该会挺想念的",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": true,
+      "source": "model",
+      "elapsed": 1.28
+    },
+    {
+      "input": "我明天要去试镜，第一次面对镜头有点紧张。",
+      "answer": "第一次面对镜头紧张很正常，谁都会。明天试镜前先深呼吸几次，把注意力放在要演的内容上，别老想着镜头。",
+      "gesture": "nod",
+      "emotion": "担心",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "我明天要去试镜，第一次面对镜头有点紧张",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": true,
+      "source": "model",
+      "elapsed": 1.37
+    },
+    {
+      "input": "我跟同事午休时做什么来着，你还记得吗？",
+      "answer": "刚才你说的是「午休一起去散步这件小事，我以后应该会挺想念的」。",
+      "gesture": "tilt",
+      "emotion": "担心",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": true,
+      "source": "memory",
+      "elapsed": 0.47
+    },
+    {
+      "input": "你还记得我的宠物叫什么名字吗？",
+      "answer": "这件事我没有可靠的记忆，怕说错。你愿意告诉我吗？",
+      "gesture": "tilt",
+      "emotion": "担心",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": false,
+      "source": "local",
+      "elapsed": 0.0
+    },
+    {
+      "input": "我喜欢喝什么？",
+      "answer": "你跟我说过，你喜欢喝乌龙茶。",
+      "gesture": "nod",
+      "emotion": "担心",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": false,
+      "source": "memory",
+      "elapsed": 0.0
+    },
+    {
+      "input": "你知道我住在哪吗？",
+      "answer": "我没法知道这些，只能从你愿意告诉我的事里慢慢了解。",
+      "gesture": "shake",
+      "emotion": "担心",
+      "attention": {
+        "holding": false,
+        "asking": "",
+        "topic": "",
+        "stance": "",
+        "missing": ""
+      },
+      "model_call": false,
+      "source": "local",
+      "elapsed": 0.0
+    }
+  ],
+  "speech": [],
+  "pending": [
+    "life:试镜"
+  ],
+  "latency": {
+    "n": 7,
+    "median": 1.05,
+    "min": 0.47,
+    "max": 1.45
+  }
+}

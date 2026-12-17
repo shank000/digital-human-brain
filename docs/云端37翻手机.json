@@ -1,0 +1,416 @@
+[
+  {
+    "scene": "新鲜",
+    "round": 1,
+    "app": "music",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "新鲜",
+    "round": 2,
+    "app": "music",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "新鲜",
+    "round": 3,
+    "app": "gallery",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "新鲜",
+    "round": 4,
+    "app": "gallery",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "新鲜",
+    "round": 5,
+    "app": "gallery",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "新鲜",
+    "round": 6,
+    "app": "memo",
+    "action": "记下",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "type",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想分享",
+    "round": 1,
+    "app": "moments",
+    "action": "写草稿",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "type",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想分享",
+    "round": 2,
+    "app": "gallery",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想分享",
+    "round": 3,
+    "app": "moments",
+    "action": "写草稿",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "type",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想分享",
+    "round": 4,
+    "app": "moments",
+    "action": "写草稿",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "type",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想分享",
+    "round": 5,
+    "app": "gallery",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想分享",
+    "round": 6,
+    "app": "gallery",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想靠近",
+    "round": 1,
+    "app": "wechat",
+    "action": "写草稿",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "type",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想靠近",
+    "round": 2,
+    "app": "wechat",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想靠近",
+    "round": 3,
+    "app": "wechat",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想靠近",
+    "round": 4,
+    "app": "wechat",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想靠近",
+    "round": 5,
+    "app": "wechat",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想靠近",
+    "round": 6,
+    "app": "wechat",
+    "action": "写草稿",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "type",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "刚被纠正",
+    "round": 1,
+    "app": "practice",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "刚被纠正",
+    "round": 2,
+    "app": "practice",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "刚被纠正",
+    "round": 3,
+    "app": "practice",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "刚被纠正",
+    "round": 4,
+    "app": "practice",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "刚被纠正",
+    "round": 5,
+    "app": "practice",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "刚被纠正",
+    "round": 6,
+    "app": "practice",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想独处",
+    "round": 1,
+    "app": "weather",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想独处",
+    "round": 2,
+    "app": "memo",
+    "action": "记下",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "type",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想独处",
+    "round": 3,
+    "app": "music",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想独处",
+    "round": 4,
+    "app": "memo",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想独处",
+    "round": 5,
+    "app": "music",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  },
+  {
+    "scene": "想独处",
+    "round": 6,
+    "app": "music",
+    "action": "翻看",
+    "error": "",
+    "stages": [
+      "open",
+      "scroll",
+      "read",
+      "saved",
+      "home"
+    ]
+  }
+]
