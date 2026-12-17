@@ -9,6 +9,7 @@
 
 | 你想做什么 | 从这里开始 |
 |---|---|
+| 先看大脑的整体结构，再按链路读源码 | [Agent Harness 总体架构](docs/00-Agent-Harness-总体架构.md) |
 | 第一次把林汐跑起来 | [环境配置指南](docs/04-环境配置.md) |
 | 把新界面、传感器或执行器连上大脑 | [大脑控制接口](docs/01-大脑控制接口.md) |
 | 看懂一次说话、思考、行动和学习的过程 | [心智与行动](docs/02-心智与行动.md) |
@@ -32,6 +33,14 @@
 | ![画室日常与活动位置](docs/img/room.jpg) | ![同一时刻的多种情绪](docs/img/mood.jpg) | ![处理空序列的练习和反馈](docs/img/study.jpg) |
 
 图片来自隔离演示环境。心情和练习是示例数据，没有使用个人对话、摄像头或手机截图。
+
+## Agent Harness 总体架构
+
+从上往下看一轮对话如何变成行动。沿橙色箭头往回看，播放进度、安卓页面和练习结果会怎样影响下一轮。
+
+[![林汐数字人大脑的总体架构，含推理路由、工具权限、动作回执与记忆学习](docs/img/linxi-agent-harness.svg)](docs/img/linxi-agent-harness.svg)
+
+[打开原尺寸 SVG](https://raw.githubusercontent.com/shank000/digital-human-brain/main/docs/img/linxi-agent-harness.svg) · [按图查源码，追踪一次手机操作](docs/00-Agent-Harness-总体架构.md)
 
 ## 仓库里有什么
 

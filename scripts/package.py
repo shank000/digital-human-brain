@@ -16,7 +16,8 @@ FILES = (
     "linxi/live_voice_policy.txt", "linxi/colloquial.json", "linxi/linxi.dsh.yml", "linxi/expression.dsh.yml", "linxi/recordings/inbetween.json", "linxi/recordings/inbetween.flac", "linxi/recordings/lingxin.flac", "linxi/recordings/lingxin.json", "linxi/recordings/intonation.flac", "linxi/recordings/intonation.json", "linxi/recordings/vowels.flac", "linxi/recordings/soft.flac", "linxi/recordings/songbook.json", "linxi/recordings/songprints.json", "linxi/recordings/index.json", "skills/sources.json", "web/assets/linxi-hands.png", "web/assets/lingxin-demo.wav",
 )
 PATTERNS = (
-    "docs/0[1-5]-*.md","docs/img/*.jpg","scripts/audition_qwen_duplex.html","scripts/audition_qwen_turn_policy.txt",
+    "docs/0[0-5]-*.md","docs/img/*.jpg","docs/img/linxi-agent-harness.svg",
+    "scripts/audition_qwen_duplex.html","scripts/audition_qwen_turn_policy.txt",
     "harness/sdk/src/deepseek_harness/*.py",
     "skills/*/SKILL.md","skills/sideways-joke/examples.json","licenses/*.txt","mobile/**/*.java","mobile/**/*.xml",
     "linxi/*.py", "scripts/*.py", "scripts/*.js", "scripts/*.mjs", "tests/*.mjs",
