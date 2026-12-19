@@ -12,10 +12,10 @@ from time import perf_counter
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.cognition import RecallHint
-from linxi.protocol import Utterance,Receipt
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.cognition import RecallHint
+from digitalhuman.protocol import Utterance,Receipt
 
 
 def depth(b,n,now):

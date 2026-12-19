@@ -5,10 +5,10 @@ from datetime import datetime
 from types import SimpleNamespace
 
 import pytest
-from linxi import enactment,phone,navigation
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt,Setting,Utterance
+from digitalhuman import enactment,phone,navigation
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Setting,Utterance
 
 
 ASK="你去刷B站吧，快点。"
@@ -264,7 +264,7 @@ def test_style_pass_does_not_approve_an_action_or_claim_completion(tmp_path,outc
 
 @pytest.mark.parametrize("text",[
     "你一边刷手机一边跟我聊天吧。","你边刷手机边聊吧。","你可以一边看知乎一边陪我聊吗？",
-    "你先刷手机吧，我们有一搭没一搭地聊。","林汐，可以边刷B站边聊会儿。",
+    "你先刷手机吧，我们有一搭没一搭地聊。","数字人，可以边刷B站边聊会儿。",
 ])
 def test_casual_invitation_is_available_before_first_pickup(tmp_path,text):
     b,t=fixture(tmp_path)

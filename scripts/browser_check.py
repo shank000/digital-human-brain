@@ -16,10 +16,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 os.chdir(ROOT)
 
-from linxi.config import Config
-from linxi.server import create_app
-from linxi.cloud import DeepSeek
-from linxi.cognition import Cognition
+from digitalhuman.config import Config
+from digitalhuman.server import create_app
+from digitalhuman.cloud import DeepSeek
+from digitalhuman.cognition import Cognition
 import httpx
 
 
@@ -36,7 +36,7 @@ def isolated_server(path,live=False,*,idle_seconds=1800,test_controls=True,clock
                 raise RuntimeError("实测云端前请配置 DeepSeek API Key")
             app = create_app(cfg,clock=clock)
             if qwen:
-                from linxi import qwen_voice
+                from digitalhuman import qwen_voice
                 client=app.state.qwen
                 client.account,client.storage=qwen_voice._load()
                 client.account.check((cfg.token,))
@@ -144,7 +144,7 @@ def check(url, channel, use_3d,live=False):
         pg.click("#yield-turn")
         expect(pg.locator("#yield-turn")).not_to_be_visible()
         if live:
-            expect(pg.locator("#speaker-name")).to_have_text("林汐",timeout=26000)
+            expect(pg.locator("#speaker-name")).to_have_text("数字人",timeout=26000)
         send("我叫阿禾")
         expect(pg.locator("#subtitle")).to_contain_text("阿禾")
         send("以后叫我阿青")
@@ -187,7 +187,7 @@ def check(url, channel, use_3d,live=False):
         expect(pg.locator("#focus")).to_have_text("门口")
         assert state()["state"]["quiet"]
         pg.click("#quiet")
-        pg.locator("#image-file").set_input_files(str(ROOT/"web/assets/linxi.png"))
+        pg.locator("#image-file").set_input_files(str(ROOT/"web/assets/digitalhuman.png"))
         expect(pg.locator("#media-text")).to_contain_text("人脸",timeout=18000)
         pg.click("#dismiss-media")
         pg.click("#camera-toggle")
@@ -274,7 +274,7 @@ def captions_check(channel):
     """Only the fictional text is fixed. Exercise the real socket, UI, stop and DB."""
     from unittest.mock import patch
     from playwright.sync_api import sync_playwright, expect
-    from linxi.cognition import Decision
+    from digitalhuman.cognition import Decision
 
     prefix="要按我的喜好选啊，我可能偏心。"
     tail="两个颜色里，我最喜欢第二个。"
@@ -286,7 +286,7 @@ def captions_check(channel):
         page=browser.new_page(reduced_motion="no-preference")
         errors=[]
         page.on("pageerror",lambda e:errors.append(str(e)))
-        page.add_init_script("localStorage.setItem('linxi-cloud-audio','off')")
+        page.add_init_script("localStorage.setItem('digitalhuman-cloud-audio','off')")
         page.goto(url,wait_until="networkidle")
         page.evaluate("""()=>{ const el=document.getElementById('subtitle')
           window.captions=[]

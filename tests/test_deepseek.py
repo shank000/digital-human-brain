@@ -10,11 +10,11 @@ import httpx
 import pytest
 from fastapi.testclient import TestClient
 
-from linxi.cognition import Cognition, Decision
-from linxi.cloud import CloudError, DeepSeek
-from linxi.config import Config, ROOT
-from linxi.server import create_app
-from linxi.voice import wav
+from digitalhuman.cognition import Cognition, Decision
+from digitalhuman.cloud import CloudError, DeepSeek
+from digitalhuman.config import Config, ROOT
+from digitalhuman.server import create_app
+from digitalhuman.voice import wav
 
 DUMMY = "private-fake-credential-for-transport-only"
 VALID = {"say":"我听到了。","look":"user","gesture":"nod","appraisal":"neutral","next":"listen"}
@@ -43,9 +43,9 @@ def web(tmp_path,upstream):
 
 def test_exclusive_cloud_model_and_secret(monkeypatch):
     monkeypatch.setenv("DEEPSEEK_API_KEY",DUMMY)
-    monkeypatch.setenv("LINXI_MODEL","unused")
-    monkeypatch.setenv("LINXI_URL","http://localhost:11434/v1")
-    monkeypatch.setenv("LINXI_TOKEN","other")
+    monkeypatch.setenv("DIGITALHUMAN_MODEL","unused")
+    monkeypatch.setenv("DIGITALHUMAN_URL","http://localhost:11434/v1")
+    monkeypatch.setenv("DIGITALHUMAN_TOKEN","other")
     cfg=Config.from_env()
     assert cfg.model=="deepseek-flash" and cfg.token==DUMMY and DUMMY not in repr(cfg)
     received=[]
@@ -128,7 +128,7 @@ def test_failure_never_retries_or_switches_to_local_inference(case):
 
 def test_api_validation_never_echoes_credentials(tmp_path):
     with web(tmp_path,lambda req:completion(VALID)) as c:
-        req=c.post("/api/model/connect",content=DUMMY+" "+DUMMY,headers={"x-linxi-key":"session"})
+        req=c.post("/api/model/connect",content=DUMMY+" "+DUMMY,headers={"x-digitalhuman-key":"session"})
         assert req.status_code==400 and DUMMY not in req.text
         assert c.post("/api/model/connect",content=DUMMY).status_code==400
         assert c.post("/api/model/connect",content=DUMMY,headers={"origin":"https://elsewhere.invalid"}).status_code==403
@@ -174,7 +174,7 @@ def test_stream_audio_alignment_speech_and_visual_evidence(tmp_path):
         assert c.post("/api/voice",json={"text":"ok","voice_id":"unknown"}).status_code==422
         r=c.post("/api/asr",files={"file":("test.wav",wav(pcm))})
         assert r.status_code==200 and r.json()["text"]=="你好"
-        r=c.post("/api/vision?camera=true",files={"file":("scene.png",(ROOT/"web/assets/linxi.png").read_bytes())})
+        r=c.post("/api/vision?camera=true",files={"file":("scene.png",(ROOT/"web/assets/digitalhuman.png").read_bytes())})
         assert r.status_code==200
         s=c.get("/api/state")
         assert "茶杯" in s.json()["state"]["world"]["scene"]["value"] and "base64" not in s.text
@@ -302,7 +302,7 @@ def test_previously_asked_question_and_gesture_are_context_not_fake_messages():
             return completion(dict(voice="回忆春天",feeling="亲近",change="轻松了一点",gesture="smile"))
         if len(calls)==3:
             data=json.loads(msg[-1]["content"])
-            assert "轻松了一点" not in str(data) and data["林汐此前"]["1"]=="你喜欢哪个季节？"
+            assert "轻松了一点" not in str(data) and data["数字人此前"]["1"]=="你喜欢哪个季节？"
             return completion(dict(earlier=0,repeated=[],commentary=[]))
         assert "轻松了一点" in msg[-1]["content"]
         return completion(dict(VALID,say="我喜欢春天刚开始的味道。"))
@@ -404,8 +404,8 @@ def test_missing_turn_fields_do_not_commit_or_become_silence(missing,second):
     ("unexpected_code",False,False)])
 def test_stream_tts_only_recovers_before_first_sound(monkeypatch,code,before,can_fallback):
     from websockets.asyncio import client
-    from linxi import voice
-    from linxi.cloud import Moderated
+    from digitalhuman import voice
+    from digitalhuman.cloud import Moderated
     from contextlib import asynccontextmanager
     text="等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？"
     sent=[]
@@ -461,7 +461,7 @@ def test_stage_directions_do_not_take_a_calculation_with_them(formula):
     ({},False),({"当面语音":{"心情":"平静"}},False),({"模式":"自主"},True)
 ])
 def test_native_talk_card_reaches_the_speech_generator(scene,proactive):
-    from linxi import library, personality
+    from digitalhuman import library, personality
     sent=[]
     def provider(req):
         sent.append(json.loads(req.content)["messages"])
@@ -496,7 +496,7 @@ def test_waiting_is_no_evidence_and_the_listener_cannot_supply_a_reply():
 
 
 def test_style_request_is_small_and_anchored_to_the_original_decision():
-    from linxi import library
+    from digitalhuman import library
     def provider(req):
         messages=json.loads(req.content)["messages"]
         assert library.expression(library.EDIT).guidance() in messages[0]["content"]

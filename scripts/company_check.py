@@ -9,9 +9,9 @@ import time
 from unittest.mock import patch
 
 from browser_check import isolated_server
-from linxi import phone
-from linxi.agent import Brain
-from linxi.cognition import Decision
+from digitalhuman import phone
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
 from playwright.sync_api import expect, sync_playwright
 
 
@@ -51,7 +51,7 @@ def run(out,live=False):
         browser=p.chromium.launch(args=["--disable-gpu","--autoplay-policy=no-user-gesture-required"])
         pg=browser.new_page(viewport={"width":730,"height":940},locale="zh-CN")
         errors=[]
-        pg.add_init_script("localStorage.setItem('linxi-cloud-audio','on')")
+        pg.add_init_script("localStorage.setItem('digitalhuman-cloud-audio','on')")
         pg.on("pageerror",lambda e:errors.append(str(e)))
         pg.goto(url,wait_until="networkidle")
         def get():return pg.request.get(url+"/api/state").json()
@@ -70,7 +70,7 @@ def run(out,live=False):
         with pg.expect_response(main_speech,timeout=85000) as output:
             pg.press("#input","Enter")
         r=output.value
-        assert r.ok and (not live or "Qwen Realtime" in r.headers["x-linxi-voice"])
+        assert r.ok and (not live or "Qwen Realtime" in r.headers["x-digitalhuman-voice"])
         expect(pg.locator("#caption.playing")).to_be_visible(timeout=20000)
         pg.wait_for_timeout(275)
         seen=get()

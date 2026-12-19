@@ -1,7 +1,7 @@
 """Index verified CrawlSinger-OS annotation files. No vocals, lyrics or notes in the index.
 
 Pass the folder containing the unmodified annotations at the pinned revision
-(see linxi.songstudy). Do not unpack or execute any content of a TAR.
+(see digitalhuman.songstudy). Do not unpack or execute any content of a TAR.
 """
 import argparse
 import hashlib
@@ -13,7 +13,7 @@ import tarfile
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.songstudy import REVISION, INDEX, characters, fingerprint, WIDTH, annotation_path
+from digitalhuman.songstudy import REVISION, INDEX, characters, fingerprint, WIDTH, annotation_path
 
 
 FILES={

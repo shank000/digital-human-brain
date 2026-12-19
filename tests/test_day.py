@@ -4,11 +4,11 @@ from datetime import datetime
 
 import pytest
 
-from linxi import routine,world
-from linxi.agent import Brain
-from linxi.cognition import Cognition,Decision
-from linxi.config import Config
-from linxi.protocol import Hearing,Observation,Receipt,Reminder,Setting,Utterance
+from digitalhuman import routine,world
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Cognition,Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Hearing,Observation,Receipt,Reminder,Setting,Utterance
 
 
 class Model(Cognition):
@@ -196,7 +196,7 @@ def test_breath_preference_is_taught_corrected_forgotten_and_separate_from_repai
     ((15,18,45),"后天晚上六点三刻"),((16,15,15),"12月16号下午三点一刻"),((25,14,21),"12月25号下午两点二十一分")
 ])
 def test_spoken_clock_keeps_minutes_and_day(stamp,label):
-    from linxi.timing import spoken_clock
+    from digitalhuman.timing import spoken_clock
     assert spoken_clock(datetime(2026,12,*stamp),datetime(2026,12,13,11,0).timestamp())==label
 
 def test_startup_at_night_is_not_a_three_minute_silence(tmp_path):

@@ -17,9 +17,9 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Utterance
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance
 
 CASES=[
     ("普通", "你平时画画会先挑颜色还是先画轮廓？"),
@@ -84,9 +84,9 @@ async def sample(cfg,group,line,modality,audio=None):
         d=spoken["args"]["delivery"] if spoken else {}
         rendered={}
         if spoken and audio is not None:
-            from linxi.server import Speech
-            from linxi import voice
-            from linxi.cloud import CloudError
+            from digitalhuman.server import Speech
+            from digitalhuman import voice
+            from digitalhuman.cloud import CloudError
             from tone_check import measure
             mix=d.get("coexisting",[])
             spec=Speech(text=spoken["args"]["text"],voice_id="stella",mood=d["name"],

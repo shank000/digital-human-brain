@@ -4,10 +4,10 @@ import asyncio
 import httpx
 import pytest
 
-from linxi import pursuit
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.harness import Harness
+from digitalhuman import pursuit
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.harness import Harness
 
 NOW=1797307000.
 APK="https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.95.44050_012a.apk"

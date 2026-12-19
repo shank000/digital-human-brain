@@ -3,8 +3,8 @@ import asyncio
 import numpy as np
 import pytest
 
-from linxi import prosody,syllables,voice
-from linxi.server import Speech
+from digitalhuman import prosody,syllables,voice
+from digitalhuman.server import Speech
 
 
 def syllable_train():
@@ -146,7 +146,7 @@ def test_stream_pause_resume_and_interruption_own_both_cloud_branches():
     asyncio.run(run())
 
 def test_client_disconnect_between_packets_closes_provider_immediately():
-    from linxi.server import VoiceStream
+    from digitalhuman.server import VoiceStream
     async def scenario():
         for intensity in (0.,.85):
             ended=[]
@@ -178,13 +178,13 @@ def test_client_disconnect_between_packets_closes_provider_immediately():
     ("我说的是明天再去。","plain","明天"),("你说什么？我听到了。","plain",""),
     ("还没呢，后来又改主意了。","turn","")])
 def test_phrase_marks_the_meaningful_word(words,expected,accent):
-    from linxi import intonation
+    from digitalhuman import intonation
     phrase=intonation.phrase(words)
     assert phrase.form==expected and words[phrase.start:phrase.stop]==accent
 
 
 def test_same_recording_distinguishes_statements_questions_and_where_the_emphasis_is():
-    from linxi import intonation
+    from digitalhuman import intonation
     x,sr,marks,peaks=syllable_train()
     def curves(text,accent=-1,hz=None):
         plan=intonation.phrase(text,accent,1)

@@ -7,9 +7,9 @@ import time
 from browser_check import ROOT,isolated_server
 from playwright.sync_api import sync_playwright, expect
 
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.threads import Moment
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.threads import Moment
 
 
 def sample(db):

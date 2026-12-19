@@ -1,4 +1,4 @@
-package cn.linxi.framecheck;
+package cn.digitalhuman.framecheck;
 
 import android.app.Instrumentation;
 import android.app.UiAutomation;
@@ -88,12 +88,12 @@ public class FrameCheck extends Instrumentation {
     @Override public void onStart() {
         Bundle result=new Bundle();
         try {
-            result.putString("linxi_view",check());
+            result.putString("digitalhuman_view",check());
         } catch (SecurityException e) {
-            result.putString("linxi_view","private");
+            result.putString("digitalhuman_view","private");
         } catch (IOException | RuntimeException e) {
-            result.putString("linxi_view","unreadable");
-            result.putString("linxi_reason",remaining<0?"TooManyNodes":e.getClass().getSimpleName());
+            result.putString("digitalhuman_view","unreadable");
+            result.putString("digitalhuman_reason",remaining<0?"TooManyNodes":e.getClass().getSimpleName());
         }
         finish(-1,result);
     }

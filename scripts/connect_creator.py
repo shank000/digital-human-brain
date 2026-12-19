@@ -9,7 +9,7 @@ import sys
 import webbrowser
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi import creator
+from digitalhuman import creator
 
 
 async def main():
@@ -29,7 +29,7 @@ async def main():
         return
     if not sys.stdin.isatty() or sys.platform!="win32":
         raise creator.Issue("请从这台电脑的 Windows 终端运行，避免在脚本或日志里传入凭据。")
-    print("适用于已获准的抖音网站应用，仅限企业内部或签约账号。确认页面上的应用和账号属于林汐的创作渠道。")
+    print("适用于已获准的抖音网站应用，仅限企业内部或签约账号。确认页面上的应用和账号属于数字人的创作渠道。")
     if input("满足上述条件并有权授权该账号？输入 是 或直接回车退出。").strip()!="是":return
     key=input("网站应用的 Client Key  ").strip()
     callback=input("自己在抖音登记的 HTTPS 回调地址（不带参数）  ").strip()

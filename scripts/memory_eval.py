@@ -12,10 +12,10 @@ from contextlib import closing
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 os.chdir(ROOT)
-from linxi.cognition import Cognition
-from linxi.config import Config
-from linxi.agent import Brain
-from linxi.protocol import Utterance,Receipt
+from digitalhuman.cognition import Cognition
+from digitalhuman.config import Config
+from digitalhuman.agent import Brain
+from digitalhuman.protocol import Utterance,Receipt
 from dataclasses import replace
 
 # First column is the evidence. The second is a differently worded test query.

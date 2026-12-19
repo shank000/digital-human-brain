@@ -5,12 +5,12 @@ import json
 import httpx
 import pytest
 
-from linxi import cloud, voice
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.cognition import Cognition
-from linxi.protocol import Utterance
-from linxi.server import Speech
+from digitalhuman import cloud, voice
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.cognition import Cognition
+from digitalhuman.protocol import Utterance
+from digitalhuman.server import Speech
 
 
 @pytest.mark.parametrize("stop",["stop","length","absent","content_filter"])

@@ -10,10 +10,10 @@ import sys
 import tempfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi import dialogue
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
+from digitalhuman.agent import Brain
+from digitalhuman import dialogue
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
 
 CASES=[
     ("原句","我都这么累了，你也不陪我聊天","项目改了六遍，下班前又被打回来了。"),

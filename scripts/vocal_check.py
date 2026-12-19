@@ -7,7 +7,7 @@ import tempfile
 import time
 import numpy as np
 from browser_check import ROOT,isolated_server
-from linxi import voice
+from digitalhuman import voice
 
 
 def example():
@@ -34,7 +34,7 @@ def check(url,options):
             page.on("pageerror",lambda e:report["errors"].append(str(e)[:100]))
             def response(r):
                 if "/api/voice/stream" in r.url:
-                    report["audio"].append([r.status,r.headers.get("x-linxi-audio"),r.headers.get("x-linxi-voice")])
+                    report["audio"].append([r.status,r.headers.get("x-digitalhuman-audio"),r.headers.get("x-digitalhuman-voice")])
             page.on("response",response)
             page.goto(url,wait_until="domcontentloaded")
             expect(page.locator("#connection")).to_contain_text("Flash 在线",timeout=14000)

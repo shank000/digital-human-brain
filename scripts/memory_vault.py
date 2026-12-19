@@ -11,13 +11,13 @@ import tempfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from cryptography.exceptions import InvalidTag
-from linxi.config import Config
-from linxi.vault import Vault,check,export_copy,import_copy
+from digitalhuman.config import Config
+from digitalhuman.vault import Vault,check,export_copy,import_copy
 
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("--db",type=Path,default=Path(os.getenv("LINXI_DB",str(Config.db))))
+    p.add_argument("--db",type=Path,default=Path(os.getenv("DIGITALHUMAN_DB",str(Config.db))))
     commands=p.add_subparsers(dest="action",required=True)
     commands.add_parser("list")
     commands.add_parser("backup")

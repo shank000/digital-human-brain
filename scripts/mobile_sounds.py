@@ -38,7 +38,7 @@ def encode_pcm(samples):
 def thought_sounds():
     """No microphone audio or phrases. Use the matching TTS voice for each take."""
     sys.path.insert(0,str(ROOT))
-    from linxi.vocal_bank import recordings
+    from digitalhuman.vocal_bank import recordings
     lines={"嗯……":"hum","唔……":"muse","嗯？":"wonder","啊？":"startled","哦！":"bright"}
     cues={}
     for (voice,text),takes in recordings("lingxin").items():

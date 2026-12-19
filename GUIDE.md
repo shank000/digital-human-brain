@@ -1,10 +1,10 @@
-# 林汐 3.25.2 · 功能与使用详解
+# 数字人 3.25.2 · 功能与使用详解
 
 [3.25.2 · 长时间没联系、说完去做与专用安卓画面](docs/云端3252主动问候与手机.md)
 
-一个能在浏览器里运行的单人数字伙伴。林汐有一间虚拟画室，可以在专属安卓上查看公开页面，也有自己的手记、兴趣和作息。她会根据谈话、现有记忆和眼前的状态决定是否开口、追问或去做一件事。默认是原创二次元形象。大脑采用云端 [DeepSeek V4.1 Flash](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)，API 模型名为 `deepseek-flash`。文字和全双工对话都用同一个 MAX 大脑。全双工由千问 Audio 4.0 负责听写与通信，可选千问实时 ASR 识别语气。已连接阿里云百炼时，林汐默认用通义千问的 **龙安灵心** 实时说话，未配置时可使用 DeepSeek 的海星或暗潮。项目没有本地推理模型。
+一个能在浏览器里运行的单人数字伙伴。数字人有一间虚拟画室，可以在专属安卓上查看公开页面，也有自己的手记、兴趣和作息。她会根据谈话、现有记忆和眼前的状态决定是否开口、追问或去做一件事。默认是原创二次元形象。大脑采用云端 [DeepSeek V4.1 Flash](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)，API 模型名为 `deepseek-flash`。文字和全双工对话都用同一个 MAX 大脑。全双工由千问 Audio 4.0 负责听写与通信，可选千问实时 ASR 识别语气。已连接阿里云百炼时，数字人默认用通义千问的 **龙安灵心** 实时说话，未配置时可使用 DeepSeek 的海星或暗潮。项目没有本地推理模型。
 
-![林汐在画室里翻手机](docs/云端手持手机.jpg)
+![数字人在画室里翻手机](docs/云端手持手机.jpg)
 
 [3.25 自主学习、全双工和写实肖像](docs/云端325语音与学习.md)　·　[手机版与远程部署](docs/手机版与远程部署.md)　·　[全双工语音](docs/全双工语音试用.md)　·　[3.24 安卓、语音和实测记录](docs/云端324安卓与通话.md)　·　[环境、感受与行动](docs/环境心智与行动.md)
 
@@ -22,13 +22,13 @@
 - 聊着天时说「你边刷手机边聊吧」。她愿意拿起手机后，可以继续聊自己的事，或者问「你现在在看什么呀」。有要紧的事说「先把手机放下，听我说」。
 - 在 **行为轨迹 → 日常里的尝试** 查看公开阅读、练习、听说和画室活动的真实结果。积累记录后才显示，出现困难后会尝试调整，再看同类事情的后续结果。
 
-- 打开 **声音与动作**。龙安灵心高亮时，点「听听声音」能听到固定样音。打开「播放林汐的声音」后，新的对话由所选音色实时朗读。想知道实际接通的是哪个服务，可以试听下方的语气或查看 `GET /api/state` 的 `qwen` 字段。
+- 打开 **声音与动作**。龙安灵心高亮时，点「听听声音」能听到固定样音。打开「播放数字人的声音」后，新的对话由所选音色实时朗读。想知道实际接通的是哪个服务，可以试听下方的语气或查看 `GET /api/state` 的 `qwen` 字段。
 - 在 **声音与动作 → 听听语气** 里试「陈述」「疑惑」「反问」，再比较「明天」和「再去」重读时的区别。想听到对话中的变化，请开启声音和「语气随心情变化」。
 
-- 在 **心境与动机** 里看生气、疲倦、亲近等感受如何共存。明确想歇一会儿却反复被催时，林汐可能会拒绝。她说要小睡且语音正常播完时，会放下手机休息。
-- **行为轨迹 → 说话复盘** 显示后台筛查、换序对照与实际生效的口语提示。空闲复核会把筛掉敏感内容的角色短句送给配置好的 DeepSeek。设置环境变量 `LINXI_REVIEW=0` 后重启可关闭说话复盘。关闭保留记忆也会暂停基于历史记录的相处和活动复验。
+- 在 **心境与动机** 里看生气、疲倦、亲近等感受如何共存。明确想歇一会儿却反复被催时，数字人可能会拒绝。她说要小睡且语音正常播完时，会放下手机休息。
+- **行为轨迹 → 说话复盘** 显示后台筛查、换序对照与实际生效的口语提示。空闲复核会把筛掉敏感内容的角色短句送给配置好的 DeepSeek。设置环境变量 `DIGITALHUMAN_REVIEW=0` 后重启可关闭说话复盘。关闭保留记忆也会暂停基于历史记录的相处和活动复验。
 
-- 打开 **行为轨迹**。如果林汐误会了你，直接说清你原来的意思。之后发生类似的对话时，可以看看她是否换了种方式。试用和保留分开显示，关闭长期记忆会暂停这部分学习。
+- 打开 **行为轨迹**。如果数字人误会了你，直接说清你原来的意思。之后发生类似的对话时，可以看看她是否换了种方式。试用和保留分开显示，关闭长期记忆会暂停这部分学习。
 
 - 在 **声音与动作** 打开声音，问“你觉得爱一个人是什么感觉”。她可以先出声再慢慢展开。说到一半试试插话，比较“你接着说”和“等一等，我的意思是想和你一起去看日出”。
 - 在 **她的日常 → 手机** 看专用安卓前台。可以说“打开手机里的时钟”“点一下秒表”“回到桌面”。这需要已启用专用安卓。她可以拒绝，隐私页面也会暂停观察。
@@ -42,11 +42,11 @@
 
 ## 在这台电脑上体验
 
-1. 打开 [林汐的房间](http://127.0.0.1:8765/)。服务未运行时，在工程目录双击 `启动林汐.bat`。首次启动需要 Python、npm 和联网安装依赖。已有旧页面时刷新一次。
+1. 打开 [数字人的房间](http://127.0.0.1:8765/)。服务未运行时，在工程目录双击 `启动数字人.bat`。首次启动需要 Python、npm 和联网安装依赖。已有旧页面时刷新一次。
 2. 看左上角的连接状态。点击右上角 **声音与动作**，选择海星或暗潮，试听轻柔、清亮或原声。在右上角点 **开启声音**，之后再打开页面时，点一下页面或按一下键即可恢复播放。呼吸、轻叹和哈欠有独立开关，默认跟着总声音。不会自行开启麦克风或摄像头。
-3. 在输入栏的语音菜单选择 **全双工通话**，点麦克风，建议戴耳机。用 **自然交谈** 可以在林汐说话时插话。想让她立刻停，可以点打断、说停或选择 **立即停下**。另有录音转文字和校对发送。手机版请先看[连接说明](docs/手机版与远程部署.md)。
+3. 在输入栏的语音菜单选择 **全双工通话**，点麦克风，建议戴耳机。用 **自然交谈** 可以在数字人说话时插话。想让她立刻停，可以点打断、说停或选择 **立即停下**。另有录音转文字和校对发送。手机版请先看[连接说明](docs/手机版与远程部署.md)。
 4. 点心情卡打开 **心境与动机**，可以看到交织的感受、同时存在的意愿、今天的经历和性格倾向。点 **她的日常**，查看手机里的问题、阅读来源、用餐和睡眠。点 **房间与实景** 查看环境和感知权限，按需打开实景同框或镜头观察。按 Esc 可关闭面板或打断当前发言。
-5. 关闭页面会停止网页端传感器。彻底退出服务请双击 `关闭林汐.bat`。提醒需要服务与接收端运行，离线期间不能保证准点播出。
+5. 关闭页面会停止网页端传感器。彻底退出服务请双击 `关闭数字人.bat`。提醒需要服务与接收端运行，离线期间不能保证准点播出。
 
 ### 她会什么时候再开口
 
@@ -72,13 +72,13 @@
 - 手机可阅读 B 站、抖音、知乎专栏、科普中国、新华网和澎湃新闻的公开正文片段和摘要。新闻、近期帖子和流行语分别按 3 天、14 天、45 天窗口筛选。专属安卓在线时可以同步实际公开画面，区分应用启动、同名页、同段文字和可见评论。知乎在本机使用其官方移动网页。抖音动态页面使用专属模拟器上的[只读校验工具](docs/云端310复现.md#设备选择)。读屏超时会重新核对设备是否在线，清掉旧图。屏幕没有音频回传。
 - 手机还有便签、练习册、心愿单、微信、朋友圈、作品集、收藏、日历、随身听和天气。她可以自己写、翻看或修改经验。102 项技能、21 个只读观察工具，以及 9 类按情境开放的能力根据场景选择。每轮只传入相关材料。
 - 打开 **她的日常 → 作品 → 抖音创作**，可以核对她挑选的程序画和短片。真实投稿需要已获批的抖音网站应用、企业内部或签约账号授权、本人逐项选择同步。未授权时只有本机候选。没有付费接口。见[接入条件](docs/云端321使用与验收.md#抖音创作)。
-- 个人微信使用她的专用安卓手机。打开 **连接与设置 → 专用手机**，用“林汐随身”扫描一次性配对码。手机接收自己转交给林汐的文字或短语音，林汐写私聊回复与动态草稿。由持有人在微信选择对象、核对可见范围并确认。没有静默发信、发朋友圈、读取通知、自动登录或自动注册。请勿把密码、验证码和密钥输入聊天框。
+- 个人微信使用她的专用安卓手机。打开 **连接与设置 → 专用手机**，用“数字人随身”扫描一次性配对码。手机接收自己转交给数字人的文字或短语音，数字人写私聊回复与动态草稿。由持有人在微信选择对象、核对可见范围并确认。没有静默发信、发朋友圈、读取通知、自动登录或自动注册。请勿把密码、验证码和密钥输入聊天框。
 - 邀请唱歌时，她可以唱、只聊音乐或拒绝。支持按谱哼唱、从你提供的单声部音频或简谱学旋律、已有带词短句和受邀即兴编曲。仓库提供 POP909 的 909 条曲目索引和校验值。新机器上未缓存的曲谱可能需要联网。打开手机联网并允许保留记忆后，明确点歌时还可按歌名、歌手查找可对齐的中文短句。曲谱和唱词核对通过后才能生成带词片段。查找和合成都需要时间，覆盖率、音准与音色有局限。只供个人非商业试验，见[来源与许可](docs/来源与许可.md)。
-- 日常界面供交流、观察和管理隐私。对话中的邀请由林汐自己决定是否接受。开发调试的强制动作、反馈按钮和定向点读仅在隔离测试中使用。
+- 日常界面供交流、观察和管理隐私。对话中的邀请由数字人自己决定是否接受。开发调试的强制动作、反馈按钮和定向点读仅在隔离测试中使用。
 
 ### 费用与开关
 
-在 **连接与设置** 里可以分别设置 **允许联网阅读公开摘要**、**关掉页面也继续生活** 和 **保留对话与长期记忆**。默认允许后台生活。**只要本机服务在运行，即使关了页面也可能使用 DeepSeek 额度。** 需要完全停用请双击 `关闭林汐.bat`。
+在 **连接与设置** 里可以分别设置 **允许联网阅读公开摘要**、**关掉页面也继续生活** 和 **保留对话与长期记忆**。默认允许后台生活。**只要本机服务在运行，即使关了页面也可能使用 DeepSeek 额度。** 需要完全停用请双击 `关闭数字人.bat`。
 
 - 所有 DeepSeek 语言模型决策请求都启用思考并指定最高强度 `max`。全双工日常交谈尽量用一条 MAX 流返回完整首句和可选的后续内容。文字对话仍可并行准备第一声反应。使用 DeepSeek 音色时可能提前合成未采用的候选音频。选用龙安灵心时，只有确定要播放的文字和语气指令会发给百炼，实时合成、验证和动态试听消耗对应套餐或计费额度。她有时只动了一下，仍可能已经调用大模型。带证据的回忆、推理、视觉、转写和语音另计。
 - 以本机自然日计，自动阅读最多 96 次，单次浏览通常安排 2 至 5 条。顺利时下一条间隔约 31 至 84 秒，之后按剩余时间与预算休息。被打断、检索失败、睡觉和用户忙碌都会影响节奏。自主构思和独立自学合计每天最多 10 次，自学中发起公开检索也会占用阅读次数。选题、提取材料、练习、创作都可能调用模型。失败或中断的尝试也计数。另外，自主翻看虚拟手机应用每天最多 14 次。上述上限不限制对话、主动搭话或其他服务的用量。
@@ -91,7 +91,7 @@
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -X utf8 -m linxi.dsh
+.\.venv\Scripts\python.exe -X utf8 -m digitalhuman.dsh
 .\.venv\Scripts\python.exe -X utf8 scripts\connect.py
 .\.venv\Scripts\python.exe -X utf8 run.py --open
 ```
@@ -99,14 +99,14 @@ python -m venv .venv
 - `scripts/connect.py` 隐藏输入，验证通过后用当前 Windows 账户的 DPAPI 加密存到 `var/deepseek.dpapi`。换密钥后重启服务。若密钥曾被贴进聊天或公开位置，建议先在 [DeepSeek 开放平台](https://platform.deepseek.com/api_keys) 轮换。
 - 也可在 **连接与设置 → 连接密钥** 仅临时连接，服务退出即失效。进程环境变量 `DEEPSEEK_API_KEY` 优先于凭据文件，设为空会禁用自动读取。其他系统使用环境变量时注意不要将密钥写入脚本或命令历史。
 - 百炼语音在 **声音与动作 → 连接百炼** 单独设置。用北京地域的语音凭据，Token Plan 留空业务空间。勾选保存后会在本机加密写入 `var/qwen-voice.dpapi`。在新目录安装时请重新连接，压缩包中没有密钥。详情见 [实时语音配置](docs/云端316千问实时语音.md)。
-- 房间服务只监听本机环回地址。“林汐的专用手机”配对时，另外创建限时配对的局域网 HTTPS 通道。解除配对或退出服务时关闭。自己的手机版通过可选的独立网关连接。它默认关闭，部署时必须配置独立的 HTTPS 站点。`--port 8766` 可以换端口，`LINXI_DB` 指定独立数据库，`LINXI_IDLE` 设置日常思考间隔，`LINXI_TIMEOUT` 设置云端请求超时。不同进程请使用不同数据库。
+- 房间服务只监听本机环回地址。“数字人的专用手机”配对时，另外创建限时配对的局域网 HTTPS 通道。解除配对或退出服务时关闭。自己的手机版通过可选的独立网关连接。它默认关闭，部署时必须配置独立的 HTTPS 站点。`--port 8766` 可以换端口，`DIGITALHUMAN_DB` 指定独立数据库，`DIGITALHUMAN_IDLE` 设置日常思考间隔，`DIGITALHUMAN_TIMEOUT` 设置云端请求超时。不同进程请使用不同数据库。
 - 无密钥或服务故障时，确定性操作、已有记忆、作息、房间与动画仍可使用。自由对话、转写、视觉理解、手机阅读与朗读需要对应的云端能力。界面会显示错误，不会切换到其他模型。
 
 ## 谁能看到数据
 
 Windows 版在长期记录开启时自动建立[加密恢复点](docs/云端服务与本机设备.md)。本机副本可以应对部分文件损坏或误操作，不能保证永久保存。更换电脑前可用独立口令导出。
 
-开启长期记录时，聊天、相处偏好、约定、手机笔记及状态保存在本机 `var/linxi.sqlite3`，数据库没有加密。密钥和个人库不进入源码包。关闭“保留对话与长期记忆”会切到临时会话，旧记忆仍可供参考，状态、明确约定和设置仍会保存。需要清空时使用 **连接与设置 → 数据管理**。删除记录并不能撤回已经完成的云端请求。
+开启长期记录时，聊天、相处偏好、约定、手机笔记及状态保存在本机 `var/digitalhuman.sqlite3`，数据库没有加密。密钥和个人库不进入源码包。关闭“保留对话与长期记忆”会切到临时会话，旧记忆仍可供参考，状态、明确约定和设置仍会保存。需要清空时使用 **连接与设置 → 数据管理**。删除记录并不能撤回已经完成的云端请求。
 
 - 选择龙安灵心后，待合成文本和语气指令会发往阿里云百炼。台词中出现的个人信息也会随文字发送。新音色不会获得原始录音、历史记录库、人格档案或 DeepSeek 密钥。
 - 对话及相关记忆会发往 DeepSeek。明确标注的密码、验证码和密钥有文字拦截，但不能识别所有格式。语音转写在文字拦截之前进行。独处构思会发送她的模拟房间、心情、近期作品标题、已申请的平台名称、感兴趣的主题和上次的问题。写作品时发送本次计划和观察结果，必要时附一个尚未被标疑的公开摘要节选。最近 24 件完整创作、10 件受邀的小作品和每种日常练习的最新 1 件保存在房间，最多 24 条手机笔记。麦克风的有效片段、主动提交的图片或授权观察的缩小图像会上传用于识别。当前实现不持久化原始录音与连续画面，但观察文字、对话和动作可能包含相关信息。请先征得入镜者和其他说话人的同意。
@@ -118,28 +118,28 @@ Windows 版在长期记录开启时自动建立[加密恢复点](docs/云端服�
 
 | 入口 | 负责内容 |
 |---|---|
-| [affect.py](linxi/affect.py) · [inclination.py](linxi/inclination.py) | 并存的感受、性格、冲突与行动倾向 |
-| [session_memory.py](linxi/session_memory.py) · [timeline.py](linxi/timeline.py) · [continuity.py](linxi/continuity.py) | 上下文、跨会话更正、停顿时回看和意图进度 |
-| [dsh.py](linxi/dsh.py) · [adaptation.py](linxi/adaptation.py) · [enactment.py](linxi/enactment.py) | 官方 SDK 会话、经验调节、意愿与动作回执 |
-| [discovery.py](linxi/discovery.py) · [android.py](linxi/android.py) · [breath.js](web/breath.js) | 来源可核实的阅读档案、专属设备与随表情发生的呼吸声 |
-| [harness.py](linxi/harness.py) · [library.py](linxi/library.py) · [toolbox.py](linxi/toolbox.py) | 技能检索、运行时与限定本轮的工具 |
-| [early_audio.py](linxi/early_audio.py) · [first_voice.py](linxi/first_voice.py) · [sound.js](web/sound.js) | 首句并行、提前合成、打断时回报播放位置 |
-| [personality.py](linxi/personality.py) · [extensions.py](linxi/extensions.py) · [context.mjs](harness/context.mjs) | 稳定人格、当下表现和八个 Harness 扩展的接入 |
-| [navigation.py](linxi/navigation.py) · [departure.py](linxi/departure.py) | 专用安卓操作与动身前的招呼 |
-| [pocket.py](linxi/pocket.py) · [community.py](linxi/community.py) · [handset.py](linxi/handset.py) | 虚拟手机、消息草稿、安卓设备配对和确认 |
-| [recognition.py](linxi/recognition.py) · [syllables.py](linxi/syllables.py) · [prosody.py](linxi/prosody.py) · [song.py](linxi/song.py) | 语音识别、音长、重音、停顿与演唱 |
-| [vault.py](linxi/vault.py) · [memory_vault.py](scripts/memory_vault.py) | 恢复点、校验、迁移与恢复 |
-| [agent.py](linxi/agent.py) · [server.py](linxi/server.py) | 单写入者、时钟、动作回执、打断和本机接口 |
-| [cognition.py](linxi/cognition.py) · [grounding.py](linxi/grounding.py) · [cloud.py](linxi/cloud.py) | 云端决策、能力与证据约束、工具请求 |
-| [world.py](linxi/world.py) · [social.py](linxi/social.py) · [mind.py](linxi/mind.py) | 物理世界、关系与关心事项、情绪及需求 |
-| [threads.py](linxi/threads.py) · [rapport.py](linxi/rapport.py) · [experience.py](linxi/experience.py) · [disposition.py](linxi/disposition.py) | 延后再聊的细节、重复压力、情绪记忆与表达意愿 |
-| [dialogue.py](linxi/dialogue.py) · [semantic.py](linxi/semantic.py) · [store.py](linxi/store.py) · [timing.py](linxi/timing.py) | 话轮、个人解释、检索、持久化、提醒和改期 |
-| [hearing.py](linxi/hearing.py) · [perception.py](linxi/perception.py) · [routine.py](linxi/routine.py) · [phone.py](linxi/phone.py) · [trends.py](linxi/trends.py) | 轻声、视觉、作息、主动学习和纠错 |
-| [ambition.py](linxi/ambition.py) · [home.py](linxi/home.py) · [living.py](linxi/living.py) | 自主构思、物品状态、行动反馈、创作、平台意愿与后台调度 |
-| [affect.py](linxi/affect.py) · [prosody.py](linxi/prosody.py) | 感受强度、冲突动机、克制、反讽、认真和惊惧的发声方式 |
-| [study.py](linxi/study.py) · [workbench.py](linxi/workbench.py) | 自主选题、来源核对、隔时自测与受限 Python 练习 |
-| [qwen_voice.py](linxi/qwen_voice.py) · [vocal_bank.py](linxi/vocal_bank.py) · [sound.js](web/sound.js) | 百炼双向流、思考短音、字级播放位置和打断 |
-| [voice.py](linxi/voice.py) · [studio.js](web/studio.js) · [daily.js](web/daily.js) | 情绪语音、房间预览、手机镜像和作品集 |
+| [affect.py](digitalhuman/affect.py) · [inclination.py](digitalhuman/inclination.py) | 并存的感受、性格、冲突与行动倾向 |
+| [session_memory.py](digitalhuman/session_memory.py) · [timeline.py](digitalhuman/timeline.py) · [continuity.py](digitalhuman/continuity.py) | 上下文、跨会话更正、停顿时回看和意图进度 |
+| [dsh.py](digitalhuman/dsh.py) · [adaptation.py](digitalhuman/adaptation.py) · [enactment.py](digitalhuman/enactment.py) | 官方 SDK 会话、经验调节、意愿与动作回执 |
+| [discovery.py](digitalhuman/discovery.py) · [android.py](digitalhuman/android.py) · [breath.js](web/breath.js) | 来源可核实的阅读档案、专属设备与随表情发生的呼吸声 |
+| [harness.py](digitalhuman/harness.py) · [library.py](digitalhuman/library.py) · [toolbox.py](digitalhuman/toolbox.py) | 技能检索、运行时与限定本轮的工具 |
+| [early_audio.py](digitalhuman/early_audio.py) · [first_voice.py](digitalhuman/first_voice.py) · [sound.js](web/sound.js) | 首句并行、提前合成、打断时回报播放位置 |
+| [personality.py](digitalhuman/personality.py) · [extensions.py](digitalhuman/extensions.py) · [context.mjs](harness/context.mjs) | 稳定人格、当下表现和八个 Harness 扩展的接入 |
+| [navigation.py](digitalhuman/navigation.py) · [departure.py](digitalhuman/departure.py) | 专用安卓操作与动身前的招呼 |
+| [pocket.py](digitalhuman/pocket.py) · [community.py](digitalhuman/community.py) · [handset.py](digitalhuman/handset.py) | 虚拟手机、消息草稿、安卓设备配对和确认 |
+| [recognition.py](digitalhuman/recognition.py) · [syllables.py](digitalhuman/syllables.py) · [prosody.py](digitalhuman/prosody.py) · [song.py](digitalhuman/song.py) | 语音识别、音长、重音、停顿与演唱 |
+| [vault.py](digitalhuman/vault.py) · [memory_vault.py](scripts/memory_vault.py) | 恢复点、校验、迁移与恢复 |
+| [agent.py](digitalhuman/agent.py) · [server.py](digitalhuman/server.py) | 单写入者、时钟、动作回执、打断和本机接口 |
+| [cognition.py](digitalhuman/cognition.py) · [grounding.py](digitalhuman/grounding.py) · [cloud.py](digitalhuman/cloud.py) | 云端决策、能力与证据约束、工具请求 |
+| [world.py](digitalhuman/world.py) · [social.py](digitalhuman/social.py) · [mind.py](digitalhuman/mind.py) | 物理世界、关系与关心事项、情绪及需求 |
+| [threads.py](digitalhuman/threads.py) · [rapport.py](digitalhuman/rapport.py) · [experience.py](digitalhuman/experience.py) · [disposition.py](digitalhuman/disposition.py) | 延后再聊的细节、重复压力、情绪记忆与表达意愿 |
+| [dialogue.py](digitalhuman/dialogue.py) · [semantic.py](digitalhuman/semantic.py) · [store.py](digitalhuman/store.py) · [timing.py](digitalhuman/timing.py) | 话轮、个人解释、检索、持久化、提醒和改期 |
+| [hearing.py](digitalhuman/hearing.py) · [perception.py](digitalhuman/perception.py) · [routine.py](digitalhuman/routine.py) · [phone.py](digitalhuman/phone.py) · [trends.py](digitalhuman/trends.py) | 轻声、视觉、作息、主动学习和纠错 |
+| [ambition.py](digitalhuman/ambition.py) · [home.py](digitalhuman/home.py) · [living.py](digitalhuman/living.py) | 自主构思、物品状态、行动反馈、创作、平台意愿与后台调度 |
+| [affect.py](digitalhuman/affect.py) · [prosody.py](digitalhuman/prosody.py) | 感受强度、冲突动机、克制、反讽、认真和惊惧的发声方式 |
+| [study.py](digitalhuman/study.py) · [workbench.py](digitalhuman/workbench.py) | 自主选题、来源核对、隔时自测与受限 Python 练习 |
+| [qwen_voice.py](digitalhuman/qwen_voice.py) · [vocal_bank.py](digitalhuman/vocal_bank.py) · [sound.js](web/sound.js) | 百炼双向流、思考短音、字级播放位置和打断 |
+| [voice.py](digitalhuman/voice.py) · [studio.js](web/studio.js) · [daily.js](web/daily.js) | 情绪语音、房间预览、手机镜像和作品集 |
 | [portrait.js](web/portrait.js) · [anime.js](web/anime.js) · [sound.js](web/sound.js) · [space.js](web/space.js) | 表演、动漫角色、声音和混合现实 |
 | [调研与设计](docs/调研与设计.md) · [空间引擎接入](docs/空间引擎接入.md) | 调研、接口、控制边界、接入 3D 引擎 |
 | [云端验收](docs/云端验收.md) · [来源与许可](docs/来源与许可.md) · [美术生成记录](docs/美术生成记录.md) | 验收命令、样本、已知限制与素材出处 |

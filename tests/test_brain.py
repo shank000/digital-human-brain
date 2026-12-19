@@ -4,12 +4,12 @@ from datetime import datetime, timedelta
 
 import pytest
 
-from linxi import mind, world
-from linxi.agent import Brain
-from linxi.cognition import Cognition, Decision
-from linxi.config import Config
-from linxi.language import extract, parse_task
-from linxi.protocol import Feedback, Observation, Receipt, Reminder, Setting, Utterance
+from digitalhuman import mind, world
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Cognition, Decision
+from digitalhuman.config import Config
+from digitalhuman.language import extract, parse_task
+from digitalhuman.protocol import Feedback, Observation, Receipt, Reminder, Setting, Utterance
 
 
 class Clock:
@@ -345,7 +345,7 @@ def test_dont_mention_unrelated_memory(brain):
 
 
 def test_dynamic_doubt_and_action_scope(brain):
-    from linxi.grounding import bound
+    from digitalhuman.grounding import bound
     for text, bad in (("我家有一只叫泡芙的猫","泡芙现在正趴在窗台晒太阳，尾巴翘得老高。"),
                       ("我家养了一只叫泡芙的橘猫。","哇，恭喜你！泡芙一定也特别开心，它总爱蹭你腿。"),
                       ("我紧张到睡不着","睡不着的时候，听雨声挺舒服的，你要是想听，我随时都能放。"),
@@ -464,7 +464,7 @@ def test_forget_does_not_leak_through_sibling_evidence(brain):
 
 
 def test_expired_sensory_cue_cannot_become_current_scene(brain):
-    from linxi.cognition import context
+    from digitalhuman.cognition import context
     act(brain,"knock","door")
     brain.clock.step(11)
     info=json.loads(context(brain.s,brain.clock(),[],[],"test",False))
@@ -543,7 +543,7 @@ def test_event_habits_respect_focus_and_capabilities(brain):
 
 
 def test_vision_is_not_a_proactive_prompt_without_consent(brain):
-    from linxi.cognition import context
+    from digitalhuman.cognition import context
     act(brain,"scene","光线适中，可能有背包",source="camera")
     assert not brain.pending_stimulus
     assert "背包" not in context(brain.s,brain.clock(),[],[],"test",True)
@@ -566,7 +566,7 @@ def test_character_project_survives_restart_then_waits_for_consent(tmp_path):
         clock=Clock()
         b=Brain(cfg,clock,Model(cfg))
         async def write(scene,mood):
-            from linxi.cognition import Journal
+            from digitalhuman.cognition import Journal
             assert "窗外" in scene and "小满" not in scene+mood
             return Journal(text="我把今天的雨写进了本子。",offer=True)
         b.model.write_journal=write
@@ -630,7 +630,7 @@ def test_related_information_is_not_the_missing_fact(brain):
 
 
 def test_evidence_reader_rejects_fabricated_and_out_of_range_quotes(brain):
-    from linxi.cognition import Selection
+    from digitalhuman.cognition import Selection
     model=Cognition(Config(db=brain.cfg.db))
     async def scenario():
         for index,quote in ((1,"家里有只狗"),(2,"我家的猫"),(0,"")):
@@ -675,8 +675,8 @@ def test_stop_during_evidence_selection_never_revives_old_reply(tmp_path):
 
 
 def test_the_rain_outside_the_avatar_is_not_the_users_weather(brain):
-    from linxi.cognition import context
-    from linxi.grounding import bound
+    from digitalhuman.cognition import context
+    from digitalhuman.grounding import bound
     text="我昨天刚通过驾照考试。"
     info=json.loads(context(brain.s,brain.clock(),[],[],"回应",False,text))
     assert "rain" not in info["现场"]
@@ -704,7 +704,7 @@ def test_asking_for_mood_does_not_change_the_answer(brain):
 
 
 def test_cannot_presume_future_capabilities_from_an_achievement(brain):
-    from linxi.grounding import bound
+    from digitalhuman.grounding import bound
     d=Decision(say="哇，真的吗？那明天早上你就能开车去兜风了，不急着赶路。",look="user",
                gesture="smile",appraisal="good_news",next="listen")
     assert bound(d,brain.s,brain.clock(),"我昨天刚通过驾照考试。","good_news",False,False)
@@ -838,7 +838,7 @@ def test_previous_public_attention_precedes_current_input(brain):
 
 
 def test_cloud_hints_are_only_an_index_and_share_erasure(brain):
-    from linxi.cognition import RecallHint
+    from digitalhuman.cognition import RecallHint
     async def scenario():
         async def propose(*args):
             return Decision(say="嗯，路上慢点。",look="user",gesture="listen",appraisal="neutral",
@@ -977,7 +977,7 @@ def test_ambiguous_cancellation_does_not_remove_a_random_reminder(brain):
 
 
 @pytest.mark.parametrize("request_text,expected",[
-    ("可以眨眨眼吗？","blink"),("林汐，轻轻点个头吧。","nod"),("你笑一下","smile"),
+    ("可以眨眨眼吗？","blink"),("数字人，轻轻点个头吧。","nod"),("你笑一下","smile"),
     ("歪一下头看看","tilt"),("摇一下头","shake")])
 def test_explicit_micro_reaction_without_inference(brain,request_text,expected):
     speak(brain,request_text)
@@ -1028,7 +1028,7 @@ def test_floor_survives_pauses_and_events_until_a_user_yield(brain):
 
 
 def test_floor_cannot_be_inferred_from_stories_and_has_exit(brain):
-    from linxi.dialogue import Attention
+    from digitalhuman.dialogue import Attention
     att=Attention()
     for line in ["如果我说等我说完，你会等吗","她说‘不要回答’，我愣住了","不用等我说完","等我讲完再说这句话是什么意思？"]:
         assert not att.floor(line)

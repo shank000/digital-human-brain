@@ -1,5 +1,5 @@
 // The two inputs never mix at the speaker. Input 0 is the microphone after
-// browser AEC. Only input 1 (Linxi's rendered voice) can reach the output.
+// browser AEC. Only input 1 (DigitalHuman's rendered voice) can reach the output.
 class Listener extends AudioWorkletProcessor {
   constructor(options={}){
     super()
@@ -207,7 +207,7 @@ class Listener extends AudioWorkletProcessor {
         this.hot=0
       }
     }
-    // Release after her existing phrase ends. If Linxi starts speaking
+    // Release after her existing phrase ends. If DigitalHuman starts speaking
     // while the user already has the floor, let her voice come through.
     if(this.liveQuiet>=14&&!this.phrase){
       this.liveHold=0
@@ -326,4 +326,4 @@ class Listener extends AudioWorkletProcessor {
     this.reset()
   }
 }
-registerProcessor('linxi-listener',Listener)
+registerProcessor('digitalhuman-listener',Listener)

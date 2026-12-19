@@ -4,10 +4,10 @@ from datetime import datetime
 import json
 import random
 
-from linxi import affect, engagement, home, mind, routine
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.threads import Moment
+from digitalhuman import affect, engagement, home, mind, routine
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.threads import Moment
 
 
 def scene(kind,seconds=900,step=10):

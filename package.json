@@ -1,7 +1,7 @@
 {
-  "name": "linxi-room",
+  "name": "digitalhuman-room",
   "version": "3.14.0",
-  "description": "Optional asset rebuild for Linxi's local web renderer",
+  "description": "Optional asset rebuild for DigitalHuman's local web renderer",
   "type": "module",
   "private": true,
   "scripts": {

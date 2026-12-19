@@ -9,7 +9,7 @@ from zipfile import ZipFile
 import numpy as np
 import pyworld as pw
 from songbook import ROOT,verify
-from linxi import melody,scores,voice
+from digitalhuman import melody,scores,voice
 
 
 async def check(item,mood):

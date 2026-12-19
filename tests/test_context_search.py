@@ -5,12 +5,12 @@ from datetime import datetime
 
 import pytest
 
-from linxi import browse,discovery
-from linxi.agent import Brain
-from linxi.cloud import TemporaryFailure,Moderated
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Utterance,Receipt
+from digitalhuman import browse,discovery
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import TemporaryFailure,Moderated
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance,Receipt
 
 CLOCK=datetime(2026,12,15,14).timestamp()
 

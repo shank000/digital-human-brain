@@ -6,11 +6,11 @@ import math
 import numpy as np
 import pytest
 
-from linxi import song, voice
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt, Utterance
+from digitalhuman import song, voice
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Utterance
 
 LYRICS="雨落窗棂，灯暖画屏。"
 TUNE=[0,4,7,9,7,4,2,0]
@@ -151,7 +151,7 @@ def test_score_follows_notes_on_both_voice_ranges_without_an_instrument_substitu
 def test_web_song_requires_correct_id_lyrics_rendered_pcm_and_end_receipt(tmp_path,monkeypatch):
     import base64
     from fastapi.testclient import TestClient
-    from linxi.server import create_app
+    from digitalhuman.server import create_app
     calls=[]
     async def tts(text,voice_id):
         calls.append((text,voice_id))
@@ -193,7 +193,7 @@ def test_web_song_requires_correct_id_lyrics_rendered_pcm_and_end_receipt(tmp_pa
             assert client.post("/api/voice/stream",json=body).status_code==409
 
 def test_title_is_not_a_command_to_stop_singing():
-    from linxi import song
+    from digitalhuman import song
     for line in ("我想听你唱《送别》，愿意唱一段吗？","送别你能唱吗","那首送别唱给我听好吗","《送别》这首歌来一段吧"):
         offer=song.offer(line,[],None,100)
         assert [r["id"] for r in offer["曲库"]]==["farewell"]

@@ -2,8 +2,8 @@
 import asyncio
 import numpy as np
 import pytest
-from linxi import first_voice,qwen_contour,qwen_voice,voice,vocal_bank
-from linxi.server import Speech
+from digitalhuman import first_voice,qwen_contour,qwen_voice,voice,vocal_bank
+from digitalhuman.server import Speech
 
 
 def take(mood="平静",**overrides):

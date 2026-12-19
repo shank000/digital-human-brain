@@ -133,7 +133,7 @@ export async function streamVoice(ctx, params, signal, onStart, onEnergy, style=
   if(await phoneAudio())headers.Accept='application/x-ndjson; codec=opus'
   const res=await fetch('/api/voice/stream',{method:'POST',signal,headers,body:JSON.stringify(params)})
   if(!res.ok)throw Error((await res.json()).detail||'无法朗读')
-  if(params.performance&&res.headers.get('X-Linxi-Audio')!=='song'){
+  if(params.performance&&res.headers.get('X-DigitalHuman-Audio')!=='song'){
     await res.body?.cancel()
     throw Error('没有收到演唱音轨，请重新点歌')
   }

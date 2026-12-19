@@ -5,14 +5,14 @@ import json
 from pathlib import Path
 
 import pytest
-from linxi import library,toolbox,voice,routine,timeline
-from linxi.agent import Brain
-from linxi.adaptation import feedback
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt,Setting,Utterance
-from linxi.semantic import Recall
-from linxi.store import Store
+from digitalhuman import library,toolbox,voice,routine,timeline
+from digitalhuman.agent import Brain
+from digitalhuman.adaptation import feedback
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Setting,Utterance
+from digitalhuman.semantic import Recall
+from digitalhuman.store import Store
 
 
 DAY=datetime(2026,12,12,15).timestamp()
@@ -177,8 +177,8 @@ def test_feedback_is_specific_decays_and_cannot_repeat_or_promote_unrelated_skil
     finally:b.close()
 
 def test_repeated_questions_and_guesses_do_not_evict_first_person_evidence(tmp_path):
-    from linxi.semantic import Recall
-    from linxi.store import Store
+    from digitalhuman.semantic import Recall
+    from digitalhuman.store import Store
     s=Store(tmp_path/"mixed.db")
     try:
         with s.db:

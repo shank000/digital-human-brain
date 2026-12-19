@@ -9,8 +9,8 @@ import sys
 import tempfile
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 
-from linxi.agent import Brain
-from linxi.config import Config
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
 
 T=datetime(2026,12,15,14,20).timestamp()
 QUOTE="月球绕地球运行时，太阳照亮的部分和从地球看到的部分会发生变化。"

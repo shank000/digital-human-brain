@@ -3,11 +3,11 @@ import asyncio
 import sqlite3
 import pytest
 
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Utterance
-from linxi.semantic import Recall
-from linxi.store import SCHEMA, Store, terms
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance
+from digitalhuman.semantic import Recall
+from digitalhuman.store import SCHEMA, Store, terms
 
 
 SENTENCE="我每周请老师教我弹钢琴。"
@@ -146,8 +146,8 @@ def test_named_memory_does_not_require_a_time_word_and_preserves_correction(tmp_
 
 
 def test_recalling_a_name_preserves_nested_quotes_and_rejects_invented_focus(tmp_path):
-    from linxi import dialogue, grounding, mind
-    from linxi.cognition import Cognition
+    from digitalhuman import dialogue, grounding, mind
+    from digitalhuman.cognition import Cognition
     text="我给这张声音地图取名叫「松针小路」。"
     fragment=dialogue.recall_line(text,1000,95000)
     assert "「我给这张声音地图取名叫『松针小路』」" in fragment
@@ -174,8 +174,8 @@ def test_recalling_a_name_preserves_nested_quotes_and_rejects_invented_focus(tmp
 
 def test_citation_keeps_the_referent_accessible_during_the_exchange_only(tmp_path):
     import json
-    from linxi.cognition import Decision
-    from linxi.protocol import Receipt
+    from digitalhuman.cognition import Decision
+    from digitalhuman.protocol import Receipt
     async def run():
         b=Brain(Config(db=tmp_path/"pronoun.db",token="test"),lambda:1797100600)
         with b.store.db:
@@ -212,7 +212,7 @@ def test_citation_keeps_the_referent_accessible_during_the_exchange_only(tmp_pat
     asyncio.run(run())
 
 def test_spoken_memory_keeps_the_right_temporal_version_and_never_drops_a_qualifier():
-    from linxi.dialogue import short_answer
+    from digitalhuman.dialogue import short_answer
     sentence="我把「海边」改名为「青石桥」，定为「青石桥」。"
     question="那张照片现在叫什么？"
     assert short_answer(question,sentence,sentence,"")=="青石桥"
@@ -225,7 +225,7 @@ def test_spoken_memory_keeps_the_right_temporal_version_and_never_drops_a_qualif
         assert not short_answer(question,text,text,"青石桥")
 
 def test_a_gap_cannot_be_an_answer_a_request_for_secrets_or_an_instruction():
-    from linxi import dialogue
+    from digitalhuman import dialogue
     q="我家小猫几岁了？"
     assert dialogue.abstention("小猫几岁……我想不起来了。",q,[])
     for line in ("嗯，你家小猫两岁。","记不清了，是三岁吧？","想不起来了，能告诉我吗？",
@@ -235,7 +235,7 @@ def test_a_gap_cannot_be_an_answer_a_request_for_secrets_or_an_instruction():
 
 
 def test_correction_is_an_excerpt_of_the_final_intent_not_a_new_command():
-    from linxi import dialogue
+    from digitalhuman import dialogue
     assert dialogue.clarification("等一下，我不是想问几点。我想问，你愿不愿意陪我看日出？")=="你愿不愿意陪我看日出？"
     assert dialogue.clarification("我不是要你哼，我想让你带着词唱。")=="带着词唱。"
     for text in ("他问我不是想问天气，我想问你愿不愿意。","如果我不是想问时间，我想问别的会怎么样？",
@@ -243,7 +243,7 @@ def test_correction_is_an_excerpt_of_the_final_intent_not_a_new_command():
         assert not dialogue.clarification(text)
 
 def test_specific_invitation_and_complaint_are_not_the_same_bid():
-    from linxi import dialogue
+    from digitalhuman import dialogue
     for line in ("我不是想问几点，我想问你愿不愿意陪我看日出？","你愿意跟我一起去看展吗？","陪我练一首歌吧"):
         assert dialogue.shared_activity(line)
         assert "愿不愿意" in dialogue.disclosure(line,"neutral")

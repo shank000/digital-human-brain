@@ -13,8 +13,8 @@ from playwright.async_api import async_playwright
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from android_read_check import PAGES
-from linxi.config import Config
-from linxi.server import create_app
+from digitalhuman.config import Config
+from digitalhuman.server import create_app
 
 
 async def check(b,url,video):
@@ -111,6 +111,6 @@ async def main(video):
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--android",action="store_true",required=True,help="在林汐专用模拟器打开一个 B 站公开视频的详情和评论标签")
+    cli.add_argument("--android",action="store_true",required=True,help="在数字人专用模拟器打开一个 B 站公开视频的详情和评论标签")
     cli.add_argument("--video",type=int,choices=[0,1],default=1)
     asyncio.run(main(cli.parse_args().video))

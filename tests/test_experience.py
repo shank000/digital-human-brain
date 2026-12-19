@@ -6,13 +6,13 @@ import json
 from fastapi.testclient import TestClient
 import pytest
 
-from linxi import disposition, experience, home, mind, rapport
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt, Setting, Utterance
-from linxi.server import create_app
-from linxi.store import Store
+from digitalhuman import disposition, experience, home, mind, rapport
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Setting, Utterance
+from digitalhuman.server import create_app
+from digitalhuman.store import Store
 
 START=datetime(2026,12,13,10,0).timestamp()
 

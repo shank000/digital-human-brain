@@ -10,10 +10,10 @@ import threading
 import pytest
 from cryptography.exceptions import InvalidTag
 
-from linxi import vault
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.threads import Moment
+from digitalhuman import vault
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.threads import Moment
 
 windows=pytest.mark.skipif(sys.platform!="win32",reason="DPAPI requires Windows")
 NOW=1797120000

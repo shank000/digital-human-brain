@@ -24,11 +24,11 @@ from cryptography.x509.oid import ExtendedKeyUsageOID, NameOID
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import protected
+from digitalhuman import protected
 
 BASE=ROOT/"var"/"mobile-private"
 NET=ipaddress.ip_network("100.64.0.0/10")
-PURPOSE="Linxi private HTTPS leaf v1"
+PURPOSE="DigitalHuman private HTTPS leaf v1"
 PORT=8767
 BOOT=8788
 PEM=serialization.Encoding.PEM
@@ -58,7 +58,7 @@ def create_cert(ip):
     leaf=ec.generate_private_key(ec.SECP256R1())
     def subject(name):
         return x509.Name([x509.NameAttribute(NameOID.COMMON_NAME,name)])
-    label="Linxi Mobile "+os.urandom(4).hex().upper()
+    label="DigitalHuman Mobile "+os.urandom(4).hex().upper()
     owner=subject(label)
     def build(name,key,ca):
         return (x509.CertificateBuilder().subject_name(name).issuer_name(owner)
@@ -72,9 +72,9 @@ def create_cert(ip):
                         crl_sign=ca,encipher_only=False,decipher_only=False),True))
     issuer=(build(owner,root,True)
             .add_extension(x509.NameConstraints([x509.IPAddress(ipaddress.ip_network(ip+"/32")),
-                                                 x509.DNSName("linxi.invalid")],None),True)
+                                                 x509.DNSName("digitalhuman.invalid")],None),True)
             .sign(root,hashes.SHA256()))
-    public=(build(subject("linxi.invalid"),leaf,False)
+    public=(build(subject("digitalhuman.invalid"),leaf,False)
             .add_extension(x509.SubjectAlternativeName([x509.IPAddress(address)]),False)
             .add_extension(x509.ExtendedKeyUsage([ExtendedKeyUsageOID.SERVER_AUTH]),False)
             .sign(root,hashes.SHA256()))
@@ -216,7 +216,7 @@ def start_room(ip,pack):
         with socket.socket() as sock:
             if not sock.connect_ex(("127.0.0.1",port)):
                 raise RuntimeError(f"本机端口 {port} 已占用。若画室在运行，请先正常退出再启用私网。")
-    os.environ.update(LINXI_MOBILE_ORIGIN="https://"+ip,LINXI_MOBILE_PORT=str(PORT))
+    os.environ.update(DIGITALHUMAN_MOBILE_ORIGIN="https://"+ip,DIGITALHUMAN_MOBILE_PORT=str(PORT))
     print("手机版 https://"+ip+"　电脑画室 http://127.0.0.1:8765",flush=True)
     with proxy(ip,pack):
         run.main()

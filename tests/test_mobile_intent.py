@@ -1,7 +1,7 @@
 """Public multi-step intentions. No emulator, account or network is required."""
 import pytest
 
-from linxi import mobile_intent, navigation
+from digitalhuman import mobile_intent, navigation
 
 
 def actions(line,app):
@@ -14,7 +14,7 @@ def actions(line,app):
 @pytest.mark.parametrize("line",[
     "开时钟切到秒表然后回桌面",
     "打开时钟，切到秒表，再回到桌面",
-    "林汐，先在安卓上打开时钟，然后点一下秒表，最后回到手机桌面。",
+    "数字人，先在安卓上打开时钟，然后点一下秒表，最后回到手机桌面。",
     "你能不能打开安卓手机上的时钟，切换到秒表再返回主屏幕？",
 ])
 def test_clock_visit_keeps_each_target(line):
@@ -25,7 +25,7 @@ def test_clock_visit_keeps_each_target(line):
     "开B站搜天文科普点开第一个视频去评论",
     "打开哔哩哔哩，搜一下天文科普，打开第一个视频，看看评论区。",
     "打开手机上的B站搜索天文科普再点开第一个视频看评论。",
-    "林汐，打开B站搜《天文科普》，然后点第一条视频去看评论区。",
+    "数字人，打开B站搜《天文科普》，然后点第一条视频去看评论区。",
 ])
 def test_bili_browses_comments_without_posting(line):
     assert actions(line,"bili")==[("open","bili",""),("search","bili","天文科普"),
@@ -152,7 +152,7 @@ def test_rejected_itinerary_does_not_leak_the_following_steps_into_app_search(li
     "手机上知乎搜钢琴然后在评论区留言",
 ])
 def test_rejected_phone_steps_are_not_reinterpreted_as_web_queries(line):
-    from linxi import browse
+    from digitalhuman import browse
     assert not navigation.target_request(None,line,(),0)
     assert not browse.request(line,[],0)
 
@@ -164,5 +164,5 @@ def test_rejected_phone_steps_are_not_reinterpreted_as_web_queries(line):
     ("上B站搜一下黑洞","黑洞"),("去知乎搜《发如雪》","发如雪"),
 ])
 def test_ordinary_search_preserves_the_exact_public_subject(line,term):
-    from linxi import browse
+    from digitalhuman import browse
     assert browse.request(line,[],0).query==term

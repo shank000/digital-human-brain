@@ -7,10 +7,10 @@ import json
 import httpx
 import pytest
 
-from linxi import browse, melody, qwen_singing, scores, song, songstudy as study
-from linxi.agent import Brain
-from linxi.cloud import CloudError
-from linxi.config import Config
+from digitalhuman import browse, melody, qwen_singing, scores, song, songstudy as study
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import CloudError
+from digitalhuman.config import Config
 
 
 TITLE="墨点旅行日志"

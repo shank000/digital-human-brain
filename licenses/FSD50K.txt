@@ -1,4 +1,4 @@
-Body sounds used by Linxi
+Body sounds used by DigitalHuman
 
 Source collection: FSD50K, Zenodo record 4060432 (https://zenodo.org/records/4060432).
 All original recordings below are individually listed under CC0 1.0 in FSD50K.metadata (MD5 b9ea0c829a411c1d42adb9da539ed237).

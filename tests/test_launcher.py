@@ -9,14 +9,14 @@ import subprocess
 import sys
 import time
 
-from linxi.config import ROOT
+from digitalhuman.config import ROOT
 from run import free_port, local_json
 
 
 def test_launch_reopen_stop(tmp_path):
     port = free_port()
     command = [sys.executable, str(ROOT / "run.py"), "--port", str(port)]
-    env = {**os.environ, "LINXI_DB": str(tmp_path/"launcher.db"), "PYTHONUTF8":"1"}
+    env = {**os.environ, "DIGITALHUMAN_DB": str(tmp_path/"launcher.db"), "PYTHONUTF8":"1"}
     env["DEEPSEEK_API_KEY"]=""
     host = f"http://127.0.0.1:{port}"
     app = subprocess.Popen(command, env=env, cwd=ROOT,

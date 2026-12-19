@@ -1,4 +1,4 @@
-"""Verify F-Droid and optionally install just the official client on Linxi14.
+"""Verify F-Droid and optionally install just the official client on DigitalHuman14.
 
 First build and deploy the current public-page helper with
     python scripts/build_android.py --framecheck
@@ -16,7 +16,7 @@ import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import android as device, market
+from digitalhuman import android as device, market
 
 
 def setup(install=False,refresh=False):

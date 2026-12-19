@@ -8,12 +8,12 @@ import java.util.*;
 public final class Sign {
     public static void main(String[] args)throws Exception{
         KeyStore ks=KeyStore.getInstance("PKCS12");
-        char[] secret=System.getenv("LINXI_STORE_PASS").toCharArray();
+        char[] secret=System.getenv("DIGITALHUMAN_STORE_PASS").toCharArray();
         try(InputStream f=new FileInputStream(args[0])){ks.load(f,secret);}
-        PrivateKey key=(PrivateKey)ks.getKey("linxi",secret);
-        X509Certificate cert=(X509Certificate)ks.getCertificate("linxi");
+        PrivateKey key=(PrivateKey)ks.getKey("digitalhuman",secret);
+        X509Certificate cert=(X509Certificate)ks.getCertificate("digitalhuman");
         Arrays.fill(secret,'\0');
-        ApkSigner.SignerConfig signer=new ApkSigner.SignerConfig.Builder("LINXI",key,Collections.singletonList(cert)).build();
+        ApkSigner.SignerConfig signer=new ApkSigner.SignerConfig.Builder("DIGITALHUMAN",key,Collections.singletonList(cert)).build();
         File target=new File(args[2]);
         new ApkSigner.Builder(Collections.singletonList(signer)).setInputApk(new File(args[1])).setOutputApk(target)
             .setMinSdkVersion(26).setV1SigningEnabled(false).setV2SigningEnabled(true)

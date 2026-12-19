@@ -19,7 +19,7 @@ def settings():
     session = {
         "model": FRONT, "modalities": ["text", "audio"],
         "turn_detection": {"type": "duplex"}, "delegation": {"type": "client"},
-        "instructions": "林汐本机权限验收。只建立会话，不使用麦克风或任务。",
+        "instructions": "数字人本机权限验收。只建立会话，不使用麦克风或任务。",
     }
     return url, session
 
@@ -54,7 +54,7 @@ async def run(key):
 
 
 if __name__ == "__main__":
-    key = os.getenv("LINXI_QWEN_LIVE_KEY", "").strip()
+    key = os.getenv("DIGITALHUMAN_QWEN_LIVE_KEY", "").strip()
     if sys.stdin.isatty():
         key = key or getpass.getpass("千问 AI 平台按量付费 API Key（输入不显示）：").strip()
     try:

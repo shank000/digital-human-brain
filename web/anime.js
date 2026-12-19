@@ -237,11 +237,11 @@ export function anime(canvas,image,report){
   const phone=new Image()
   phone.decoding='async'
   phone.fetchPriority='low'
-  if(!handheld)phone.src='./assets/linxi-hands.png'
+  if(!handheld)phone.src='./assets/digitalhuman-hands.png'
   let wrist=0,velocity=0
   function hands(p,dt){
     if(p.phone<.002)return
-    if(!phone.getAttribute('src'))phone.src='./assets/linxi-hands.webp'
+    if(!phone.getAttribute('src'))phone.src='./assets/digitalhuman-hands.webp'
     if(!phone.complete||!phone.naturalWidth)return
     const rest=1-clamp(p.phone,0,1)
     const step=Math.min(.04,dt)

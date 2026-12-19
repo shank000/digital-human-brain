@@ -9,7 +9,7 @@ import re
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.colloquial import context,features
+from digitalhuman.colloquial import context,features
 
 DIGESTS={"valid":"d09cda22d341034a811e4eb323f69708276f150349ed58f18b9e9d9865d55f41",
          "test":"1419aa9b3b6075d9bfed78b42ad5e25f0e4d740836bfe0bc6d1ddca7ec6d311d"}

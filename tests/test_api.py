@@ -5,8 +5,8 @@ from pathlib import Path
 import pytest
 from fastapi.testclient import TestClient
 
-from linxi.config import Config, ROOT
-from linxi.server import create_app
+from digitalhuman.config import Config, ROOT
+from digitalhuman.server import create_app
 
 
 @pytest.fixture
@@ -19,7 +19,7 @@ def test_web_static_and_same_origin(client):
     assert client.get("/").status_code == 200
     assert client.get("/app.js").status_code == 200
     assert client.get("/api/state").headers["cache-control"] == "no-store"
-    assert client.get("/var/linxi.sqlite3").status_code == 404
+    assert client.get("/var/digitalhuman.sqlite3").status_code == 404
     assert client.get("/api/state", headers={"origin": "https://other.invalid"}).status_code == 403
     assert client.get("/api/state", headers={"origin": "http://testserver"}).status_code == 200
     assert client.delete("/api/personal?confirm=no").status_code == 400
@@ -28,7 +28,7 @@ def test_web_static_and_same_origin(client):
 def test_only_local_owner_can_request_recovery_of_a_stalled_emulator(client):
     path="/api/android/restart"
     assert client.post(path).status_code==403
-    headers={"Origin":"http://testserver","X-Linxi-Android":"restart"}
+    headers={"Origin":"http://testserver","X-DigitalHuman-Android":"restart"}
     assert client.post(path,headers={**headers,"Sec-Fetch-Site":"cross-site"}).status_code==403
     assert client.post(path,headers=headers).status_code==409
 
@@ -75,7 +75,7 @@ def test_silence_not_transcribed(client):
 
 
 def test_no_vision_fallback_without_key(client):
-    image = (ROOT / "web" / "assets" / "linxi.png").read_bytes()
+    image = (ROOT / "web" / "assets" / "digitalhuman.png").read_bytes()
     res = client.post("/api/vision", files={"file":("portrait.png",image,"image/png")})
     assert res.status_code==409 and "DeepSeek" in res.json()["detail"]
     assert "scene" not in client.get("/api/state").json()["state"]["world"]

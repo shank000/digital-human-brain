@@ -5,10 +5,10 @@ import json
 
 import pytest
 
-from linxi import ambition,study,toolbox,workbench
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Setting
+from digitalhuman import ambition,study,toolbox,workbench
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Setting
 
 T=datetime(2026,12,14,14,10).timestamp()
 TOPIC="月相变化"
@@ -436,7 +436,7 @@ def test_card_generated_from_phone_focus_cannot_commit_after_loss_of_source(tmp_
 
 
 def test_methods_cannot_reuse_same_text_or_url_or_advance_after_a_failure():
-    from linxi import rehearsal
+    from digitalhuman import rehearsal
     verify={"mode":"retest","method":"对象","ok":True,"basis":0,"at":1}
     topic={"target":"太阳","excerpt":QUOTE,"url":"https://example.org/one","checks":[verify]}
     book=rehearsal.review([{"id":4,"info":json.dumps(topic)}])
@@ -473,7 +473,7 @@ def test_spacing_uses_independent_recall_only_and_keeps_memory_state_private():
 
 
 def test_gepa_picks_the_better_supported_method_and_excludes_withdrawn_evidence():
-    from linxi import rehearsal
+    from digitalhuman import rehearsal
     book={1:dict(method="限定",basis=1,stage="kept",tested={3,4},at=T),
           2:dict(method="对象",basis=2,stage="try",tested=set(),at=T+50)}
     active={k:(f"https://example.org/{k}",f"主题{k}",f"材料{k}和具体条件") for k in range(1,5)}
@@ -486,7 +486,7 @@ def test_gepa_picks_the_better_supported_method_and_excludes_withdrawn_evidence(
 
 
 def test_community_skills_are_scoped_and_only_aid_planning():
-    from linxi import library
+    from digitalhuman import library
     reg=library.learning_modules()
     assert reg["skills"]=={"continuous-learning-v2":"2.1.0","claudeception":"3.0.0","reme-memory":"0f2f6734"}
     assert reg["components"]=={"dsh-mnemon-source-skills":"0.6.3"}

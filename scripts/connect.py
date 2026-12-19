@@ -5,8 +5,8 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from linxi.credential import save_key
-from linxi.cloud import DeepSeek, CloudError
+from digitalhuman.credential import save_key
+from digitalhuman.cloud import DeepSeek, CloudError
 
 
 async def configure():
@@ -15,7 +15,7 @@ async def configure():
     try:
         await api.check()
         save_key(secret)
-        print("DeepSeek V4.1 Flash 已核对，密钥仅供当前 Windows 用户解密。重启林汐后生效。")
+        print("DeepSeek V4.1 Flash 已核对，密钥仅供当前 Windows 用户解密。重启数字人后生效。")
     except (CloudError, RuntimeError) as err:
         raise SystemExit(str(err))
     finally:

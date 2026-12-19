@@ -14,9 +14,9 @@ from dataclasses import replace
 from pathlib import Path
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Utterance,Receipt
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance,Receipt
 
 CASES=[
  ("r1","小满我家的猫丢了，找了整整三天，哪儿都没有。我快急哭了。","刚找到它，原来它在车库里躲起来了。检查完了，很健康，现在正挨着我睡。"),

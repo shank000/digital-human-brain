@@ -5,12 +5,12 @@ from datetime import datetime
 
 import pytest
 
-from linxi import affect, first_voice, mind, personality, social_mind
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt,Setting,Utterance
-from linxi.threads import Moment
+from digitalhuman import affect, first_voice, mind, personality, social_mind
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Setting,Utterance
+from digitalhuman.threads import Moment
 
 NIGHT=datetime(2026,12,15,4,8).timestamp()
 
@@ -91,7 +91,7 @@ def test_user_main_path_preserves_conflict_before_and_after_inference(studio):
         assert b.snapshot()["psyche"]["social"]
         await b.thinking
     asyncio.run(run())
-    assert seen and "刚才在意的事" in seen[0]["林汐的性格与余绪"]
+    assert seen and "刚才在意的事" in seen[0]["数字人的性格与余绪"]
     assert b.snapshot()["psyche"]["anger"]>.2
     b.settings(Setting(retain=False))
     assert not b.snapshot()["psyche"]["social"]
@@ -213,7 +213,7 @@ def test_intention_to_return_only_on_delivery(studio,line,status,pending):
 
 
 def test_personal_plan_survives_sleep_and_respects_a_live_turn(studio,monkeypatch):
-    from linxi import inclination
+    from digitalhuman import inclination
     b,t=studio
     b.record("user","困了就睡","text")
     b.say("明天醒了我先看看手机。","model")
@@ -273,7 +273,7 @@ def test_negative_choice_has_an_outcome_without_claiming_an_action(studio,answer
     b.continuity.decision(entry,{},t[0])
     assert b.continuity.visible()["state"]==result
     assert not b.continuity.pending
-    from linxi import navigation
+    from digitalhuman import navigation
     # A later refusal cannot erase a real earlier receipt.
     b.continuity.decision(entry,{"本轮外部资料":{"状态":navigation.VERIFIED,"当前应用":"腾讯手机 QQ 官网"}},t[0])
     assert b.continuity.visible()["state"]=="已看官网，未安装"
@@ -301,7 +301,7 @@ def test_an_already_sleeping_character_can_be_left_asleep(studio,line,mode):
 @pytest.mark.parametrize("line",["你先睡吧，明天提醒我早起。","你别睡。","你睡了吗？",
     "你先睡吧，但是我还有件事想问你。","醒醒，我现在有急事！","我不想睡","你先睡吧？"])
 def test_a_new_need_is_not_reduced_to_a_farewell(line):
-    from linxi import routine
+    from digitalhuman import routine
     assert not routine.GOODNIGHT.fullmatch(line)
 
 
@@ -314,7 +314,7 @@ def test_reading_a_line_is_not_a_sleep_commitment(studio,prompt):
 
 
 def test_after_a_short_acknowledgement_recall_real_sleep_not_an_intention(studio):
-    from linxi import departure
+    from digitalhuman import departure
     b,t=studio
     b.record("user","困啦？","speech")
     deliver(b,t,"先让我眯一会儿。")

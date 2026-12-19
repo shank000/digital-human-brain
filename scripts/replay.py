@@ -17,10 +17,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 os.chdir(ROOT)
 
-from linxi.agent import Brain
-from linxi.cognition import Cognition
-from linxi.config import Config
-from linxi.protocol import Observation, Receipt, Reminder, Setting, Utterance
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Cognition
+from digitalhuman.config import Config
+from digitalhuman.protocol import Observation, Receipt, Reminder, Setting, Utterance
 
 
 class Timeline:

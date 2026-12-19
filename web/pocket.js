@@ -2,7 +2,7 @@
 const icons={bili:'video',zhihu:'知',news:'新',culture:'澎',douyin:'music',science:'orbit',
   wechat:'history',moments:'aperture',memo:'note',wish:'heart',practice:'learn',gallery:'image',schedule:'clock',
   weather:'rain',saved:'bookmark',music:'headphones',room:'home',journal:'book'}
-const tips={wechat:'她和你的私聊。草稿由专用手机转交给个人微信。',moments:'林汐自己写动态，在手机微信里确认发表。',memo:'生活里偶然想到的小事',wish:'她想做的事，或希望手机能有的功能',practice:'她写下、试用和修订的相处经验',gallery:'画室里已经完成的作品',
+const tips={wechat:'她和你的私聊。草稿由专用手机转交给个人微信。',moments:'数字人自己写动态，在手机微信里确认发表。',memo:'生活里偶然想到的小事',wish:'她想做的事，或希望手机能有的功能',practice:'她写下、试用和修订的相处经验',gallery:'画室里已经完成的作品',
   music:'她会唱的歌和自己的小曲。试听沿用「声音与动作」里的歌声选择。',schedule:'吃饭与休息的记录',weather:'画室窗外的天气',saved:'她从已读资料中自己挑出的收藏'}
 export const stages={home:'看桌面',open:'打开应用',type:'写字',saved:'看记录',search:'找一找',scroll:'上滑浏览',choose:'挑选内容',read:'停下来读',dwell:'慢慢看'}
 export const appName=(p,app)=>p.android?.apps?.[app]||p.apps?.[app]||p.desk?.apps?.[app]||({home:'桌面',room:'房间',journal:'手记',web:'网页',document:'附件'})[app]||'手机'
@@ -20,7 +20,7 @@ export function pocketView({esc,icon,fmt,date,btn,title,note,mobileClient}){
     const recovery=controls&&a.restart?(mobileClient?'<small>可以在电脑端检查专用安卓</small>':
       btn('重启专用安卓','restart-android','refresh')):''
     return `<div class="avd-monitor"><span>${icon(a.state==='private'?'lock':'phone')}${notice}${recovery}</span>
-      <img hidden data-android alt="林汐专用安卓的实时画面"></div>`
+      <img hidden data-android alt="数字人专用安卓的实时画面"></div>`
   }
 
   function records(p){
@@ -94,7 +94,7 @@ export function pocketView({esc,icon,fmt,date,btn,title,note,mobileClient}){
            ${row.previous?'<details><summary>上一版</summary><p>'+esc(row.previous.body)+'</p></details>':''}
            ${row.label?'<small class="post-state">'+esc(row.label)+'</small>':row.mood?'<small>写下时 · '+esc(row.mood)+'</small>':''}</article>`
        }).join('')||note('这里还没有记录。'))+
-       (app==='music'?note('试听只在你的浏览器里播放，不计入林汐的演唱记录。'):'')+
+       (app==='music'?note('试听只在你的浏览器里播放，不计入数字人的演唱记录。'):'')+
        (app==='wish'?note('她可以准备账号资料，挑选想发的作品。注册由平台验证，抖音同步由账号本人确认。消费已关闭。')+'<a class="creator-link" href="/creator.html" target="_blank" rel="noopener noreferrer">查看抖音创作 '+icon('external')+'</a>':'')+
        (active?note('本机正在更新这项记录。'):'')
   }

@@ -6,10 +6,10 @@ from pathlib import Path
 
 import pytest
 
-from linxi import dsh, extensions, mind, personality, phone
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt
+from digitalhuman import dsh, extensions, mind, personality, phone
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt
 
 NOW=datetime(2026,12,15,15,40).timestamp()
 
@@ -212,7 +212,7 @@ def test_reading_has_duration_and_a_mic_opening_differs_from_stopping(room,monke
 
 
 def test_shortcuts_and_private_practice_use_the_same_character_file():
-    from linxi import ambition, cognition, community, pocket, style_trials
+    from digitalhuman import ambition, cognition, community, pocket, style_trials
     soul=(dsh.DEPLOY/"SOUL.md").read_text("utf8").strip()
     quick=cognition.conversational_repair({"未完的话":"改口","当面语音":{"话音重叠":{}}},"你愿不愿意陪我看日出？",[])
     assert quick
@@ -222,7 +222,7 @@ def test_shortcuts_and_private_practice_use_the_same_character_file():
 
 
 def test_evolve_replays_unique_scoped_corrections_without_promoting_or_resurrecting_them():
-    from linxi import growth
+    from digitalhuman import growth
     turns=[dict(id=i,signal=s,card="") for i,s in (
         (1,"误读"),(1,"误读"),(2,"误读"),(3,"太冲"),(4,"太冲"),(5,"过平"),(6,"留白"))]
     result=extensions.process(dict(rows=[],query=[],events=[],growth=dict(now=NOW,trust=45,

@@ -2,11 +2,11 @@ import asyncio
 from datetime import datetime
 import json
 
-from linxi import phone, trends, discovery
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
+from digitalhuman import phone, trends, discovery
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
 
 NOW=datetime(2026,12,14,11,20,tzinfo=trends.ZONE).timestamp()
 
@@ -112,7 +112,7 @@ def test_only_relevant_own_discoveries_and_dated_posts(tmp_path):
         b.close()
 
 def test_applied_advice_can_use_prior_learning_but_listening_cannot(tmp_path):
-    from linxi import dialogue,grounding
+    from digitalhuman import dialogue,grounding
     b=Brain(Config(db=tmp_path/"care.db",model=""),lambda:NOW)
     try:
         item=note(9,"动画","眼皮落下和睁开的时间不同，动画里的眨眼就能有不同的节奏。")
@@ -163,7 +163,7 @@ def test_numbered_reading_never_promotes_an_invented_or_extra_long_association()
 
 
 def test_a_new_reading_topic_has_a_truthful_way_in_and_a_way_back(tmp_path):
-    from linxi import social
+    from digitalhuman import social
     b=Brain(Config(db=tmp_path/"stars.db",model=""),lambda:NOW)
     try:
         b.subscribe()

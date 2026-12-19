@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "deepseek-harness-sdk"
-version = "0.3.0rc2+linxi.npm"
+version = "0.3.0rc2+digitalhuman.npm"
 description = "Python SDK for DeepSeek Harness"
 readme = "README.md"
 requires-python = ">=3.10"

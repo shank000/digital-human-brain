@@ -5,11 +5,11 @@ import json
 
 import pytest
 
-from linxi import android, navigation, enactment
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Utterance
+from digitalhuman import android, navigation, enactment
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance
 
 NOW=datetime(2026,12,15,15,50).timestamp()
 
@@ -191,7 +191,7 @@ def test_licensechecker_is_not_a_store(monkeypatch):
     monkeypatch.setattr(android,"owned",lambda:True)
     def shell(*args):
         if args[0]=="getprop":return "1"
-        if args[0]=="pm":return "package:cn.linxi.reader\npackage:com.android.vending"
+        if args[0]=="pm":return "package:cn.digitalhuman.reader\npackage:com.android.vending"
         return "No activity found"
     monkeypatch.setattr(android,"shell",shell)
     assert android.discover()==["reader"]

@@ -5,11 +5,11 @@ import json
 
 import pytest
 
-from linxi import song
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt,Setting,Utterance
+from digitalhuman import song
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Setting,Utterance
 
 START=datetime(2026,12,14,13,20).timestamp()
 ASK="你快哼吧，童谣《小星星》，我喜欢这首歌。"
@@ -295,7 +295,7 @@ def test_unavailable_words_can_be_explained_without_a_second_room_audit(studio):
 
 
 def test_singing_offer_and_false_promise_have_different_evidence():
-    from linxi import habitat
+    from digitalhuman import habitat
     view={"可选择清唱":"邀请","演唱条件":"缺少带词版","可换的带词曲目":["送别"],"曲库":[]}
     assert not song.empty_promise("《花海》我还没法唱一整段。",view)
     assert not song.empty_promise("如果换成《送别》，我可以直接带词唱给你听。",view)

@@ -6,10 +6,10 @@ from datetime import datetime
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 os.chdir(ROOT)
-from linxi import timeline,routine,phone
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Utterance,Receipt
+from digitalhuman import timeline,routine,phone
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance,Receipt
 from context_check import TIMELINE
 
 DAY=datetime(2026,12,9,13,11).timestamp()

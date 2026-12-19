@@ -45,7 +45,7 @@ def check(url,out):
             body=response.request.post_data_json
             assert body["accent_width"]==2 and body["timing"] and body["intensity"]>0 and body["preview"]
             bodies.append(body)
-            assert response.headers["x-linxi-audio"]=="speech"
+            assert response.headers["x-digitalhuman-audio"]=="speech"
             frames=[json.loads(m) for m in response.text().splitlines()]
             assert frames[-1]=={"done":True}
             pg.wait_for_function("()=>window.clips.length>0 && window.clips.every(c=>c.ended)",timeout=10000)

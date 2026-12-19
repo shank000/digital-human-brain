@@ -1,4 +1,4 @@
-package cn.linxi.room;
+package cn.digitalhuman.room;
 
 import android.Manifest;
 import android.app.Activity;
@@ -12,7 +12,7 @@ import android.os.Bundle;
 import android.view.*;
 import android.webkit.*;
 import android.widget.*;
-import cn.linxi.companion.ScanActivity;
+import cn.digitalhuman.companion.ScanActivity;
 import java.io.ByteArrayInputStream;
 import java.util.ArrayList;
 
@@ -65,7 +65,7 @@ public final class RoomActivity extends Activity {
         LinearLayout card=new LinearLayout(this);
         card.setTag("error");card.setOrientation(LinearLayout.VERTICAL);
         card.setGravity(Gravity.CENTER);card.setPadding(px(30),px(12),px(30),px(24));
-        card.addView(label("林汐",30,peach));
+        card.addView(label("数字人",30,peach));
         card.addView(label(info,16,light));
         Button retry=action("重新连接",v->load());
         card.addView(retry,new LinearLayout.LayoutParams(-1,px(50)));
@@ -99,11 +99,11 @@ public final class RoomActivity extends Activity {
         root.setBackgroundColor(dark);root.setFitsSystemWindows(true);
         toolbar=new LinearLayout(this);toolbar.setGravity(Gravity.CENTER_VERTICAL);
         toolbar.setPadding(px(10),px(5),px(12),px(5));
-        description=label("林汐  ·  电脑配对",15,light);
+        description=label("数字人  ·  电脑配对",15,light);
         toolbar.addView(description,new LinearLayout.LayoutParams(0,-2,1));
         toolbar.addView(action("扫码配对",v->scan()));
         toolbar.setVisibility(View.GONE);root.addView(toolbar,new LinearLayout.LayoutParams(-1,-2));
-        loading=label("正在连接林汐的画室…",15,light);
+        loading=label("正在连接数字人的画室…",15,light);
         root.addView(loading,new LinearLayout.LayoutParams(-1,-2));
         web=new WebView(this);web.setBackgroundColor(dark);
         root.addView(web,new LinearLayout.LayoutParams(-1,0,1));setContentView(root);

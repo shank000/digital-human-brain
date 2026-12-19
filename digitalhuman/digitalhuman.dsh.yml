@@ -1,0 +1,31 @@
+# Overlay only for the pinned DeepSeek Harness SDK profile "sdk-minimal".
+# No shell, arbitrary file readers, inherited project instructions or desktop tools.
+- {id: tool-fs, disabled: true}
+- {id: persistent-pwsh, disabled: true}
+- {id: persistent-bash, disabled: true}
+- {id: terminal-pwsh, disabled: true}
+- {id: terminal-bash, disabled: true}
+- {id: pty, disabled: true}
+- {id: sandbox-policy, config: {mode: read-only}}
+- insert:
+    - id: digitalhuman-observe
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: digitalhuman
+        transport: streamable-http
+        url: !!js process.env.DIGITALHUMAN_TOOL_URL
+        headers:
+          Authorization: !!js process.env.DIGITALHUMAN_TOOL_AUTH
+        startupTimeoutMs: 6000
+        toolCallTimeoutMs: 155000
+        closeTimeoutMs: 800
+
+# In RC2 session-data-persisted is memory-only without a persistence backend.
+# The project's SQLite memory is authoritative. Never create a second chat log.
+- {id: session-checkpoint-policy, disabled: true}
+- {id: session-log-deepseek, disabled: true}
+- {id: plugin-package-inventory-deepseek, disabled: true}
+- {id: sessions, disabled: true}
+
+- {id: mcp-resources, disabled: true}
+- {id: llm-retry, disabled: true}

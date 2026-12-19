@@ -5,10 +5,10 @@ from datetime import datetime
 
 import pytest
 
-from linxi import style_trials as trial
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Observation, Receipt, Setting
+from digitalhuman import style_trials as trial
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Observation, Receipt, Setting
 
 T=datetime(2026,12,15,12,5).timestamp()
 ART="最近做的是《窗前那座桥》。画了一幅雨停后的桥，用了 #83b3bb。"
@@ -197,7 +197,7 @@ def test_real_room_preempts_review_without_a_synthetic_chat_turn(setup,interrupt
         if interruption=="mic":b.floor(True)
         if interruption=="quiet":b.observe(Observation(kind="quiet",value="on",source="control"))
         if interruption=="input":
-            from linxi.protocol import Utterance
+            from digitalhuman.protocol import Utterance
             b.user(Utterance(text="我先忙去了，不用回复。"))
         if interruption=="privacy":b.settings(Setting(retain=False))
         await asyncio.wait_for(asyncio.gather(r.job,return_exceptions=True),.25)
@@ -303,7 +303,7 @@ def test_a_busy_cloud_does_not_block_the_local_scan_or_care_about_unconfirmed_li
 
 
 def test_truncated_assessment_reduces_payload_and_isolates_one_bad_sample(setup):
-    from linxi.cloud import IncompleteOutput
+    from digitalhuman.cloud import IncompleteOutput
     b,t,r=setup
     for i in range(5):
         exchange(b,"周末想去哪里？",f"还想再去第{i}家小店看看。","model")
@@ -315,7 +315,7 @@ def test_truncated_assessment_reduces_payload_and_isolates_one_bad_sample(setup)
         batches.append(len(items))
         if len(batches)<=3:
             raise IncompleteOutput("结果被截断")
-        assert all("第4家" not in x["林汐"] for x in items)
+        assert all("第4家" not in x["数字人"] for x in items)
         return {"issues":[]}
     b.model.api.complete=fail
     async def run():
@@ -361,7 +361,7 @@ def test_confirmed_opening_has_its_own_revision_and_private_or_cut_off_text_stay
 
 
 def test_review_distinguishes_surprise_and_concessions_from_actual_question_pressure():
-    from linxi.style_trials import detect
+    from digitalhuman.style_trials import detect
     assert not detect("我被录取了！","啊？看错了？那这次真录取啦？")
     assert not detect("我的猫找到了！","真的吗？？？")
     assert not detect("你怎么想？","爱是明明还在生你气，还是怕你挨饿。")
@@ -372,7 +372,7 @@ def test_review_distinguishes_surprise_and_concessions_from_actual_question_pres
 
 
 def test_mnemon_vetoes_one_loss_even_if_the_average_improves():
-    from linxi import extensions
+    from digitalhuman import extensions
     data=dict(model=dict(provider="deepseek",model="deepseek-flash",reasoningEffort="max"),
               cases=["a","b","c"],baseline=[[True,True,False,False]]*3)
     def audit(rows):
@@ -388,7 +388,7 @@ def test_mnemon_vetoes_one_loss_even_if_the_average_improves():
 
 @pytest.mark.parametrize("unavailable",[False,True])
 def test_three_votes_cannot_override_regression_or_missing_backtest(monkeypatch,unavailable):
-    from linxi import extensions
+    from digitalhuman import extensions
     process=extensions.process
     tested=[]
     def run(payload):

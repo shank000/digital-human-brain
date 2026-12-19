@@ -10,11 +10,11 @@ import sys
 import tempfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi import social, dialogue, living
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt, Utterance
+from digitalhuman.agent import Brain
+from digitalhuman import social, dialogue, living
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Utterance
 
 CASES=[
     ("两张照片","我拍了两张照片，却把最清晰的那张删了。","你更舍不得那张模糊的？","因为另一张拍下了他朝我跑来的那一瞬。"),

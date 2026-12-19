@@ -5,12 +5,12 @@ from datetime import datetime
 
 import pytest
 
-from linxi import phone
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Observation, ReadingFeedback, Receipt, Setting, Utterance
-from linxi.cloud import CloudError
-from linxi.cognition import context
+from digitalhuman import phone
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Observation, ReadingFeedback, Receipt, Setting, Utterance
+from digitalhuman.cloud import CloudError
+from digitalhuman.cognition import context
 
 BV="BV1a23456xyz"
 QUOTE="不同的水温会改变茶汤的滋味"

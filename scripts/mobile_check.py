@@ -23,7 +23,7 @@ from playwright.sync_api import sync_playwright,expect
 
 from browser_check import ROOT,isolated_server
 from duplex_check import Wire
-from linxi import live_voice,live_hearing,handset,server,voice
+from digitalhuman import live_voice,live_hearing,handset,server,voice
 import numpy as np
 
 
@@ -43,9 +43,9 @@ def local_tls(exe,folder,site,port):
     key=serialization.load_pem_private_key((folder/"tls.key").read_bytes(),password.encode())
     (folder/"tls.key").write_bytes(key.private_bytes(serialization.Encoding.PEM,serialization.PrivateFormat.PKCS8,serialization.NoEncryption()))
     env={k:v for k,v in os.environ.items() if k.upper() in ("WINDIR","PATH","SYSTEMROOT","TEMP","TMP","COMSPEC")}
-    env.update(LINXI_MOBILE_ORIGIN=site,LINXI_MOBILE_PORT=str(port),APPDATA=str(folder),HOME=str(folder),LOCALAPPDATA=str(folder))
+    env.update(DIGITALHUMAN_MOBILE_ORIGIN=site,DIGITALHUMAN_MOBILE_PORT=str(port),APPDATA=str(folder),HOME=str(folder),LOCALAPPDATA=str(folder))
     fixture=(ROOT/"deploy"/"Caddyfile.mobile").read_text("utf-8").replace(
-        "{$LINXI_MOBILE_ORIGIN} {","{$LINXI_MOBILE_ORIGIN} {\n    bind 127.0.0.1\n    tls tls.crt tls.key")
+        "{$DIGITALHUMAN_MOBILE_ORIGIN} {","{$DIGITALHUMAN_MOBILE_ORIGIN} {\n    bind 127.0.0.1\n    tls tls.crt tls.key")
     assert "bind 127.0.0.1" in fixture and "127.0.0.1:" in fixture and "8765" not in fixture
     (folder/"Caddyfile").write_text("{\n admin off\n auto_https off\n persist_config off\n servers {\n  protocols h1 h2\n }\n}\n"+fixture,"utf-8")
     ctx=ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
@@ -171,7 +171,7 @@ def main(exe,out,engine="chromium"):
                 code=owner.locator('.mobile-ticket strong').inner_text().replace(" ","")
                 assert len(code)==20
                 owner.keyboard.press("Escape")
-                resp=owner.request.put(desk+"/api/native-voice/key",data="sk-not-a-real-cloud-key",headers={"Origin":desk,"X-Linxi-Key":"native"})
+                resp=owner.request.put(desk+"/api/native-voice/key",data="sk-not-a-real-cloud-key",headers={"Origin":desk,"X-DigitalHuman-Key":"native"})
                 assert resp.ok,resp.status
                 # Only the short-lived local fixture has a self-signed certificate.
                 # Test WebKit in its own browser context; desktop stays in Chromium.
@@ -276,7 +276,7 @@ def main(exe,out,engine="chromium"):
                     pg.screenshot(path=out/"talk.png")
                 expect(owner.locator('#connection')).to_contain_text("手机在听")
                 assert owner.request.get(desk+"/api/state").json()["live"]["active"]
-                assert owner.request.delete(desk+"/api/mobile/pair",headers={"Origin":desk,"X-Linxi-Device":"mobile"}).ok
+                assert owner.request.delete(desk+"/api/mobile/pair",headers={"Origin":desk,"X-DigitalHuman-Device":"mobile"}).ok
                 expect(pg.locator('#code')).to_be_visible()
                 owner.wait_for_function("async()=>!(await(await fetch('/api/state')).json()).live.active")
                 assert pg.evaluate("async()=> (await fetch('/api/state')).status")==401

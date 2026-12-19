@@ -3,10 +3,10 @@ import asyncio
 import numpy as np
 import pytest
 
-from linxi import affect, mind, voice
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.threads import Moment
+from digitalhuman import affect, mind, voice
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.threads import Moment
 
 
 def test_sigh_depends_on_her_recent_concern_and_a_new_sense_of_relief():

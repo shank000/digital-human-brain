@@ -5,10 +5,10 @@ import json
 
 import pytest
 
-from linxi import adaptation, affect, company, extensions, growth, home, library, mind, phone, study
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Hearing, Receipt, Setting, Utterance
+from digitalhuman import adaptation, affect, company, extensions, growth, home, library, mind, phone, study
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Hearing, Receipt, Setting, Utterance
 
 NOW=datetime(2026,12,15,16).timestamp()
 
@@ -189,12 +189,12 @@ def test_hearing_recovery_requires_a_real_later_merged_transcript(b):
         b.stop()
         if task:
             await asyncio.gather(task,return_exceptions=True)
-    asyncio.run(utterance("林汐"))
+    asyncio.run(utterance("数字人"))
     assert replay(b)["hearing"]["stage"]=="trial"
     b.floor(True)
     b.acoustic(b.audio_turn,0,{"kind":"faint"},group=0)
     b.acoustic(b.audio_turn,1,{"kind":"speech"},group=0)
-    asyncio.run(utterance("林汐，在吗？"))
+    asyncio.run(utterance("数字人，在吗？"))
     assert replay(b)["hearing"]["stage"]=="kept"
 
 

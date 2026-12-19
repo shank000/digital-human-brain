@@ -11,14 +11,14 @@ from fastapi.testclient import TestClient
 import httpx
 import pytest
 
-from linxi import browse, dsh, library, phone, toolbox
-from linxi.agent import Brain
-from linxi.cloud import CloudError, DeepSeek, InvalidJSON, Moderated, public_url
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.documents import Attachment
-from linxi.protocol import Utterance
-from linxi.server import create_app
+from digitalhuman import browse, dsh, library, phone, toolbox
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import CloudError, DeepSeek, InvalidJSON, Moderated, public_url
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.documents import Attachment
+from digitalhuman.protocol import Utterance
+from digitalhuman.server import create_app
 
 NOW=datetime(2026,12,14,11,35).timestamp()
 SONG="你唱一遍周杰伦的《发如雪》，我就想听你哼一下调儿。"
@@ -86,7 +86,7 @@ def test_real_sdk_tool_manifest_is_bound_and_secret(monkeypatch,dialogue):
     threading.Thread(target=http.serve_forever,daemon=True).start()
     monkeypatch.setattr(dsh,"API",f"http://127.0.0.1:{http.server_port}")
     async def run():
-        mcp=MCPServer("linxi")
+        mcp=MCPServer("digitalhuman")
         @mcp.tool()
         async def room_view()->str:
             """Room context"""
@@ -102,7 +102,7 @@ def test_real_sdk_tool_manifest_is_bound_and_secret(monkeypatch,dialogue):
         assert payload["output_config"]["effort"]=="max" and trace["reasoning_effort"]=="max"
         assert path=="/anthropic/v1/messages" and payload["model"]=="deepseek-flash"
         manifest={tool["name"] for tool in payload["tools"]}
-        assert manifest==({"mcp__linxi__room_view","skill"} if dialogue else {"mcp__linxi__room_view"})
+        assert manifest==({"mcp__digitalhuman__room_view","skill"} if dialogue else {"mcp__digitalhuman__room_view"})
         if dialogue:
             import re
             listing=payload["messages"][-1]["content"][-1]["text"]
@@ -212,7 +212,7 @@ def test_interrupted_site_tool_never_commits_a_late_note(tmp_path):
 def test_no_skill_still_receives_live_context_and_can_inspect(tmp_path,monkeypatch):
     async def run():
         b=case(tmp_path)
-        monkeypatch.setattr("linxi.library.choose",lambda *_:[])
+        monkeypatch.setattr("digitalhuman.library.choose",lambda *_:[])
         async def read(history,brief,proactive=False):
             b.seen.append(json.loads(brief))
             return Decision(**{**REPLY,"say":"" if len(b.seen)==1 else "窗户关着呢。"},
@@ -337,7 +337,7 @@ def test_uploaded_evidence_only_through_explicit_local_form(tmp_path):
         assert "not_for_logging" not in str(state) and "test input" not in str(state)
 
 def test_phone_contrast_does_not_create_a_playback_claim_or_a_fake_outage():
-    from linxi import grounding,mind,rapport
+    from digitalhuman import grounding,mind,rapport
     scene={"当前实况":{"手机":{}}}
     prefix="不是上不了网呀，网好好的，标题也搜得到。"
     outline="问题是我这手机的声音传不来——网页上字能看，歌一放，我这边还是静悄悄。"

@@ -21,7 +21,7 @@ from websockets.asyncio.client import connect
 from websockets.exceptions import InvalidStatus
 
 def synthetic_input():
-    path = Path(tempfile.gettempdir()) / "linxi-voice-diagnostic-20261215-0848" / "utterance.wav"
+    path = Path(tempfile.gettempdir()) / "digitalhuman-voice-diagnostic-20261215-0848" / "utterance.wav"
     if not path.is_file():
         raise ValueError("找不到上一轮测试使用的合成试句，未连接计费。")
     with wave.open(str(path),"rb") as wav:
@@ -118,7 +118,7 @@ async def sample(key):
 def main():
     import io
     import wave
-    key = os.getenv("LINXI_QWEN_LIVE_KEY", "").strip()
+    key = os.getenv("DIGITALHUMAN_QWEN_LIVE_KEY", "").strip()
     print("合成试句试听（音频输入）。不使用麦克风、不保存密钥。若无免费额度，会话按时长收费。")
     key = key or getpass.getpass("输入刚才通过验证的按量 Key；不想试听可直接回车：").strip()
     if not key or key.startswith("sk-sp-"):

@@ -1,4 +1,4 @@
-"""Start/stop only the Linxi AVD or install a named official APK into it."""
+"""Start/stop only the DigitalHuman AVD or install a named official APK into it."""
 from pathlib import Path
 import subprocess
 import argparse
@@ -11,7 +11,7 @@ import time
 from zipfile import ZipFile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.android import ADB,AVDS,device_name,EMULATOR,PORT,SDK,SERIAL,PACKAGES,INSTALLABLE,FRAMECHECK,adb,env,owned,run,shell
+from digitalhuman.android import ADB,AVDS,device_name,EMULATOR,PORT,SDK,SERIAL,PACKAGES,INSTALLABLE,FRAMECHECK,adb,env,owned,run,shell
 
 
 def initialize(api):
@@ -74,7 +74,7 @@ def boot(visible,gpu,memory,*,api,kernel=False,accel="on",file_ram=False,chinese
     if ready():
         if device_name()!=AVD:
             raise SystemExit("另一个版本的专属设备正在运行。先用 stop 正常退出，再切换版本。")
-        print("林汐的安卓已就绪。")
+        print("数字人的安卓已就绪。")
         return
     with socket.socket() as check:
         if check.connect_ex(("127.0.0.1",PORT))==0:
@@ -119,7 +119,7 @@ def boot(visible,gpu,memory,*,api,kernel=False,accel="on",file_ram=False,chinese
 
 def install(app):
     if not ready():
-        raise SystemExit("没有找到已启动的林汐安卓。")
+        raise SystemExit("没有找到已启动的数字人安卓。")
     api=int(shell("getprop","ro.build.version.sdk"))
     variant="bili64" if app=="bili" and api>=34 else app
     file=SDK/"packages"/(variant+".apk")
@@ -172,4 +172,4 @@ if __name__=="__main__":
         if owned():
             print(adb("emu","kill").decode("utf8","replace").strip())
     else:
-        print("林汐安卓已启动" if ready() else "设备未就绪")
+        print("数字人安卓已启动" if ready() else "设备未就绪")

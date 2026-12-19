@@ -16,10 +16,10 @@ import numpy as np
 from playwright.sync_api import sync_playwright,expect
 
 from browser_check import isolated_server
-from linxi import cloud,server,voice,study,rehearsal
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.store import compact
+from digitalhuman import cloud,server,voice,study,rehearsal
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.store import compact
 
 
 def seed(path,clock):
@@ -87,8 +87,8 @@ def run(out):
                 errors=[]
                 pg.on("pageerror",lambda e:errors.append(str(e)))
                 pg.set_default_timeout(10500)
-                pg.add_init_script("""localStorage.setItem("linxi-cloud-audio","on")
-                localStorage.setItem("linxi-speaker","stella")
+                pg.add_init_script("""localStorage.setItem("digitalhuman-cloud-audio","on")
+                localStorage.setItem("digitalhuman-speaker","stella")
                 const start=AudioBufferSourceNode.prototype.start
                 window.voices=[]
                 AudioBufferSourceNode.prototype.start=function(at,...rest){

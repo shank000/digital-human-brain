@@ -5,12 +5,12 @@ from datetime import datetime
 
 import pytest
 
-from linxi import ambition, home, phone
-from linxi.agent import Brain
-from linxi.cloud import CloudError
-from linxi.cognition import context
-from linxi.config import Config
-from linxi.protocol import Receipt, Setting, Utterance
+from digitalhuman import ambition, home, phone
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import CloudError
+from digitalhuman.cognition import context
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Setting, Utterance
 
 
 START=datetime(2026,12,13,10,15).timestamp()

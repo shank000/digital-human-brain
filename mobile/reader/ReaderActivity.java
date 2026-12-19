@@ -1,4 +1,4 @@
-package cn.linxi.reader;
+package cn.digitalhuman.reader;
 
 import android.app.Activity;
 import android.content.Intent;

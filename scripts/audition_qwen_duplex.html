@@ -1,14 +1,14 @@
-<!doctype html><html lang=zh-CN><meta charset=utf-8><title>林汐 · 千问 4.0 全双工测试</title>
+<!doctype html><html lang=zh-CN><meta charset=utf-8><title>数字人 · 千问 4.0 全双工测试</title>
 <style>body{font:18px system-ui;margin:48px auto;max-width:720px;padding:0 20px}button{font:inherit;padding:.5em 1em}pre{white-space:pre-wrap;color:#456}</style>
 <h1>千问 Audio 4.0 · 全双工测试</h1>
 <p>点开始才开麦，语音实时发给千问，本页不保存。每轮最长 60 秒，静音也计时。建议戴耳机，避免把扬声器声音送回麦克风。这一轮只测千问，不调用 DeepSeek。</p>
 <button id=start>开始测试</button> <button id=stop disabled>结束</button>
 <p id=status>尚未打开麦克风。</p><p>试一件事：等它正在回答时说「你先等等」，停一下。理想表现是收住旧回答，顶多回一句「好，你说」，就把话让给你。然后你再说「我改后天了」。</p>
-<label>对照路径：<select id=path><option value=raw>千问原声</option><option value=linxi>林汐音色处理</option></select></label>
-<p id=metrics>尚无播放统计。</p><p>只在页面统计帧数和声音间隙，不保存录音。音色对照共用同一套流式播放，暂未接入林汐的情绪状态。</p>
+<label>对照路径：<select id=path><option value=raw>千问原声</option><option value=digitalhuman>数字人音色处理</option></select></label>
+<p id=metrics>尚无播放统计。</p><p>只在页面统计帧数和声音间隙，不保存录音。音色对照共用同一套流式播放，暂未接入数字人的情绪状态。</p>
 <pre id=words></pre>
 <script type=module>
-import {voiceTone} from '/linxi-voice.js';
+import {voiceTone} from '/digitalhuman-voice.js';
 'use strict';
 const $=x=>document.getElementById(x);
 let ctx,stream,ws,node,source,tone,stats,ready=false,playing=new Set(),next=0,run=0;
@@ -32,7 +32,7 @@ $('start').onclick=async()=>{
  $('start').disabled=true;$('stop').disabled=false;$('words').textContent='';$('status').textContent='正在请求麦克风权限…';
  try{
   ctx=new AudioContext();await ctx.resume();if(token!==run)return;
-  tone=voiceTone(ctx,$('path').value==='linxi'?'close':'raw',ctx.destination);
+  tone=voiceTone(ctx,$('path').value==='digitalhuman'?'close':'raw',ctx.destination);
   const mic=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true}});
   if(token!==run){mic.getTracks().forEach(t=>t.stop());return}
   stream=mic;

@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="cn.linxi.room" android:versionCode="1" android:versionName="1.0">
+    package="cn.digitalhuman.room" android:versionCode="1" android:versionName="1.0">
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
@@ -11,9 +11,9 @@
     <queries><package android:name="com.tailscale.ipn" /></queries>
     <application android:allowBackup="false" android:usesCleartextTraffic="false"
         android:networkSecurityConfig="@xml/room_network"
-        android:theme="@style/Theme" android:label="林汐" android:icon="@drawable/mark"
+        android:theme="@style/Theme" android:label="数字人" android:icon="@drawable/mark"
         android:hardwareAccelerated="true">
-        <activity android:name="cn.linxi.companion.ScanActivity" android:exported="false"
+        <activity android:name="cn.digitalhuman.companion.ScanActivity" android:exported="false"
             android:screenOrientation="portrait"/>
         <activity android:name=".RoomActivity" android:exported="true" android:launchMode="singleTop"
             android:configChanges="keyboard|keyboardHidden|screenSize|orientation|smallestScreenSize"

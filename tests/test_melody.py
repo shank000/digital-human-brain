@@ -8,10 +8,10 @@ import pyworld as pw
 import pytest
 from fastapi.testclient import TestClient
 
-from linxi import melody, scores, song, voice
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.server import create_app
+from digitalhuman import melody, scores, song, voice
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.server import create_app
 
 SCORE=[(51,320),(55,290),(56,340),(60,415),(58,493),(55,540),
        (0,248),(53,387),(58,325),(56,320),(55,450),(53,403),(51,841)]
@@ -129,7 +129,7 @@ def test_learning_through_browser_api_survives_restart_and_never_sends_listener_
             body=dict(text=a["args"]["text"],performance=aid,cues=True)
             assert c.post("/api/voice/stream",json=dict(text=body["text"])).status_code==409
             r=c.post("/api/voice/stream",json=body)
-            assert r.headers["X-Linxi-Audio"]=="song"
+            assert r.headers["X-DigitalHuman-Audio"]=="song"
             frames=[json.loads(row) for row in r.iter_lines()]
             assert frames[-1]=={"done":True}
             assert sum(len(base64.b64decode(row["pcm"])) for row in frames if "pcm" in row)>190000
@@ -148,7 +148,7 @@ def test_learning_through_browser_api_survives_restart_and_never_sends_listener_
 
 
 def test_only_notes_and_words_are_learnt_and_private_scores_are_temporary(tmp_path):
-    from linxi.store import Store
+    from digitalhuman.store import Store
     store=Store(tmp_path/"private.db")
     try:
         book=melody.Book(store)

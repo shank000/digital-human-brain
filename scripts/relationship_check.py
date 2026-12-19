@@ -16,14 +16,14 @@ import tempfile
 import time
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi import dialogue, rapport
-from linxi.config import Config
-from linxi.protocol import Receipt, Utterance
+from digitalhuman.agent import Brain
+from digitalhuman import dialogue, rapport
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Utterance
 
 # Fixed before running. Each line is a distinct user turn. No expected script.
 DAYS=[
-"""林汐，你听说过用声音做地图吗？
+"""数字人，你听说过用声音做地图吗？
 我最近在画一条没有地名的路。
 我给这张声音地图取名叫「松针小路」。
 它的第一段是我外公修收音机时拧旋钮的声音。

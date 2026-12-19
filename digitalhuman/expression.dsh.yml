@@ -1,0 +1,15 @@
+# Conversation sessions only. No user, project, or bundled skill directories.
+- insert:
+    - id: digitalhuman-skill-registry
+      name: '@deepseek-ai/dsh-skill'
+    - id: digitalhuman-skill-library
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        includeDefaultRoots: false
+        watch: false
+        customSkillDirs:
+          - !!js process.env.DIGITALHUMAN_STYLE_DIR
+    - id: digitalhuman-skill-reader
+      name: '@deepseek-ai/dsh-tool-skill'
+      config:
+        excludedSkills: [diagnose-windows-sandbox-acl]

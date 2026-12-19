@@ -1,4 +1,4 @@
-package cn.linxi.framecheck;
+package cn.digitalhuman.framecheck;
 
 import android.accessibilityservice.AccessibilityServiceInfo;
 import android.app.UiAutomation;
@@ -18,7 +18,7 @@ public final class Preview extends FrameCheck {
     private boolean permitted() {
         return ("tv.danmaku.bili".equals(app)
             || "com.zhihu.android".equals(app) || "com.zhihu.android.lite".equals(app)
-            || "com.ss.android.ugc.aweme.mobile".equals(app) || "cn.linxi.reader".equals(app)
+            || "com.ss.android.ugc.aweme.mobile".equals(app) || "cn.digitalhuman.reader".equals(app)
             || "com.google.android.deskclock".equals(app) || "com.google.android.calculator".equals(app)
             || "com.google.android.youtube".equals(app) || "com.google.android.apps.youtube.music".equals(app)
             || "org.fdroid.fdroid".equals(app)
@@ -31,7 +31,7 @@ public final class Preview extends FrameCheck {
         try {
             if (!"ranchu".equals(Build.HARDWARE)) throw new SecurityException();
             if (!permitted()) {
-                result.putString("linxi_view","unsupported");
+                result.putString("digitalhuman_view","unsupported");
                 sendStatus(1,result);
                 return;
             }
@@ -50,15 +50,15 @@ public final class Preview extends FrameCheck {
                     try { check=snapshot(probe); }
                     catch (IllegalStateException switched) { check="changing"; }
                 }
-                result.putString("linxi_view",check);
+                result.putString("digitalhuman_view",check);
                 sendStatus(1,result);
                 if (single || "changing".equals(check) || "unreadable".equals(check)) break;
             }
         } catch (SecurityException denied) {
-            result.putString("linxi_view","private");
+            result.putString("digitalhuman_view","private");
             sendStatus(1,result);
         } catch (Exception changed) {
-            result.putString("linxi_view","unreadable");
+            result.putString("digitalhuman_view","unreadable");
             sendStatus(1,result);
         } finally {
             finish(-1,new Bundle());

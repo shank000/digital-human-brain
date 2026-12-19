@@ -21,7 +21,7 @@ async function request(route='',body){
   const opts={cache:'no-store'}
   if(body!==undefined){
     opts.method='POST'
-    opts.headers={'Content-Type':'application/json','X-Linxi-Creator':'owner'}
+    opts.headers={'Content-Type':'application/json','X-DigitalHuman-Creator':'owner'}
     opts.body=JSON.stringify(body)
   }
   const res=await fetch('/api/creator'+route,opts)

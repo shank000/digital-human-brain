@@ -9,11 +9,11 @@ import sys
 import tempfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi import mind,pocket
-from linxi.cloud import CloudError
-from linxi.threads import Moment
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman import mind,pocket
+from digitalhuman.cloud import CloudError
+from digitalhuman.threads import Moment
 
 
 CONDITIONS=[

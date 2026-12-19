@@ -12,11 +12,11 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import perception,voice
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.cognition import Cognition
-from linxi.protocol import Receipt, Utterance
+from digitalhuman import perception,voice
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.cognition import Cognition
+from digitalhuman.protocol import Receipt, Utterance
 
 
 async def verify(args):
@@ -74,7 +74,7 @@ async def verify(args):
                 result["latency"]={"n":len(lat),"median":statistics.median(lat),"min":min(lat),"max":max(lat)}
                 print(result["latency"])
             if args.speech:
-                for speaker,line in [("stella","你好，我是林汐。窗外好像在下雨。"),("tide","明天下午三点提醒我浇花。")]:
+                for speaker,line in [("stella","你好，我是数字人。窗外好像在下雨。"),("tide","明天下午三点提醒我浇花。")]:
                     start=time.monotonic()
                     chunks=[]
                     async for block in model.api.speech(line,speaker):
@@ -91,7 +91,7 @@ async def verify(args):
                     if args.samples:
                         (out/(speaker+"-sample.wav")).write_bytes(audio)
             if args.vision:
-                data=(ROOT/"web"/"assets"/"linxi.png").read_bytes()
+                data=(ROOT/"web"/"assets"/"digitalhuman.png").read_bytes()
                 scene=await perception.see(model.api,perception.image_input(data))
                 result["vision"]=scene
                 print("测试肖像",scene["summary"])

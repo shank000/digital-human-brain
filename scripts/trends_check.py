@@ -12,10 +12,10 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import phone, trends
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt, Utterance
+from digitalhuman import phone, trends
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Utterance
 
 EXAMPLES={"赞叹":"我把那幅大画完成了，朋友都说好看！","惊喜":"哇塞，没想到雨后的阳光照出了两道彩虹！",
           "好笑":"哈哈哈，猫坐在笔记本上把自己发给了同事。","共鸣":"这也太真实了，周五下班前的十分钟真长。",

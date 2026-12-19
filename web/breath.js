@@ -73,7 +73,7 @@ export function bodyAudio({permitted,soundscape,output,motion,load=async(ctx,nam
     const ticket=serial
     pendingLead=lead;pendingThought=thought
     let clip
-    try{clip=await buffer(ctx,key)}catch(e){console.warn('林汐动作音未加载',e.message);return false}
+    try{clip=await buffer(ctx,key)}catch(e){console.warn('数字人动作音未加载',e.message);return false}
     finally{if(ticket===serial)pendingLead=pendingThought=false}
     if(ticket!==serial||ctx.state!=='running'||!permitted(kind,lead,thought))return false
     const latency=ctx.currentTime-start

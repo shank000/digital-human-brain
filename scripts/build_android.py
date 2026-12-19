@@ -20,7 +20,7 @@ from zipfile import ZipFile,ZipInfo,ZIP_STORED,ZIP_DEFLATED
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import protected
+from digitalhuman import protected
 
 SDK=ROOT/"var"/"android-dev"
 BIN=SDK/"jdk"/"jdk-17.0.21.1+2"/"bin"
@@ -88,10 +88,10 @@ def tools(sdk_variant,offline):
 def run(*args,secret=None,quiet=False):
     env=os.environ.copy()
     for key in list(env):
-        if "DEEPSEEK" in key.upper() or key in ("JAVA_TOOL_OPTIONS","_JAVA_OPTIONS","JDK_JAVA_OPTIONS","LINXI_STORE_PASS"):
+        if "DEEPSEEK" in key.upper() or key in ("JAVA_TOOL_OPTIONS","_JAVA_OPTIONS","JDK_JAVA_OPTIONS","DIGITALHUMAN_STORE_PASS"):
             env.pop(key)
     if secret:
-        env["LINXI_STORE_PASS"]=secret
+        env["DIGITALHUMAN_STORE_PASS"]=secret
     # Some aapt2 builds misread non-ASCII absolute paths on Windows.
     cmd=[str(args[0]),*(os.path.relpath(v,SDK) if isinstance(v,Path) else str(v) for v in args[1:])]
     if Path(cmd[0]).name in ('javac.exe','keytool.exe'):
@@ -101,18 +101,18 @@ def run(*args,secret=None,quiet=False):
 
 
 def sign(scratch):
-    key=SDK/"linxi.p12"
+    key=SDK/"digitalhuman.p12"
     pw=SDK/"signing.dpapi"
-    label="Linxi Android signing"
+    label="DigitalHuman Android signing"
     if key.exists()!=pw.exists():
-        raise RuntimeError("签名文件不完整。请恢复原 linxi.p12 与 signing.dpapi，不能覆盖旧签名。")
+        raise RuntimeError("签名文件不完整。请恢复原 digitalhuman.p12 与 signing.dpapi，不能覆盖旧签名。")
     if key.exists():
         secret=protected.unprotect(pw.read_bytes(),label).decode()
     else:
         secret=secrets.token_urlsafe(39)
         run(BIN/"keytool.exe","-J-Xmx108m","-genkeypair","-keystore",scratch/key.name,
-            "-storetype","PKCS12","-storepass:env","LINXI_STORE_PASS","-alias","linxi",
-            "-keyalg","RSA","-keysize","3072","-validity","9000","-dname","CN=Linxi Companion",
+            "-storetype","PKCS12","-storepass:env","DIGITALHUMAN_STORE_PASS","-alias","digitalhuman",
+            "-keyalg","RSA","-keysize","3072","-validity","9000","-dname","CN=DigitalHuman Companion",
             "-noprompt",secret=secret)
         sealed=protected.protect(secret.encode(),label)
         with pw.open("xb") as f:
@@ -159,7 +159,7 @@ def compile_app(tmp,app_id):
     run(aapt,"compile","--dir",MOBILE/"res","-o",tmp/"res.zip")
     run(aapt,"link","-I",android,"--manifest",tmp/"AndroidManifest.xml","--java",java,
         "--auto-add-overlay","-o",tmp/"linked.apk",tmp/"res.zip")
-    build="package cn.linxi.companion;\npublic final class BuildInfo { public static final String APP_ID=\""+app_id+"\"; }\n"
+    build="package cn.digitalhuman.companion;\npublic final class BuildInfo { public static final String APP_ID=\""+app_id+"\"; }\n"
     if not app_id:
         build+="final class WxShare { static boolean send(android.content.Context c,boolean m,String b,String id){return false;} }\n"
     (java/"BuildInfo.java").write_text(build,encoding="utf8")
@@ -208,17 +208,17 @@ def compile_dex(tmp,classes,libs,*,helper=None):
                 assert offset%4==0 and entry.compress_type==ZIP_STORED
     meta=run(aapt,"dump","badging",final,quiet=True).decode("utf8")
     if helper:
-        assert f"package: name='cn.linxi.{helper}'" in meta
+        assert f"package: name='cn.digitalhuman.{helper}'" in meta
         if helper=="room":
-            assert "launchable-activity: name='cn.linxi.room.RoomActivity'" in meta
+            assert "launchable-activity: name='cn.digitalhuman.room.RoomActivity'" in meta
             assert "android.permission.INTERNET" in meta and "android.permission.RECORD_AUDIO" in meta
         elif helper=="reader":
             assert "android.permission.INTERNET" in meta
         else:
             assert "uses-permission:" not in meta and "launchable-activity:" not in meta
         return final
-    assert "package: name='cn.linxi.companion'" in meta
-    assert "launchable-activity: name='cn.linxi.companion.MainActivity'" in meta
+    assert "package: name='cn.digitalhuman.companion'" in meta
+    assert "launchable-activity: name='cn.digitalhuman.companion.MainActivity'" in meta
     assert "minSdkVersion:'26'" in meta and "targetSdkVersion:'35'" in meta
     print(meta.splitlines()[0],flush=True)
     return final
@@ -232,7 +232,7 @@ if __name__=="__main__":
     helpers.add_argument("--framecheck",action="store_true",help="构建专属模拟器上的一次性动态读屏测试")
     p.add_argument("--check-sdk-source",action="store_true",help="Compile optional OpenSDK path without installing or distributing it.")
     args=p.parse_args()
-    app_id=os.environ.get("LINXI_WX_APP_ID","").strip()
+    app_id=os.environ.get("DIGITALHUMAN_WX_APP_ID","").strip()
     if app_id and not re.fullmatch("wx[0-9a-zA-Z]{16}",app_id):
         raise RuntimeError("请核对微信开放平台的 Android AppID。不要填写 AppSecret。")
     if sys.platform!="win32":
@@ -249,7 +249,7 @@ if __name__=="__main__":
             raise SystemExit(0)
         file=compile_app(Path(folder),app_id or ("unregistered-build-check" if args.check_sdk_source else ""))
         if not args.check_sdk_source:
-            out=ROOT/"dist"/"林汐随身.apk"
+            out=ROOT/"dist"/"数字人随身.apk"
             out.parent.mkdir(exist_ok=True,parents=True)
             shutil.copyfile(file,out)
             out.with_suffix(".apk.sha256").write_text(sha(out)+"  "+out.name+"\n",encoding="utf8")

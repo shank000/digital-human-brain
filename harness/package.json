@@ -1,5 +1,5 @@
 {
-  "name": "linxi-deepseek-runtime",
+  "name": "digitalhuman-deepseek-runtime",
   "version": "0.3.0-rc.2",
   "private": true,
   "dependencies": {

@@ -54,7 +54,7 @@
     "path": "apps/memos-local-openclaw/skill/memos-memory-guide/SKILL.md",
     "sha256": "3c131ce68982846aad0f2b1f68c15a569ea5f71a44246a9d1f742510dac52a74",
     "license": "licenses/memos-guide.txt",
-    "use": "机制参考，技能说明针对林汐重写"
+    "use": "机制参考，技能说明针对数字人重写"
   },
   "dsh-cortex": {
     "repository": "DSH-Cortex-Lab/DSH-Cortex",
@@ -62,7 +62,7 @@
     "path": "README.md",
     "sha256": "7e55bcd391ae38cf7f85d6d01bdf94959e26ba2b471bd1bb77318d433bf81565",
     "license": "licenses/dsh-cortex.txt",
-    "use": "机制参考，技能说明针对林汐重写"
+    "use": "机制参考，技能说明针对数字人重写"
   },
   "dsh-memory-pro": {
     "repository": "QIANLING-0831/dsh-memory-pro",
@@ -70,7 +70,7 @@
     "path": "README.md",
     "sha256": "41b366b9a689e50e7a21404887ce770fa5cd7599df07f516c1e5d7ca3ee7a5dd",
     "license": "licenses/dsh-memory-pro.txt",
-    "use": "机制参考，技能说明针对林汐重写"
+    "use": "机制参考，技能说明针对数字人重写"
   },
   "affective-astrbot": {
     "repository": "qsbb/astrbot_plugin_relationship",
@@ -78,7 +78,7 @@
     "path": "README.md",
     "sha256": "3c0eb8751c93d36af1592bdcd47ab5de4c51342dd48ff4790c7883d0652f1731",
     "license": "licenses/affective-astrbot.txt",
-    "use": "机制参考，技能说明针对林汐重写"
+    "use": "机制参考，技能说明针对数字人重写"
   },
   "natural-talk": {
     "repository": "chengzhi-c/natural-talk",
@@ -100,7 +100,7 @@
     "path": "skills/rsi/SKILL.md",
     "sha256": "b548aff35455b7a149b0fb3b0934aca561e468b6211081c92f75992ce6d6153b",
     "license": "licenses/dsh-rsi.txt",
-    "use": "仅载入受限模块，场景说明为林汐重写"
+    "use": "仅载入受限模块，场景说明为数字人重写"
   },
   "dsh-emotion-engine": {
     "repository": "OrdinaryTu/dsh-emotion-engine",
@@ -108,7 +108,7 @@
     "path": "engine.js",
     "sha256": "59d4b3814237c0c64954a1ce80a35bb02a3efa57620de0f0a00c01fefd6e98d3",
     "license": "licenses/dsh-emotion-engine.txt",
-    "use": "仅载入受限模块，场景说明为林汐重写"
+    "use": "仅载入受限模块，场景说明为数字人重写"
   },
   "self-improvement-loops": {
     "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
@@ -125,7 +125,7 @@
     "sha256": "c5492cc51a42d231e2843b55851104868a2221a659db108530b228eed0c03af3",
     "license": "licenses/continuous-learning-v2.txt",
     "version": "2.1.0",
-    "use": "按原方法为林汐重写。只加载项目内的中文技能，不执行上游钩子。"
+    "use": "按原方法为数字人重写。只加载项目内的中文技能，不执行上游钩子。"
   },
   "claudeception": {
     "repository": "blader/Claudeception",
@@ -134,7 +134,7 @@
     "sha256": "a2b636da2fc3464bf1cc7078a8753416188d6d5c798f540e81620a6e634b0067",
     "license": "licenses/claudeception.txt",
     "version": "3.0.0",
-    "use": "按原方法为林汐重写。只加载项目内的中文技能，不执行上游钩子。"
+    "use": "按原方法为数字人重写。只加载项目内的中文技能，不执行上游钩子。"
   },
   "reme-memory": {
     "repository": "agentscope-ai/ReMe",

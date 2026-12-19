@@ -6,10 +6,10 @@ import random
 
 import pytest
 
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.cognition import Decision
-from linxi.protocol import Receipt,Utterance,Reminder
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.cognition import Decision
+from digitalhuman.protocol import Receipt,Utterance,Reminder
 
 
 BASE=datetime(2026,12,15,12,28,19).timestamp()

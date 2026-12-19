@@ -12,10 +12,10 @@ import httpx
 import pytest
 from PIL import Image
 
-from linxi import craft,enactment,source_study,workbench,workshop
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
+from digitalhuman import craft,enactment,source_study,workbench,workshop
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
 
 
 TIMER={"title":"往返计时","x":"2*pi*sqrt(u/100/9.81)*t"}

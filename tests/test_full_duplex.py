@@ -5,7 +5,7 @@ from fastapi import FastAPI
 from fastapi.testclient import TestClient
 import httpx
 
-from linxi import full_duplex as live
+from digitalhuman import full_duplex as live
 
 ORIGIN = "http://127.0.0.1:8765"
 HEADERS = {"Origin": ORIGIN}

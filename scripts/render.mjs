@@ -2,7 +2,7 @@
 async ({rows,levels,segments,fps})=>{
   const {performanceTrack}=await import('./portrait.js')
   const {anime}=await import('./anime.js')
-  const [room,actor,mark]=await Promise.all(['assets/rain-studio.png','assets/linxi-ginkgo.png','mark.svg'].map(async path=>{
+  const [room,actor,mark]=await Promise.all(['assets/rain-studio.png','assets/digitalhuman-ginkgo.png','mark.svg'].map(async path=>{
     const image=new Image()
     image.src='./'+path
     await image.decode()
@@ -70,8 +70,8 @@ async ({rows,levels,segments,fps})=>{
     g.fillStyle=tint;g.fillRect(0,0,1280,720)
     g.fillStyle=shadow;g.fillRect(0,0,1280,720)
     g.drawImage(mark,46,38,38,38)
-    label('林 汐',96,67,23,'#fff1e3',true)
-    label('L I N X I',169,66,13,'#ffe2c0',true)
+    label('数 字 人',96,67,23,'#fff1e3',true)
+    label('D I G I T A L  H U M A N',169,66,13,'#ffe2c0',true)
     label(r.day?'她 的 日 常   /   回 放':'动 漫 互 动 回 放',776,69,16,'#ecd9c5')
     label('0'+(index+1)+'   /   0'+rows.length,1138,69,15,'#dbd1c4')
     g.fillStyle='#ffffff42';g.fillRect(776,96,437,1)
@@ -88,7 +88,7 @@ async ({rows,levels,segments,fps})=>{
       const h=2+(.3+Math.sin(i*13-t*8)**2)*(3+energy*24)
       g.fillStyle='#ffcca2';g.fillRect(777+i*4.5,344-h/2,2.1,h)
     }
-    label('林汐',836,350,19,'#ffcca2',true)
+    label('数字人',836,350,19,'#ffcca2',true)
     const subtitle=mode==='reading'?'读一条关于「'+r.topic+'」的视频简介':mode==='sleep'?'睡着了…':speaking||mode==='end'?r.reply:mode==='think'?'在想你刚才说的话':mode==='quiet'&&!r.holding?'看向窗外':'在听'
     if(show){
       g.globalAlpha=(speaking||mode==='think')?Math.min(1,.25+age*6):1

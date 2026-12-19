@@ -5,7 +5,7 @@ import time
 
 import pytest
 
-from linxi import android, market, navigation
+from digitalhuman import android, market, navigation
 from scripts.market_catalog import select
 
 
@@ -28,7 +28,7 @@ def first():
 
 
 @pytest.mark.parametrize("line,move,query",[
-    ("林汐，打开手机里的应用市场","open",""),
+    ("数字人，打开手机里的应用市场","open",""),
     ("打开F-Droid","open",""),
     ("去应用市场搜一下节拍器","catalog","节拍器"),
     ("去应用商店看看","catalog",""),
@@ -106,9 +106,9 @@ def test_signature_descriptor_requires_pinned_signer_timestamp_and_filename(monk
 
 def test_only_project_owned_unattended_emulator(tmp_path,monkeypatch):
     monkeypatch.setattr(android,"SDK",tmp_path)
-    monkeypatch.setattr(android,"device_name",lambda:"Linxi")
+    monkeypatch.setattr(android,"device_name",lambda:"DigitalHuman")
     with pytest.raises(market.MarketError):market.download(first(),lambda:True)
-    monkeypatch.setattr(android,"device_name",lambda:"Linxi14")
+    monkeypatch.setattr(android,"device_name",lambda:"DigitalHuman14")
     (tmp_path/"owner-review").touch()
     with pytest.raises(market.MarketError):market.download(first(),lambda:True)
     (tmp_path/"owner-review").unlink()

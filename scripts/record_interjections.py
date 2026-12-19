@@ -11,7 +11,7 @@ import numpy as np
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import qwen_voice as q, vocal_bank, voice
+from digitalhuman import qwen_voice as q, vocal_bank, voice
 
 READINGS={
     "想词":("话说到嘴边在找词，声音放低，末尾轻轻悬住",.97),

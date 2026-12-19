@@ -3,10 +3,10 @@ import asyncio
 import json
 
 import pytest
-from linxi import melody,scores,song
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Utterance
+from digitalhuman import melody,scores,song
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance
 
 
 def selection(text,previous=()):

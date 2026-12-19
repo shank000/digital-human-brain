@@ -2,11 +2,11 @@
 import json
 import pytest
 
-from linxi import affect, dialogue, grounding, mind, voice
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Setting
-from linxi.threads import Moment
+from digitalhuman import affect, dialogue, grounding, mind, voice
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Setting
+from digitalhuman.threads import Moment
 
 
 def response(**overrides):
@@ -119,8 +119,8 @@ def test_no_invented_shared_biography_and_yield_after_a_request_to_wait():
     assert not att.holding and not att.stance
 
 def test_room_weather_is_deliberately_small_and_never_overrides_sensors(tmp_path):
-    from linxi import world
-    from linxi.protocol import Observation
+    from digitalhuman import world
+    from digitalhuman.protocol import Observation
     t=[1797170000]
     b=Brain(Config(db=tmp_path/"weather.db",model=""),lambda:t[0])
     b.subscribe()
@@ -224,7 +224,7 @@ def test_emotional_memory_is_attached_to_evidence_not_replayed_as_a_live_hurt(tm
 
 
 def test_concurrent_goals_change_allowed_actions_without_authorizing_impossible_ones(tmp_path):
-    from linxi import home
+    from digitalhuman import home
     class Options:
         def choices(self,names,values):
             self.weights=dict(zip(names,values))
@@ -260,9 +260,9 @@ def test_room_state_alone_is_not_an_autobiographical_event():
     assert check(claim)
 
 def test_weather_and_window_sensor_cannot_support_other_observations(tmp_path):
-    from linxi import grounding
-    from linxi.config import Config
-    from linxi.agent import Brain
+    from digitalhuman import grounding
+    from digitalhuman.config import Config
+    from digitalhuman.agent import Brain
     b=Brain(Config(db=tmp_path/"room.db",model=""))
     try:
         def check(text):
@@ -315,7 +315,7 @@ def test_different_control_over_similar_fear_changes_what_comes_out():
 
 def test_intonation_controls_move_the_voice_differently():
     import numpy as np
-    from linxi.prosody import bearing
+    from digitalhuman.prosody import bearing
     dry=bearing(1.7,.45,"反讽",{},1.,0)
     stern=bearing(1.7,.45,"严肃",{},1.,0)
     assert np.ptp(dry[0])>np.ptp(stern[0])*2

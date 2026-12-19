@@ -16,7 +16,7 @@ def run(out,line,delay=0):
     timing=nullcontext()
     if delay:
         import asyncio
-        from linxi.cognition import Cognition
+        from digitalhuman.cognition import Cognition
         method=Cognition.decide
         async def postponed(self,*args,**kw):
             await asyncio.sleep(delay)
@@ -57,7 +57,7 @@ def run(out,line,delay=0):
               beats.push({id:a.id,kind:a.kind,source:a.args.source,time:performance.now()})
          })}
         }
-        localStorage.setItem('linxi-cloud-audio','on')""")
+        localStorage.setItem('digitalhuman-cloud-audio','on')""")
         page.goto(url,wait_until="networkidle")
         expect(page.locator("#connection")).to_contain_text("Flash 在线",timeout=17000)
         page.fill("#input",line)

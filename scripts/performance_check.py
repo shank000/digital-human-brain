@@ -8,7 +8,7 @@ import time
 
 from browser_check import isolated_server, ROOT
 from playwright.sync_api import sync_playwright,expect
-from linxi.store import Store
+from digitalhuman.store import Store
 
 CASES=[
     ("重来", "你重来一遍。", "h-star"),
@@ -32,7 +32,7 @@ def run(output,hour):
         def clock():
             return datetime(2026,12,14,hour,23).timestamp()+time.monotonic()-t0
         path=Path(lab)/"trial.db"
-        from linxi import mind
+        from digitalhuman import mind
         store=Store(path)
         state=mind.initial(clock()-90)
         with store.db:

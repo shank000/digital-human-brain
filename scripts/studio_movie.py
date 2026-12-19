@@ -18,7 +18,7 @@ from browser_check import ROOT,isolated_server
 
 # Tee only the WebAudio destination in the isolated page. Leave playback untouched.
 TAP=r"""(()=>{
-  localStorage.setItem('linxi-cloud-audio','on')
+  localStorage.setItem('digitalhuman-cloud-audio','on')
   const connect=AudioNode.prototype.connect
   let recorder,start,chunks=[],dest
   AudioNode.prototype.connect=function(...args){
@@ -30,7 +30,7 @@ TAP=r"""(()=>{
         dest=ctx.createMediaStreamDestination()
         if(window.virtualMic){
           // Mix only the synthetic test participant into the evidence track.
-          // Linxi's part is tapped after the worklet's speaker gate.
+          // DigitalHuman's part is tapped after the worklet's speaker gate.
           const user=ctx.createMediaStreamSource(window.virtualMic.stream)
           const volume=ctx.createGain()
           volume.gain.value=8
@@ -133,12 +133,12 @@ def film(url,folder,args):
             page.wait_for_timeout(5150)
             start()
             s=until(lambda s:bool(s["state"]["life"].get("last_yawn")),25)
-            mark("林汐打哈欠")
+            mark("数字人打哈欠")
             assert s["state"]["life"]["tired"]>.84 and not s["messages"]
             page.wait_for_timeout(1860)
             page.screenshot(path=ROOT/"var"/"night-yawn.jpg",quality=93)
             page.wait_for_timeout(3440)
-            submit("林汐，夜都这么深了，你困不困呀？")
+            submit("数字人，夜都这么深了，你困不困呀？")
             page.wait_for_timeout(800)
         elif args.scene in ("relief","surprise"):
             # Text goes through the normal dialogue pipeline. A sound is a choice,
@@ -169,7 +169,7 @@ def film(url,folder,args):
             hide_pointer()
             expect(page.locator(".feel-pair")).to_be_visible()
             page.wait_for_timeout(1100)
-            page.screenshot(path=ROOT/"dist"/"林汐-交织的感受.jpg",quality=93)
+            page.screenshot(path=ROOT/"dist"/"数字人-交织的感受.jpg",quality=93)
             page.wait_for_timeout(2000)
             page.click("#close")
             hide_pointer()
@@ -231,7 +231,7 @@ def film(url,folder,args):
             takes=[a for a in state()["actions"] if a["kind"]=="sing"]
             assert len(takes)==1 and takes[0]["status"]=="done"
             take=takes[0]
-            from linxi import song
+            from digitalhuman import song
             (ROOT/"var"/"song-performance.json").write_text(json.dumps(
                 dict(text=take["args"]["text"],notes=take["args"]["notes"],voice=song.TAKES[take["args"]["track"]]["engine"],status=take["status"],
                      source=state()["messages"][-1]["source"],mood=take["args"]["delivery"]["name"]),
@@ -262,7 +262,7 @@ def film(url,folder,args):
                 from interval_check import STORY,RETURNS
                 opening,reply=STORY,RETURNS["故意晾她"]
             else:
-                opening=["诶，林汐，我跟你讲件事。","今天从旧书里掉出一张照片，我翻到背面，结果……"]
+                opening=["诶，数字人，我跟你讲件事。","今天从旧书里掉出一张照片，我翻到背面，结果……"]
                 reply="哈哈，故意停了一下。背面是我外公的签名，还写着送给我妈妈。"
             for i,line in enumerate(opening):
                 if i:
@@ -287,7 +287,7 @@ def film(url,folder,args):
             page.wait_for_timeout(1000)
         elif args.scene=="pause":
             # A single user message, followed by a real gap on the same live socket.
-            from linxi.dialogue import question
+            from digitalhuman.dialogue import question
             page.click("#input")
             hide_pointer()
             start()
@@ -304,7 +304,7 @@ def film(url,folder,args):
             last=s["messages"][-1]
             assert last["source"]=="pursuit" and last["text"]!=before["messages"][-1]["text"]
             assert sum(m["role"]=="user" for m in s["messages"])==1
-            mark("没有新输入，林汐自己又开口了")
+            mark("没有新输入，数字人自己又开口了")
             idle()
             submit("另一张是我朋友朝我跑过来的时候，连头发都飞起来了。")
         elif args.scene=="banter":
@@ -315,7 +315,7 @@ def film(url,folder,args):
             page.wait_for_timeout(750)
             before=submit("我刚才是故意逗你的，嘿嘿。")
             last=before["messages"][-1]
-            from linxi.dialogue import question
+            from digitalhuman.dialogue import question
             if last["role"]=="assistant" and question(last["text"]):
                 submit("本来想看看你会不会翻个白眼。")
                 before=submit("如果能把一种声音装进罐子里，你会留住哪一种？")
@@ -327,7 +327,7 @@ def film(url,folder,args):
             if s["model"]["error"]:
                 raise RuntimeError(s["model"]["error"])
             assert s["messages"][-1]["source"] in ("revisit","followup","pursuit"),"这次没有自发续聊"
-            mark("未再输入，林汐自己想起此事")
+            mark("未再输入，数字人自己想起此事")
             idle()
             submit(reply)
         elif args.scene=="thread":
@@ -468,7 +468,7 @@ def encode(folder,scene):
     assert offset<duration,(offset,duration)
     align=f"adelay={round(offset*1000)}:all=1" if offset>=0 else f"atrim=start={-offset:.6f},asetpts=PTS-STARTPTS"
     print(count,"frames",round(duration,2),"s",round(count/duration,2),"fps, audio starts",round(offset,2),flush=True)
-    output=ROOT/"dist"/{"relief":"林汐-松了一口气.mp4","surprise":"林汐-意外的消息.mp4","night":"林汐-夜深了.mp4","story":"林汐-老校牌.mp4","gap":"林汐-话说到一半.mp4","care":"林汐-累了一天.mp4","duplex":"林汐-打断后改唱歌.mp4","song":"林汐-唱给你听.mp4","pause":"林汐-我还没回她.mp4","repair":"林汐-大学那句话.mp4","banter":"林汐-她又想起刚才的事.mp4","thread":"林汐-她先开口.mp4","solo":"林汐-自己的生活.mp4","limits":"林汐-连发问号.mp4","talk":"林汐-表情声音和手机.mp4"}[scene]
+    output=ROOT/"dist"/{"relief":"数字人-松了一口气.mp4","surprise":"数字人-意外的消息.mp4","night":"数字人-夜深了.mp4","story":"数字人-老校牌.mp4","gap":"数字人-话说到一半.mp4","care":"数字人-累了一天.mp4","duplex":"数字人-打断后改唱歌.mp4","song":"数字人-唱给你听.mp4","pause":"数字人-我还没回她.mp4","repair":"数字人-大学那句话.mp4","banter":"数字人-她又想起刚才的事.mp4","thread":"数字人-她先开口.mp4","solo":"数字人-自己的生活.mp4","limits":"数字人-连发问号.mp4","talk":"数字人-表情声音和手机.mp4"}[scene]
     output.parent.mkdir(exist_ok=True)
     marks=[dict(at_s=max(0,round(e["at"]-start,2)),label=e["label"]) for e in data["events"]]
     with (folder/"sequence.ffconcat").open("w",encoding="ascii") as f:

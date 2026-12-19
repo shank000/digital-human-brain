@@ -7,8 +7,8 @@ from types import SimpleNamespace
 import numpy as np
 import pytest
 
-from linxi import live_hearing as asr
-from linxi.live_voice import LiveInput
+from digitalhuman import live_hearing as asr
+from digitalhuman.live_voice import LiveInput
 
 
 def setup():
@@ -220,7 +220,7 @@ def test_three_asr_fragments_complete_one_early_live_prefix():
 def test_mic_and_asr_continuation_join_a_mid_thought_period_into_one_turn():
     async def run():
         c,_,received=setup()
-        first="林汐，我打算明天去海边等日出，那时候的天空。"
+        first="数字人，我打算明天去海边等日出，那时候的天空。"
         rest="你想象一下会是什么样子？"
         await final(c,"sky",20380,21620,"那时候的天空。")
         c.ms=22020

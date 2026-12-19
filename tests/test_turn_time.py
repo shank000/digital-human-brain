@@ -5,11 +5,11 @@ import json
 
 import pytest
 
-from linxi import home, mind, turn_time
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Observation, Receipt, Setting, Utterance
-from linxi.threads import Moment
+from digitalhuman import home, mind, turn_time
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Observation, Receipt, Setting, Utterance
+from digitalhuman.threads import Moment
 
 
 START=datetime(2026,12,15,15,42,10).timestamp()
@@ -26,7 +26,7 @@ def row(n,when,text,role="user",**other):
     (ANSWER,"准备说的话"),("那我会先发一句“我爱你”。","准备说的话"),
     ("我准备给你发「我喜欢你」。","准备说的话"),
     ("准备发『我爱你』。","准备说的话"),('准备发"我爱你"。',"准备说的话"),
-    ("林汐，我喜欢你。","当面表达"),("我爱你！","当面表达"),("嗯，我想你。","当面表达"),
+    ("数字人，我喜欢你。","当面表达"),("我爱你！","当面表达"),("嗯，我想你。","当面表达"),
     ("我准备发给她我爱你。",""),("电影里那句我爱你。",""),
     ("她说我爱你。",""),("你把我爱你翻译一下。",""),("我不爱你。",""),
 ])
@@ -76,8 +76,8 @@ def test_voice_span_location_and_focus_age_ignore_upload_lag():
     assert clock["自己上次说完后约秒"]==6.1
     assert clock["本机"]==datetime.fromtimestamp(START+12).astimezone().strftime("%Y-%m-%d %H:%M:%S %z")
     assert clock["星期"]=="星期二" and clock["对方上句时间"].endswith("15:42:07")
-    assert clock["林汐在"]=="正在走向单人沙发"
-    assert exchange.context(START+12+walk,state,history,False)["此刻与间隔"]["林汐在"]=="单人沙发"
+    assert clock["数字人在"]=="正在走向单人沙发"
+    assert exchange.context(START+12+walk,state,history,False)["此刻与间隔"]["数字人在"]=="单人沙发"
     assert "仍在意的交流" not in data
     assert "我喜欢你" not in repr(vars(exchange))
 

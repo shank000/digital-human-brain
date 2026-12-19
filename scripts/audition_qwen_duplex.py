@@ -23,8 +23,8 @@ async def page():
            "default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self' ws://127.0.0.1:8768; frame-ancestors 'none'"},
     )
 
-@app.get("/linxi-voice.js")
-async def linxi_voice():
+@app.get("/digitalhuman-voice.js")
+async def digitalhuman_voice():
     return FileResponse(Path(__file__).resolve().parents[1] / "web" / "sound.js",
                         media_type="text/javascript", headers={"Cache-Control":"no-store"})
 

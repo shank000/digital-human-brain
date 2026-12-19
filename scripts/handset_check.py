@@ -21,11 +21,11 @@ from uuid import uuid4
 import httpx
 
 from build_android import ROOT,BIN,SDK
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.handset import Handset
-from linxi import voice
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.handset import Handset
+from digitalhuman import voice
 
 
 def decode(data,path):
@@ -62,7 +62,7 @@ async def test(folder,live):
         ctx=ssl.create_default_context(cadata=ssl.DER_cert_to_PEM_cert(der))
         w.close();await w.wait_closed()
         async with httpx.AsyncClient(verify=ctx,base_url=qr["url"],trust_env=False,timeout=65,
-                                     headers={"X-Linxi-Phone":"1"}) as c:
+                                     headers={"X-DigitalHuman-Phone":"1"}) as c:
             assert (await c.get("/v1/feed")).status_code==401
             assert (await c.get("/api/state",headers={"Origin":"https://elsewhere.invalid"})).status_code==403
             r=await c.post("/v1/pair",content=qr["ticket"])
@@ -83,7 +83,7 @@ async def test(folder,live):
             else:
                 payload="今天是什么日子你猜猜。".encode()
                 mime="text/plain"
-            headers={"X-Linxi-Message":uid,"Content-Type":mime}
+            headers={"X-DigitalHuman-Message":uid,"Content-Type":mime}
             r=await c.post("/v1/inbox",content=payload,headers=headers)
             if r.status_code!=200:
                 raise ValueError(r.json().get("detail"))

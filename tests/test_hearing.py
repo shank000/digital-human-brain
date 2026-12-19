@@ -4,11 +4,11 @@ import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 
-from linxi import hearing
-from linxi.cloud import CloudError, NoTranscript
-from linxi.config import Config
-from linxi.server import create_app
-from linxi.voice import wav
+from digitalhuman import hearing
+from digitalhuman.cloud import CloudError, NoTranscript
+from digitalhuman.config import Config
+from digitalhuman.server import create_app
+from digitalhuman.voice import wav
 
 
 @pytest.fixture

@@ -1,8 +1,8 @@
 """Keep hypotheses, people and room objects in their respective places."""
-from linxi import social_mind, world, mind
-from linxi.protocol import Observation
-from linxi.config import Config
-from linxi.agent import Brain
+from digitalhuman import social_mind, world, mind
+from digitalhuman.protocol import Observation
+from digitalhuman.config import Config
+from digitalhuman.agent import Brain
 
 NOW=1797307100.
 

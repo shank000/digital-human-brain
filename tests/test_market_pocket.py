@@ -5,11 +5,11 @@ import time
 
 import pytest
 
-from linxi import android, navigation, phone_market, pocket
-from linxi.agent import Brain
-from linxi.cloud import CloudError
-from linxi.config import Config
-from linxi.protocol import Setting
+from digitalhuman import android, navigation, phone_market, pocket
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import CloudError
+from digitalhuman.config import Config
+from digitalhuman.protocol import Setting
 
 
 @pytest.fixture

@@ -19,17 +19,17 @@ import numpy as np
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Hearing,Observation,Receipt,Utterance
-from linxi import hearing,voice
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Hearing,Observation,Receipt,Utterance
+from digitalhuman import hearing,voice
 
 OUT=ROOT/"var"/"performance"
-SCRIPT=["我叫小满。","林汐，看看窗外。","我分几条说，等我说完再回答。",
+SCRIPT=["我叫小满。","数字人，看看窗外。","我分几条说，等我说完再回答。",
         "今天我收到录用通知了！","但我也有点舍不得现在的同事。",
         "我说完了，你怎么看？","你还记得我叫什么吗？"]
 DAY=["一声很轻的叹息","没什么，开了四个小时的会。","你知道我们那儿的“月亮折纸日”是什么意思吗？",
-     "就是把没说出口的愿望折成纸船。","雨停后，她自己翻了翻 B 站。","你先睡一会吧。","林汐，醒醒。","还记得月亮折纸日是什么意思吗？"]
+     "就是把没说出口的愿望折成纸船。","雨停后，她自己翻了翻 B 站。","你先睡一会吧。","数字人，醒醒。","还记得月亮折纸日是什么意思吗？"]
 FPS=30
 RATE=voice.RATE
 
@@ -199,7 +199,7 @@ def render(channel):
         pg.goto(url+"/cards.html")
         data=timeline(pg)
         pg.evaluate((ROOT/"scripts"/"render.mjs").read_text("utf8"),data)
-        target=ROOT/"dist"/("林汐-她的日常.mp4" if data["rows"][0].get("day") else "林汐-动漫互动.mp4")
+        target=ROOT/"dist"/("数字人-她的日常.mp4" if data["rows"][0].get("day") else "数字人-动漫互动.mp4")
         target.parent.mkdir(exist_ok=True)
         # Record an explicit motion timeline. The subtitle reading pauses do not measure API latency.
         args=["ffmpeg","-loglevel","error","-y","-threads","1","-filter_threads","1","-f","image2pipe","-vcodec","mjpeg",

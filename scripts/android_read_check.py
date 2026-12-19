@@ -8,7 +8,7 @@ from types import SimpleNamespace
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.android import AndroidPhone
+from digitalhuman.android import AndroidPhone
 
 PAGES=(
     ("BV1NJ411h7qB","为什么烤面包会有那么好闻的香味，这跟可乐的味道也有关系"),

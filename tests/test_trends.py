@@ -5,11 +5,11 @@ import json
 
 import pytest
 
-from linxi import mind, phone, trends
-from linxi.cloud import CloudError
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Utterance
+from digitalhuman import mind, phone, trends
+from digitalhuman.cloud import CloudError
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance
 
 NOW=datetime(2026,12,13,11,40,tzinfo=trends.ZONE).timestamp()
 ARTICLE=dict(url="https://www.news.cn/tech/20261213/"+32*"a"+"/c.html?from=app",date="2026-12-12T17:00:00Z",

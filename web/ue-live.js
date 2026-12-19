@@ -56,7 +56,7 @@ function buildMessage(message) {
   const meta = document.createElement('div');
   meta.className = 'msg-meta';
   const who = document.createElement('strong');
-  who.textContent = message.role === 'user' ? '你' : '林汐';
+  who.textContent = message.role === 'user' ? '你' : '数字人';
   meta.append(who);
   const t = timeLabel(message.at);
   if (t) {
@@ -96,16 +96,16 @@ function renderThread(messages) {
 }
 
 const phaseLabels = {
-  idle: '林汐在线，听你说',
-  thinking: '林汐正在想…',
-  speaking: '林汐正在说话…',
-  reading: '林汐正在看东西…',
-  initiating: '林汐想主动说句话…',
+  idle: '数字人在线，听你说',
+  thinking: '数字人正在想…',
+  speaking: '数字人正在说话…',
+  reading: '数字人正在看东西…',
+  initiating: '数字人想主动说句话…',
 };
 
 function render(snapshot) {
   document.body.dataset.phase = snapshot.phase || 'idle';
-  phaseText.textContent = phaseLabels[snapshot.phase] || '林汐在线';
+  phaseText.textContent = phaseLabels[snapshot.phase] || '数字人在线';
   stopButton.hidden = !['thinking', 'speaking', 'reading'].includes(snapshot.phase);
 
   const model = snapshot.model || {};
@@ -244,7 +244,7 @@ async function sendMessage() {
     }
     input.value = '';
     autoGrow();
-    toast('已发送给林汐');
+    toast('已发送给数字人');
     await pollState();
   } catch (error) {
     toast(`没有发出去：${error.message || error}`);
@@ -278,7 +278,7 @@ stopButton.addEventListener('click', async () => {
   try {
     const response = await fetch('/api/stop', { method: 'POST' });
     const result = await response.json().catch(() => ({}));
-    toast(result.interrupted ? '已经在打断了' : '林汐现在没在说话');
+    toast(result.interrupted ? '已经在打断了' : '数字人现在没在说话');
     await pollState();
   } catch (error) {
     toast('打断请求没有送达');

@@ -15,10 +15,10 @@ import tempfile
 import time
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
-from linxi.dialogue import question
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
+from digitalhuman.dialogue import question
 
 TARGET="我都这么累了，你也不陪我聊天。"
 DIALOGUES={

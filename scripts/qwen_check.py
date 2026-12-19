@@ -8,7 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from browser_check import isolated_server
-from linxi import qwen_voice
+from digitalhuman import qwen_voice
 from playwright.sync_api import expect, sync_playwright
 
 
@@ -32,8 +32,8 @@ def run(out):
         pg=browser.new_page(locale="zh-CN",viewport={"width":990,"height":1020})
         errors=[]
         pg.on("pageerror",lambda e:errors.append(str(e)))
-        pg.add_init_script("""localStorage.setItem('linxi-cloud-audio','on')
-          localStorage.setItem('linxi-speaker','stella')
+        pg.add_init_script("""localStorage.setItem('digitalhuman-cloud-audio','on')
+          localStorage.setItem('digitalhuman-speaker','stella')
           window.clips=[]; window.lines=[]
           const start=AudioBufferSourceNode.prototype.start
           AudioBufferSourceNode.prototype.start=function(t,...args){
@@ -53,7 +53,7 @@ def run(out):
             const part={id:b.voice_id,action:b.speech_action,chars:b.text.length,preview:b.preview,req:performance.now()}
             lines.push(part)
             const r=await orig(...args)
-            part.from=r.headers.get('x-linxi-voice')
+            part.from=r.headers.get('x-digitalhuman-voice')
             return r
           }""")
         pg.goto(url,wait_until="networkidle")
@@ -72,7 +72,7 @@ def run(out):
         with pg.expect_response("**/api/voice/stream",timeout=16000) as heard:
             pg.locator('[data-do="inflection-ask"]').click()
         reply=heard.value
-        assert reply.ok and reply.headers["x-linxi-audio"]=="speech"
+        assert reply.ok and reply.headers["x-digitalhuman-audio"]=="speech"
         frames=[json.loads(s) for s in reply.text().splitlines()]
         assert frames[-1]=={"done":True},frames[-1].get("error","unclean end")
         marks=[m for f in frames for m in f.get("ends",[])]

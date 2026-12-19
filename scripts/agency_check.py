@@ -13,10 +13,10 @@ import random
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.agent import Brain
-from linxi.cognition import Cognition
-from linxi.config import Config
-from linxi import phone, home
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Cognition
+from digitalhuman.config import Config
+from digitalhuman import phone, home
 
 async def run(args):
     cfg=Config.from_env()
@@ -104,7 +104,7 @@ async def run(args):
                             n=await phone.read(model.api,topic,[],app=app,progress=display)
                             item.update(url=n["url"],take=n["take"],excerpt=n["quote"],question=n["question"],corrected=n["corrected"])
                         except Exception as exc:
-                            from linxi.cloud import CloudError
+                            from digitalhuman.cloud import CloudError
                             if not isinstance(exc,CloudError):
                                 raise
                             item["error"]=str(exc)

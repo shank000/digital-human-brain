@@ -9,10 +9,10 @@ import sys
 import tempfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi import mind
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
+from digitalhuman import mind
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
 
 CASES={
     "邀请":["唱首歌给我听听吧。"],

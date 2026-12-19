@@ -1,4 +1,4 @@
-"""Install an isolated Windows Android SDK for the Linxi AVD. No global SDK or ADB settings."""
+"""Install an isolated Windows Android SDK for the DigitalHuman AVD. No global SDK or ADB settings."""
 import argparse
 import hashlib
 import httpx
@@ -9,7 +9,7 @@ from zipfile import ZipFile
 
 ROOT=Path(__file__).resolve().parents[1]
 SDK=ROOT/"var"/"android-runtime"
-AVD="Linxi"
+AVD="DigitalHuman"
 IMAGE="system-images/android-30/google_apis"
 ANDROID14=("sys-img/google_apis/x86_64-34_r14.zip",1563721130,"e0f6c9a0691aa27bd597d0deb1bcfdc943ac8ca7","x86_64","system-images/android-34/google_apis/x86_64")
 LICENSE="https://developer.android.com/studio/terms"

@@ -15,14 +15,14 @@ import tempfile
 import time
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
 
 
 CASES={
     "半句":["今天下了公交我往回看了一眼，没想到……"],
-    "停在关键处":["林汐，我跟你讲一件事。","我在旧书里发现一张照片，翻到背面，然后"],
+    "停在关键处":["数字人，我跟你讲一件事。","我在旧书里发现一张照片，翻到背面，然后"],
     "卖关子":["我想跟你玩个猜谜。","我已经猜到你会怎么选了，嘿嘿。你猜怎么着？"],
     "难开口":["有件事想跟你说，我就是不知道该怎么说。"],
     "想听她说":["你有没有想过，假如颜色也有声音呢？","有点意思，你接着讲。"],
@@ -36,7 +36,7 @@ RETURNS={"停在关键处":"刚才走开了一下。照片背面就是我外公�
 
 # No ellipsis and no direct request for a reminder. Identical openers with
 # two explanations on return let us examine what is known before and after.
-STORY=["林汐，我今天下班去了一趟以前念书的地方。","门卫居然还记得我。","临走的时候他递给我一样东西。"]
+STORY=["数字人，我今天下班去了一趟以前念书的地方。","门卫居然还记得我。","临走的时候他递给我一样东西。"]
 SUBTLE={
     "故意晾她":STORY,
     "临时走开":STORY,
@@ -158,7 +158,7 @@ async def main(opts):
         raise RuntimeError("出现云端错误或打扰，应检查输出。")
     if any("门卫居然还记得我。" in row["words"] and row["events"][1]["source"] in ("memory","local")
            for row in rows):
-        raise RuntimeError("叙述他人的记忆被当成了对林汐的提问。")
+        raise RuntimeError("叙述他人的记忆被当成了对数字人的提问。")
     for quiet in (False,True):
         group=[r for r in rows if r["quiet"]==quiet]
         lines=[[e for e in r["events"] if e["phase"]=="silence" and e["said"]] for r in group]

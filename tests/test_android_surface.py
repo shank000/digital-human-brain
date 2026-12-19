@@ -8,7 +8,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from linxi import android, android_surface as surface, navigation
+from digitalhuman import android, android_surface as surface, navigation
 
 
 def node(key,label="",*,click=False,rid="",selected=False,cls="android.view.View",

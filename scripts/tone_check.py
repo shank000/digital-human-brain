@@ -7,10 +7,10 @@ import sys
 import numpy as np
 import parselmouth
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.cloud import DeepSeek
-from linxi.config import Config
-from linxi.server import Speech
-from linxi import voice
+from digitalhuman.cloud import DeepSeek
+from digitalhuman.config import Config
+from digitalhuman.server import Speech
+from digitalhuman import voice
 
 TEXT="等一下，你刚才说的是真的？"
 CASES=[
@@ -105,7 +105,7 @@ def make_page(out,dialogues=None):
                      f'<audio preload="none" src="data:audio/wav;base64,{wav}"></audio></button>')
     template="""<!doctype html>
 <html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>林汐 · 八种语气</title>
+<title>数字人 · 八种语气</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 4%,#244544,transparent 54%),#0d191d;color:#f4eee3;font:16px/1.6 "Microsoft YaHei",system-ui,sans-serif;min-height:100vh}
 main{width:min(920px,90vw);margin:auto;padding:clamp(30px,7vh,75px) 0}
@@ -133,7 +133,7 @@ section{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin:32px 0 1
 #now{min-height:26px;color:#f7c69f;font-size:14px}footer{border-top:1px solid #a7c9c230;color:#89aaa8;margin-top:17px;padding-top:15px;font-size:12px}
 @media(max-width:680px){section{grid-template-columns:1fr;gap:10px}header{gap:6px}#all{padding:7px 14px}.clip{padding:11px 15px}.lead{font-size:12px}.wave{height:29px}}
 </style>
-<main><header><span class="lead">林汐　/　语气试听</span><button id="all">顺序播放</button></header>
+<main><header><span class="lead">数字人　/　语气试听</span><button id="all">顺序播放</button></header>
 <h1>「__PHRASE__」</h1>
 <p>同一句话，同一段海星女声。点两种心情，听听她怎么说。</p>
 <section>__CLIPS__</section><div id="now" role="status">选择一段开始试听</div>
@@ -177,9 +177,9 @@ all.onclick=()=>active===-1?start(0,true):stop()
     if dialogues:
         template=(template.replace("八种语气","情境试听")
                   .replace("「__PHRASE__」","听听她怎么回")
-                  .replace("同一句话，同一段海星女声。点两种心情，听听她怎么说。","每段对话独立开始。浅绿是给她的话，米白是林汐自己说的。点一段听她的声音。")
+                  .replace("同一句话，同一段海星女声。点两种心情，听听她怎么说。","每段对话独立开始。浅绿是给她的话，米白是数字人自己说的。点一段听她的声音。")
                   .replace("固定情境下的声音对照。实际交谈时，心情、意图和克制程度会一起影响语气。",
-                           "虚构情境 · 语音输入使用文字模拟，回复和语气由林汐生成。仅收录有发声的轮次。"))
+                           "虚构情境 · 语音输入使用文字模拟，回复和语气由数字人生成。仅收录有发声的轮次。"))
     (out/("情境试听.html" if dialogues else "试听.html")).write_text(
         template.replace("__PHRASE__",TEXT).replace("__CLIPS__","".join(parts)),encoding="utf8")
 

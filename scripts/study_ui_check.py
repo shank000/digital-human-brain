@@ -4,9 +4,9 @@ from pathlib import Path
 import tempfile
 import time
 from browser_check import ROOT,isolated_server
-from linxi.store import Store
-from linxi import affect
-from linxi.threads import Moment
+from digitalhuman.store import Store
+from digitalhuman import affect
+from digitalhuman.threads import Moment
 from playwright.sync_api import sync_playwright,expect
 
 def run():

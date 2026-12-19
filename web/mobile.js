@@ -69,7 +69,7 @@ export function phonePanel({api,esc,title,note,btn,group,openDrawer,refreshDetai
     clear()
     const rev=serial
     openDrawer('mobile')
-    const local=(method='GET')=>api('mobile'+(method==='GET'?'':'/pair'),undefined,method,undefined,{'X-Linxi-Device':'mobile'})
+    const local=(method='GET')=>api('mobile'+(method==='GET'?'':'/pair'),undefined,method,undefined,{'X-DigitalHuman-Device':'mobile'})
     try{
       const data=await local(action==='mobile-pair'?'POST':action==='mobile-off'?'DELETE':'GET')
       if(!isOpen()||serial!==rev)return

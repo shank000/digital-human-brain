@@ -6,7 +6,7 @@ import tempfile
 from unittest.mock import patch
 from browser_check import isolated_server
 from playwright.sync_api import sync_playwright,expect
-from linxi import live_voice,live_hearing
+from digitalhuman import live_voice,live_hearing
 
 
 class Wire:
@@ -66,7 +66,7 @@ def run():
                 expect(page.locator("#live-strip")).to_be_visible()
                 expect(page.locator("#live-visitor")).to_have_text("你今天过得怎么样？")
                 page.wait_for_timeout(420)
-                expect(page.locator("#live-strip")).to_contain_text("林汐")
+                expect(page.locator("#live-strip")).to_contain_text("数字人")
                 assert "unexpected reply" not in page.locator("body").inner_text()
                 assert page.evaluate("""()=>{
                     const rect=id=>document.querySelector(id).getBoundingClientRect()

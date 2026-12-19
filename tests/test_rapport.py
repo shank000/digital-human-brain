@@ -5,11 +5,11 @@ import json
 
 import pytest
 
-from linxi import mind, rapport
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Observation, Receipt, Setting, Utterance
+from digitalhuman import mind, rapport
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Observation, Receipt, Setting, Utterance
 
 
 def choice(line, **extra):
@@ -116,7 +116,7 @@ def test_repeating_a_whole_sentence_including_local_answers(actor):
         b.lines=["你是问我叫什么，还是想知道我怎么想？","你怎么还在问这句呀？","这句我不想再接了。"]
         spoken=[await talk(b,t) for t in ["你是谁？","你是谁"," 你 是 谁 ！","你是谁？","你是谁？"]]
         assert len(set(spoken[:4]))==4 and not spoken[-1]
-        assert sum("林汐" in x for x in spoken)==1
+        assert sum("数字人" in x for x in spoken)==1
         assert b.s["exchange"]["kind"]=="echo"
         assert b.s["exchange"]["count"]==len(spoken)
         assert "连续信号" not in b.calls[-1][0]["这次互动"]
@@ -645,7 +645,7 @@ def test_explanation_cannot_requeue_the_same_curiosity_or_its_quote(actor):
 
 
 def test_short_turn_needs_its_own_source_even_after_the_window_expires(actor):
-    from linxi import dialogue, threads
+    from digitalhuman import dialogue, threads
     assert dialogue.question("你喜欢哪张？我想留那张模糊的。")
     assert dialogue.question("它是直着下来的，还是拐弯了？我觉得会拐弯。")
     assert dialogue.asked("我喜欢秋天。你呢？")==["你呢？"]
@@ -658,7 +658,7 @@ def test_short_turn_needs_its_own_source_even_after_the_window_expires(actor):
         await talk(b,"你呢？")
         assert b.history()[-1]["role"]=="user" and b.unspoken
         _,detail=threads.choose(b.s,b.store,b.clock()+120,())
-        assert "照片" in detail["对方这句话之前，林汐说"]
+        assert "照片" in detail["对方这句话之前，数字人说"]
         assert not any("照片" in v for _,p in threads.material(b.s,b.store,b.clock()+120,["照片"]) for v in p.values())
         b.store.hide_exchange(b.history()[-2]["id"])
         assert not threads.material(b.s,b.store,b.clock()+120,())
@@ -706,7 +706,7 @@ def test_answer_to_an_already_spoken_question_is_not_a_fresh_scheduled_question(
         await talk(b,"我刚才是在捉弄你。")
         assert not b.s.get("_openings")
         await talk(b,"我想看看你会不会笑。")
-        assert "林汐上一句已问" in str(b.calls[-1][0])
+        assert "数字人上一句已问" in str(b.calls[-1][0])
         assert not b.s.get("_openings")
         b.advance(25)
         assert not b.thinking
@@ -721,7 +721,7 @@ def test_proactive_quote_is_checked_against_the_right_speaker(actor):
         await talk(b,"我把两张照片里清晰的那张删了。")
         b.advance(25)
         await b.thinking
-        assert "只有林汐" in b.calls[-1][0]["本轮措辞"]
+        assert "只有数字人" in b.calls[-1][0]["本轮措辞"]
         assert b.history(1)[0]["text"]=="你那张照片留住什么了？"
         assert b.history(1)[0]["source"]=="revisit"
     asyncio.run(run())
@@ -760,7 +760,7 @@ def test_spoken_question_can_lead_to_a_new_thought_after_audio_then_a_real_actio
         b.advance(start+delay+.5-b.clock())
         assert b.thinking
         await b.thinking
-        assert b.calls[-1][1] and b.calls[-1][0]["问完的停顿"]["林汐已经问过"]==[question["text"]]
+        assert b.calls[-1][1] and b.calls[-1][0]["问完的停顿"]["数字人已经问过"]==[question["text"]]
         assert b.history(1)[0]["source"]=="pursuit"
         assert len(b.history())==3 and not b.followup and not b.s.get("_openings")
         finish(b)
@@ -788,7 +788,7 @@ def test_spoken_question_can_lead_to_a_new_thought_after_audio_then_a_real_actio
 
 
 def test_her_actual_feeling_and_energy_affect_patience(actor):
-    from linxi import social, threads
+    from digitalhuman import social, threads
     s=actor.s
     eager=threads.Moment(feeling="好奇",strength=.99)
     gentle=threads.Moment(feeling="担心",strength=.85)
@@ -983,7 +983,7 @@ def test_control_plus_disclosure_preserves_both_intents(actor):
     "你忙完了吗？","她说她已经忙完了。","我其实不想和你聊考试。","你不可以说话。",
 ])
 def test_ambiguous_or_negative_language_does_not_enable_conversation(words):
-    from linxi.language import direct_mode,invitation
+    from digitalhuman.language import direct_mode,invitation
     assert direct_mode(words) is None
     assert not invitation(words)
 
@@ -1014,7 +1014,7 @@ def test_multiple_distinct_unanswered_exchanges_can_sting_but_never_lower_trust(
         b.lines=["好，快去吧。"]
         await talk(b,"不好意思，刚才在忙，电话还没挂。")
         assert not b.rhythm.unanswered
-        assert "林汐当时的心情" not in b.calls[-1][0].get("停过一阵又说话了",{})
+        assert "数字人当时的心情" not in b.calls[-1][0].get("停过一阵又说话了",{})
     asyncio.run(run())
 
 
@@ -1034,7 +1034,7 @@ def test_a_story_can_be_left_hanging_even_after_a_gesture(actor,spoken):
         await b.thinking
         assert b.history(1)[0]["source"]=="gap"
         info=b.calls[-1][0]["没聊完的停顿"]
-        assert info["沉默的原因"]=="不知道" and info["刚才林汐只做了动作"]==bool(not spoken)
+        assert info["沉默的原因"]=="不知道" and info["刚才数字人只做了动作"]==bool(not spoken)
         finish(b)
         b.advance(70)
         assert not b.thinking and not b.speaking and not b.rhythm.waiting
@@ -1120,8 +1120,8 @@ def test_hesitation_is_not_a_request_for_the_solution(actor):
 
 
 def test_pace_history_changes_expectation_without_learning_intent_from_silence():
-    from linxi.social import Rhythm
-    from linxi.threads import Moment
+    from digitalhuman.social import Rhythm
+    from digitalhuman.threads import Moment
     def gap(seconds):
         rhythm=Rhythm()
         rhythm.receive(100,"我遇到了一个人。",1)
@@ -1183,7 +1183,7 @@ def test_rethinking_the_same_forced_choice_cannot_create_an_action(actor):
 
 
 def test_real_comparisons_and_games_can_keep_their_options():
-    from linxi import dialogue,grounding
+    from digitalhuman import dialogue,grounding
     assert not dialogue.uninvited_options("你猜呢","坐车还是走路？")
     assert not dialogue.uninvited_options("比较一下两条路线","要走路还是坐船？")
     assert dialogue.uninvited_options("我心里其实有点空。","有点难过还是不知所措？")
@@ -1206,7 +1206,7 @@ def test_a_question_also_carries_what_the_speaker_left_unsaid(actor):
         b.advance(23)
         await b.thinking
         first=b.calls[-1][0]
-        assert first["问完的停顿"]["林汐已经问过"]==["你翻到哪张啦？"]
+        assert first["问完的停顿"]["数字人已经问过"]==["你翻到哪张啦？"]
         clue=first["没聊完的停顿"]
         assert clue["当时的印象"]=="吊胃口" and not clue["最近也有话停在半途"]
         assert "秒" not in str(clue)
@@ -1287,11 +1287,11 @@ def test_other_people_remembering_the_narrator_stays_a_story(actor,text):
 
 
 @pytest.mark.parametrize("text",[
-    "林汐，你还记得我上次带了什么吗？","还记得我在哪儿读书吗","我昨天几点入睡？",
+    "数字人，你还记得我上次带了什么吗？","还记得我在哪儿读书吗","我昨天几点入睡？",
     "我说的那条路，你还记得叫什么吗？","还记得我的生日吗？",
     "我昨天告诉你了，现在你还记得吗？","他记得我的名字，那你还记得我叫什么吗？"])
 def test_a_real_request_can_still_check_firsthand_memory(text):
-    from linxi.language import personal_question
+    from digitalhuman.language import personal_question
     assert personal_question(text)
 
 def test_waiting_feelings_reach_face_voice_and_next_turn_without_marking_the_user(actor):
@@ -1317,7 +1317,7 @@ def test_waiting_feelings_reach_face_voice_and_next_turn_without_marking_the_use
         finish(b)
         b.advance(6,False)
         await talk(b,"我只是拿个快递，就在门口。")
-        assert "期待" in b.calls[-1][0]["林汐的性格与余绪"]["交织的感受"]
+        assert "期待" in b.calls[-1][0]["数字人的性格与余绪"]["交织的感受"]
         assert "期待" not in b.snapshot()["psyche"]["feelings"]
         assert "安心" in b.snapshot()["psyche"]["feelings"]
         assert len(b.store.rows("SELECT id FROM affect_event WHERE cue='appraisal'"))==1
@@ -1325,7 +1325,7 @@ def test_waiting_feelings_reach_face_voice_and_next_turn_without_marking_the_use
 
 
 def test_second_thought_tracks_actual_pace_and_patience_not_a_single_floor():
-    from linxi.social import Rhythm
+    from digitalhuman.social import Rhythm
     r=Rhythm()
     fresh=r.wait_for_answer(4,1)
     r.reply_gap=3
@@ -1415,7 +1415,7 @@ def test_edit_cannot_change_counts_make_claims_or_trigger_another_edit(actor,wro
 
 
 def test_open_question_is_different_from_confirming_a_negation():
-    from linxi import dialogue,social
+    from digitalhuman import dialogue,social
     assert not dialogue.offers_alternatives("你还是没吃饭吗？")
     assert social.PAUSE_REQUEST.search("我要开会了，先别找我。")
     assert not social.PAUSE_REQUEST.search("你先别找我手机了。")
@@ -1425,9 +1425,9 @@ def test_rare_style_example_is_not_a_memory_or_a_reply(actor,monkeypatch):
     async def run():
         b=actor
         b.s["relationship_turns"]=10
-        monkeypatch.setattr("linxi.trends.random",lambda:0.)
-        monkeypatch.setattr("linxi.harness.choice",lambda ids:ids[0])
-        from linxi import library
+        monkeypatch.setattr("digitalhuman.trends.random",lambda:0.)
+        monkeypatch.setattr("digitalhuman.harness.choice",lambda ids:ids[0])
+        from digitalhuman import library
         example=library.joke_examples()[0]
         b.lines=[example[1],"那你看清楚写的什么了吗？","等你说。"]
         msg="哈哈，刚才闹了个乌龙，我把书拿反了。"
@@ -1444,7 +1444,7 @@ def test_rare_style_example_is_not_a_memory_or_a_reply(actor,monkeypatch):
 
 
 def test_someone_wondering_what_to_say_is_not_requesting_a_memory(actor):
-    from linxi.language import personal_question
+    from digitalhuman.language import personal_question
     msg="我哥说他不准备去外地了，我还没想好怎么回。"
     assert not personal_question(msg)
     assert not personal_question("我妈明天就来了，我还在想怎么跟她讲。")
@@ -1463,7 +1463,7 @@ def test_single_sentence_edit_cannot_lose_a_concrete_follow_up(actor):
 
 
 def test_choose_the_wording_that_repeats_less_of_the_next_sentence(actor):
-    from linxi.cognition import Wording
+    from digitalhuman.cognition import Wording
     end="刚刚确实有点不好意思。"
     actor.lines=["别指望我当时就能松口。"+end,
                  Wording(say="当时我确实有点不服气，嘴上没松口。",shorter="当时我有点不服气，就没松口。")]
@@ -1472,7 +1472,7 @@ def test_choose_the_wording_that_repeats_less_of_the_next_sentence(actor):
 
 
 def test_both_ways_of_rewording_keep_original_question_and_intent(actor):
-    from linxi.cognition import Wording
+    from digitalhuman.cognition import Wording
     actor.lines=["只许说对？你先说完，我再决定跟不跟你争。",
                  Wording(say="你先讲，我再说。",shorter="我得听完才知道同不同意啊。")]
     assert asyncio.run(talk(actor,"只许说我对，别跟我争。"))=="只许说对？我得听完才知道同不同意啊。"
@@ -1491,7 +1491,7 @@ def test_speech_action_preserves_the_speaking_attitude_not_just_the_mood(actor):
 
 
 def test_opinions_keep_the_reason_and_the_direction_of_disagreement(actor):
-    from linxi import style_trials,colloquial
+    from digitalhuman import style_trials,colloquial
     line="我又想了一下。我更认橘本来就垫在底下，红走了它才露出来，红变成橘，我不认。"
     assert rapport.wording(line) and style_trials.detect("冲着你来的",line)=="套话"
     proposed="橘本来就垫在底下，红一走就露出来了。说是红变成橘，我不太信。"
@@ -1531,7 +1531,7 @@ def test_engaged_unanswered_overture_cannot_be_renewed_by_six_minute_clock(actor
 
 
 def test_repeating_curiosity_can_be_left_as_an_expression():
-    from linxi import social
+    from digitalhuman import social
     hist=[dict(role="user",text="刚拿了快递，到了楼梯口，没想到……"),
           dict(role="assistant",text="你这一半话把我好奇心勾起来了。碰到什么了？")]
     assert social.unprompted_continuation(hist,"我这儿先替你想了一轮，越想越离谱，好奇心都快悬在半空了。",contact=False)
@@ -1547,7 +1547,7 @@ def test_repeating_curiosity_can_be_left_as_an_expression():
     "这下我有点接不上。","你这么一说，我真不知道咋接了…","夸得我都不太会接了。",
 ])
 def test_elliptical_chat_commentary_is_caught_in_speech_and_review(line):
-    from linxi import style_trials
+    from digitalhuman import style_trials
     text="你太可爱了"
     assert rapport.backstage(line,text) and rapport.wording(line,text)
     assert style_trials.detect(text,line)=="套话"
@@ -1566,7 +1566,7 @@ def test_ellipsis_is_preserved_when_there_is_something_to_catch(text,line):
 
 
 def test_compliment_is_a_social_moment_and_not_an_invitation_to_lecture(actor):
-    from linxi import social
+    from digitalhuman import social
     assert mind.signal("你太可爱了")=="praise"
     assert mind.signal("你家的猫太可爱了")!="praise"
     assert mind.signal("我没说你太可爱了")!="praise"
@@ -1600,7 +1600,7 @@ def test_compliment_can_keep_her_feeling_without_announcing_acceptance(actor):
     ("怎么你也嫌我烦","我开玩笑的","委屈",.48,"nose"),
 ])
 def test_model_driven_change_while_answer_is_pending(actor,monkeypatch,earlier,current,feeling,surprise,air):
-    from linxi.harness import Harness
+    from digitalhuman.harness import Harness
     monkeypatch.setattr(Harness,"official",property(lambda self:True))
     async def run():
         b=actor
@@ -1660,7 +1660,7 @@ def test_one_question_has_one_copy_in_the_response_prompt(actor):
     async def run():
         b=actor
         # Use the actual prompt builder and a synthetic response.
-        from linxi.cognition import Cognition
+        from digitalhuman.cognition import Cognition
         async def generate(messages,**kw):
             assert messages[1]["content"].count("为什么选了这张？")==1
             return dict(say="那张确实有意思。",look="user",gesture="listen",appraisal="neutral",next="listen",
@@ -1670,7 +1670,7 @@ def test_one_question_has_one_copy_in_the_response_prompt(actor):
         prev="为什么选了这张？"
         rows=[dict(role="assistant",text=prev),dict(role="user",text="我想留着那张模糊的。")]
         scene={"模式":"对话","眼下还在聊":{"原话顺序":[{"谁":"我","说":prev}]},
-               "之前惦记的事":{"1":{"林汐上一句已问":[prev]}}}
+               "之前惦记的事":{"1":{"数字人上一句已问":[prev]}}}
         result=await model.decide(rows,json.dumps(scene,ensure_ascii=False))
         assert result and result.say and result.moment.understood==[1]
         await model.api.close()
@@ -1683,7 +1683,7 @@ def test_return_of_mechanical_commentary_is_reviewed(line):
 
 
 def test_editor_cannot_shift_an_observation_about_the_listener_to_the_speaker(actor):
-    from linxi.cognition import Wording
+    from digitalhuman.cognition import Wording
     draft="我刚才口气确实重了，可你一个字不接。"
     option="刚才我说重了。可你一直没出声啊。"
     actor.lines=[draft,Wording(say="我刚才口气确实重了，这会儿心里挺乱的。",shorter=option)]
@@ -1699,8 +1699,8 @@ def test_edited_label_on_its_own_does_not_crowd_out_the_feeling(actor):
 
 
 def test_social_aside_keeps_the_change_of_feeling_and_only_what_has_been_spoken():
-    from linxi.cognition import social_aside
-    history=[dict(说话人="林汐",原话="刚刚是我有点急。")]
+    from digitalhuman.cognition import social_aside
+    history=[dict(说话人="数字人",原话="刚刚是我有点急。")]
     opening="你这是在哄我呀？"
     context={"自己的感受":"还有点生气","当面语音":{"发声跨度秒":.9},"当前实况":{"任意工具":"房里有茶水台"}}
     for turn in ("你真美啊。","你凶我？"):
@@ -1722,7 +1722,7 @@ def test_commentary_about_answering_is_flagged_but_not_a_literal_action(word):
 
 
 def test_private_review_is_distinct_from_genuinely_new_information():
-    from linxi import social
+    from digitalhuman import social
     for line in ("刚那句说快了。","刚说完才觉出哪儿怪。","我那两句安慰现在听着有点多余。"):
         assert social.self_commentary(line)
     for line in ("那场考试的通知有消息了吗？","我还是有点担心你。","那你还想听哪段？"):
@@ -1778,9 +1778,9 @@ def test_conditional_care_is_not_an_order_or_binding_emotion():
     assert not rapport.wording("两根线要往下接。","电线的接法呢？")
 
 
-@pytest.mark.parametrize("text",["你累了就先去歇一会儿。","你累了？","林汐，你是不是也累了？","如果你累了，先去歇歇吧。"])
-def test_concern_for_linxi_is_not_misattributed_to_the_visitor(text):
-    from linxi import library
+@pytest.mark.parametrize("text",["你累了就先去歇一会儿。","你累了？","数字人，你是不是也累了？","如果你累了，先去歇歇吧。"])
+def test_concern_for_digitalhuman_is_not_misattributed_to_the_visitor(text):
+    from digitalhuman import library
     tags=library.events({},text,[])
     assert mind.signal(text) not in ("loss","strain") and "company" not in tags
     assert "request-or-story" not in {s.name for s in library.choose(text,tags)}
@@ -1807,8 +1807,8 @@ def test_an_answer_between_two_asides_keeps_its_own_words_and_question(actor):
 
 @pytest.mark.parametrize("mode",["fast","slower","invalid","failed","moderated","cancel"])
 def test_slow_social_edit_keeps_one_answer_and_does_not_repeat_the_history(mode,monkeypatch):
-    from linxi import cognition
-    from linxi.cloud import CloudError, Moderated
+    from digitalhuman import cognition
+    from digitalhuman.cloud import CloudError, Moderated
     monkeypatch.setattr(cognition,"EDIT_HEAD_START",.009)
     async def run():
         model=cognition.Cognition(Config(token="unit-test-fixture"))
@@ -1865,7 +1865,7 @@ def test_slow_social_edit_keeps_one_answer_and_does_not_repeat_the_history(mode,
 
 @pytest.mark.parametrize("scope",["action","world","number","title","quote","spontaneous","unmarked"])
 def test_editor_does_not_start_a_second_reading_outside_short_social_edits(scope,monkeypatch):
-    from linxi import cognition
+    from digitalhuman import cognition
     monkeypatch.setattr(cognition,"EDIT_HEAD_START",0)
     async def run():
         model=cognition.Cognition(Config(token="unit-test-fixture"))
@@ -1895,7 +1895,7 @@ def test_editor_does_not_start_a_second_reading_outside_short_social_edits(scope
     "就算我还在气你，我也还是想知道你到家没。","那会儿还是少年。"
 ])
 def test_concessions_survive_without_an_editor_or_a_silent_turn(actor,line):
-    from linxi import dialogue
+    from digitalhuman import dialogue
     assert not dialogue.offers_alternatives(line)
     actor.lines=[line]
     assert asyncio.run(talk(actor,"你觉得什么是爱？"))==line
@@ -1903,7 +1903,7 @@ def test_concessions_survive_without_an_editor_or_a_silent_turn(actor,line):
 
 
 def test_a_concession_does_not_hide_a_trailing_poll_or_invite_another_one():
-    from linxi import dialogue
+    from digitalhuman import dialogue
     claim="明明我还在气他，还是怕他吃不饱。"
     both=claim+"你是怕我说重了，还是想听别的？"
     assert dialogue.uninvited_options(claim,both)
@@ -1923,7 +1923,7 @@ def test_assent_without_a_label_does_not_lose_its_reason(actor):
 
 
 def test_compliment_leaves_an_interval_for_both_people_to_move_on(actor):
-    from linxi import social
+    from digitalhuman import social
     async def run():
         b=actor
         b.lines=["哪儿好笑？","噗，害我也跟着笑。","你还想和我说什么？"]
@@ -1938,7 +1938,7 @@ def test_compliment_leaves_an_interval_for_both_people_to_move_on(actor):
 
 
 def test_idle_context_never_includes_a_model_check_in_script(actor,monkeypatch):
-    from linxi import social
+    from digitalhuman import social
     monkeypatch.setattr(social.experience,"profile",lambda *args:{"tension":True})
     assert "现在方便说话吗" not in social.invitation(actor.s,actor.clock(),False)
     for line in ("我刚才问得太轻巧了，对不起。","怎么问着问着像在查你似的。","我这一通说下来，倒忘了问你。"):
@@ -1948,7 +1948,7 @@ def test_idle_context_never_includes_a_model_check_in_script(actor,monkeypatch):
 
 @pytest.mark.parametrize("timeout",[False,True])
 def test_private_comparison_remains_part_of_the_answer_on_an_edit_timeout(actor,timeout):
-    from linxi import dialogue
+    from digitalhuman import dialogue
     thought="得看是绕开走，还是专往那儿戳。"
     pre="记着怕什么也可能是捏着把柄。"
     rephrased="躲着痛处和故意往上戳，差得可远了。"
@@ -1991,7 +1991,7 @@ def test_commentary_mixed_with_a_disclosure_is_not_a_disposable_preface():
     assert not rapport.without_aside("","你这个问题问得好，我很喜欢你。","到现在也没有变过。","你觉得呢？")
     assert rapport.wording("问得跟最后一道大题似的。")
     assert rapport.wording("又问一遍？怕我敷衍你啊。")
-    from linxi import social
+    from digitalhuman import social
     assert social.self_commentary("刚说完那半句，我自己倒有点卡住了。")
     assert social.self_commentary("刚才那话我只说了一半。")
     assert not social.self_commentary("刚才那条路是沿河的。")

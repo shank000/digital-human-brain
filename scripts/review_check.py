@@ -11,10 +11,10 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
-from linxi import extensions,home
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
+from digitalhuman import extensions,home
 
 
 async def check(folder):

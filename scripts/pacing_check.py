@@ -9,10 +9,10 @@ import time
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.cloud import CloudError, DeepSeek
-from linxi.config import Config
-from linxi.server import Speech
-from linxi import voice
+from digitalhuman.cloud import CloudError, DeepSeek
+from digitalhuman.config import Config
+from digitalhuman.server import Speech
+from digitalhuman import voice
 
 SCENES=[
     ("想词","嗯……怎么说呢，我是有点儿舍不得。","亲近","找词","怎么说","轻声","难过","嗯"),

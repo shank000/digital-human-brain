@@ -26,19 +26,19 @@ const traceNames={feeling:'心情',sense:'感知',memory:'记忆',learn:'学习'
 const triggers={return:'你回来时',rain:'下次下雨时',free:'你忙完时',knock:'有人敲门时'}
 const sources={mr:'空间引擎',room:'虚拟房间',camera:'摄像头',upload:'图片',control:'用户设置',microphone:'麦克风'}
 const space=spatialView(toast)
-const dict={mobile:'我的手机',qwen:'连接千问实时语音',handset:'专用手机',recovery:'记忆备份',skills:'技能与经验',day:'她的日常',spaceConsent:'实景同框',performance:'声音与动作',credential:'连接 DeepSeek',cameraConsent:'摄像头与云端识别',journal:'林汐的手记',history:'对话记录',mood:'心境与动机',settings:'连接与设置',world:'房间与实景',trace:'行为轨迹',
+const dict={mobile:'我的手机',qwen:'连接千问实时语音',handset:'专用手机',recovery:'记忆备份',skills:'技能与经验',day:'她的日常',spaceConsent:'实景同框',performance:'声音与动作',credential:'连接 DeepSeek',cameraConsent:'摄像头与云端识别',journal:'数字人的手记',history:'对话记录',mood:'心境与动机',settings:'连接与设置',world:'房间与实景',trace:'行为轨迹',
   task:'添加约定',erase:'清空个人数据',forget:'忘记这件事',new:'开启新对话',cancel:'取消约定'}
 let snapshot, socket, connected=false, cursor=null, drawer='', toastTimer, pendingId
-let voiceStyle=localStorage.getItem('linxi-voice-style')||'close'
+let voiceStyle=localStorage.getItem('digitalhuman-voice-style')||'close'
 const qwenVoice=name=>name==='lingxin'
-let selectedVoice=localStorage.getItem('linxi-speaker')==='tide'?'tide':'stella'
+let selectedVoice=localStorage.getItem('digitalhuman-speaker')==='tide'?'tide':'stella'
 const bodyVoice=()=>selectedVoice==='tide'?'tide':'stella'
 let qwenBusy=false
-let studioVoice=localStorage.getItem('linxi-song-studio')!=='off'
+let studioVoice=localStorage.getItem('digitalhuman-song-studio')!=='off'
 function currentRoute(data){
   // A stored provider choice belongs to this browser. Adopt the configured
   // voice on first upgrade. Explicit subsequent choices always win.
-  const preferred=localStorage.getItem('linxi-voice-route')
+  const preferred=localStorage.getItem('digitalhuman-voice-route')
   if(preferred==='lingxin'||(!preferred&&data.qwen?.configured))selectedVoice='lingxin'
   else if(preferred==='stella'||preferred==='tide')selectedVoice=preferred
 }
@@ -73,8 +73,8 @@ function qwenSetup(){
 function chooseVoice(name){
   hush()
   selectedVoice=name
-  localStorage.setItem('linxi-speaker',name)
-  localStorage.setItem('linxi-voice-route',name)
+  localStorage.setItem('digitalhuman-speaker',name)
+  localStorage.setItem('digitalhuman-voice-route',name)
   warmedVoice=null
   voiceCapability()
   warmVoice()
@@ -90,7 +90,7 @@ async function bindQwen(){
   const ready=audioReady().then(()=>true,()=>false)
   try{
     const persist=!!$('q-save')?.checked
-    const result=await api('voice/qwen',{voice,token,workspace,persist},'POST',undefined,{'X-Linxi-Key':'qwen'})
+    const result=await api('voice/qwen',{voice,token,workspace,persist},'POST',undefined,{'X-DigitalHuman-Key':'qwen'})
     snapshot.qwen=result
     if(drawer!=='qwen'||!form.isConnected)return
     if(playing||snapshot.phase!=='idle'){
@@ -114,7 +114,7 @@ async function handleVoiceAction(a){
   if(a==='q-config'||a.startsWith('qselect-')){
     if(!cfg)return toast('请刷新页面后再连接')
     if(!cfg.configured||a==='q-config')return openDrawer('qwen')
-    if(playing||snapshot.phase!=='idle')return toast('等林汐说完再换声音')
+    if(playing||snapshot.phase!=='idle')return toast('等数字人说完再换声音')
     chooseVoice('lingxin')
     await audioReady()
     setAudio(true)
@@ -125,7 +125,7 @@ async function handleVoiceAction(a){
   if(a==='q-remove'){
     if(qwenBusy||playing||snapshot.phase!=='idle')return toast('等当前操作结束再移除')
     if(!confirm('移除此服务中的百炼语音密钥和本机保存的百炼密钥？DeepSeek 密钥不受影响。'))return
-    snapshot.qwen=await api('voice/qwen',undefined,'DELETE',undefined,{'X-Linxi-Key':'qwen'})
+    snapshot.qwen=await api('voice/qwen',undefined,'DELETE',undefined,{'X-DigitalHuman-Key':'qwen'})
     if(qwenVoice(selectedVoice))chooseVoice('stella')
     openDrawer('performance')
     toast('已移除百炼语音密钥')
@@ -145,16 +145,16 @@ async function handleVoiceAction(a){
   }
 }
 const soundEnabled=()=>nativeVoice?.active()?!nativeVoice.muted():audioOn
-let audioOn=localStorage.getItem('linxi-cloud-audio')==='on', audioContext, speaker, playing, playbackNo=0
-let inflect=localStorage.getItem('linxi-inflect')!=='off'
-let bodySounds=localStorage.getItem('linxi-body-sounds')!=='off'
+let audioOn=localStorage.getItem('digitalhuman-cloud-audio')==='on', audioContext, speaker, playing, playbackNo=0
+let inflect=localStorage.getItem('digitalhuman-inflect')!=='off'
+let bodySounds=localStorage.getItem('digitalhuman-body-sounds')!=='off'
 const strengths={subtle:.62,natural:1,vivid:1.27}
-let dynamics=localStorage.getItem('linxi-dynamics')||'natural'
+let dynamics=localStorage.getItem('digitalhuman-dynamics')||'natural'
 if(!Object.hasOwn(strengths,dynamics))dynamics='natural'
 let sharedFile=null,androidUrl,androidTimer,frameRequest,frameId=-1,framePage=''
 let chosenTopic='', chosenApp='bili', dayPage='phone', library,previewAudio,songbook
 let rigKind='anime', loadingRig, cloudError=''
-let micGeneration=0, softMic=localStorage.getItem('linxi-soft-mic')!=='off'
+let micGeneration=0, softMic=localStorage.getItem('digitalhuman-soft-mic')!=='off'
 let unwatch,recorder,micStream, cameraStream, cameraTimer, recordedUntil, captureGeneration=0
 let voiceRecording=false, rigActive=false, lastSpeech='', lastSong=null, subtitleKey='', voicePending=false
 const roomNoise=roomAudio({
@@ -246,7 +246,7 @@ function online(){
 }
 function lists(){
   const {memories,tasks}=snapshot
-  const banner = '<button class="reflection journal-btn" data-open="journal">'+icon('memory')+'<span>林汐的手记　'+(snapshot.journal?.length||'')+'</span>'+icon('chevron')+'</button>'
+  const banner = '<button class="reflection journal-btn" data-open="journal">'+icon('memory')+'<span>数字人的手记　'+(snapshot.journal?.length||'')+'</span>'+icon('chevron')+'</button>'
   const feelings=snapshot.affect
   const dayLink=feelings?.events?'<button class="reflection journal-btn" data-open="mood">'+icon('pulse')+'<span>今天的心情　'+esc(feelings.name)+'</span>'+icon('chevron')+'</button>':''
   const markup = banner + dayLink + (memories.length?memories.map(m=>`<article class="entry">
@@ -284,7 +284,7 @@ function caption(){
   if(continuous?.batch){
     label='你';text=continuous.batch.partial||''
   }else if(playing?.murmur&&playing.started&&!speaking){
-    label='林汐'
+    label='数字人'
     text=playing.murmur
   }else if(snapshot.phase==='reading'&&s.phone?.screen){
     const q=s.phone.screen
@@ -304,15 +304,15 @@ function caption(){
   }else if(thinking){
     text=visibleMessage(latest)
     label=snapshot.harness?.checking_song?'正在核对《'+snapshot.harness.checking_song+'》的词谱':
-      snapshot.choice==='认真推理'?'林汐在认真琢磨':'林汐在想'
+      snapshot.choice==='认真推理'?'数字人在认真琢磨':'数字人在想'
   }else if(latest?.role==='user'&&['先不接话','留白'].includes(snapshot.choice)){
     label='你'
     text=latest.text
   }else if(latest?.role==='user'&&snapshot.choice==='按约定，安静陪着你'){
-    label='林汐 · 倾听'
+    label='数字人 · 倾听'
     text='安静陪着你'
   }else if(latest?.role==='user'&&snapshot.choice?.startsWith('动作 · ')){
-    label='林汐 · 动作'
+    label='数字人 · 动作'
     text=snapshot.choice.slice(5)
   }else if(latest?.role==='user'&&['等待连接 DeepSeek','DeepSeek 未能回应'].includes(snapshot.choice)){
     label='连接提示'
@@ -322,11 +322,11 @@ function caption(){
     text=latest.source==='phone_draft'?'写下了一条私聊草稿':'手机已确认发送'
   }else if(latest?.role==='assistant'&&Object.hasOwn(songLabels,latest.source)){
     if(snapshot.playable===latest.id)lastSong=latest.id
-    label='林汐 · '+(playing?.singing?(voicePending?'准备清唱':'正在清唱'):lastSong!==null?songLabels[latest.source]:'歌词')
-    if(playing?.verse)label='林汐 · 《'+playing.verse.title+'》'
+    label='数字人 · '+(playing?.singing?(voicePending?'准备清唱':'正在清唱'):lastSong!==null?songLabels[latest.source]:'歌词')
+    if(playing?.verse)label='数字人 · 《'+playing.verse.title+'》'
     text=playing?.verse?.line||latest.text
   }else if(latest?.role==='assistant'){
-    label=latest.source==='task'?'林汐 · 提醒':latest.source==='interrupted'?'林汐 · 说到一半':'林汐'
+    label=latest.source==='task'?'数字人 · 提醒':latest.source==='interrupted'?'数字人 · 说到一半':'数字人'
     text=latest.source==='interrupted'?(latest.text?latest.text+'…':''):visibleMessage(latest)
   }else if(s.quiet||s.busy||s.presence==='away'){
     label=latest?'你':''
@@ -335,14 +335,14 @@ function caption(){
     label='你'
     text=latest.text
   }else{
-    label='林汐'
+    label='数字人'
     text=''
   }
   if(snapshot.interrupted&&latest?.role==='user'&&snapshot.phase==='idle'&&!s.home?.job&&latest.text.match(/^(停|等等|打住|暂停)/)){
     label='你';text=latest.text
   }
   if(lastSong!==null&&speaking)write($('activity'),playing?.singing&&!voicePending?'正在清唱':audioOn?'准备清唱':'等待播放')
-  if(nativeVoice?.active()&&label.startsWith('林汐')&&latest?.role==='assistant')nativeVoice.caption(text,latest.id)
+  if(nativeVoice?.active()&&label.startsWith('数字人')&&latest?.role==='assistant')nativeVoice.caption(text,latest.id)
   const key=label+text
   if(subtitleKey!==key){
     $('speaker-name').textContent=label
@@ -354,7 +354,7 @@ function caption(){
   $('caption').classList.toggle('waiting',thinking)
   $('caption').classList.toggle('phone-state',snapshot.phase==='reading'&&!!s.phone?.screen&&!continuous?.batch&&!playing?.murmur)
   $('interrupt').hidden=!(playing||voicePending||speaking||thinking||snapshot.phase==='reading'||s.test_controls&&(['initiating','reading','planning','creating'].includes(snapshot.phase)||!!s.home?.job))
-  lastSpeech=label==='林汐'||label==='林汐 · 提醒'?text:''
+  lastSpeech=label==='数字人'||label==='数字人 · 提醒'?text:''
   $('speaker-label').disabled=!playing&&!lastSpeech&&lastSong===null
   $('speaker-label').title=playing?'停止播放':lastSong!==null?'播放这段清唱':'朗读这句话'
   $('caption').classList.toggle('song',lastSong!==null)
@@ -447,7 +447,7 @@ async function avatar(mode,remember=true){
     await loadingRig
     rigActive=!['anime','portrait'].includes(mode)
     rigKind=mode
-    if(remember)localStorage.setItem('linxi-look-v3',mode)
+    if(remember)localStorage.setItem('digitalhuman-look-v3',mode)
     $('room').dataset.avatar=mode
   }finally{loadingRig=null}
 }
@@ -515,7 +515,7 @@ async function applyAction(a,paired){
   if(a.kind==='speak'||a.kind==='sing'){
     const text=a.args.text || snapshot.messages.find(m=>m.id===a.args.message)?.text
     if(!text)return 'failed'
-    if(!soundEnabled()&&!(a.kind==='sing'&&localStorage.getItem('linxi-cloud-audio')===null&&audioContext?.state==='running')){
+    if(!soundEnabled()&&!(a.kind==='sing'&&localStorage.getItem('digitalhuman-cloud-audio')===null&&audioContext?.state==='running')){
       if(a.kind==='speak'&&flowCaptions(a))return showCaption(a,text)
       return a.kind==='sing'?'deferred':'done'
     }
@@ -641,7 +641,7 @@ if(mobileClient){
 }
 
 function dayHtml(s){
-  if(!s.home)return note('请重启林汐服务，加载新版画室。')
+  if(!s.home)return note('请重启数字人服务，加载新版画室。')
   if(s.phone.desk&&songbook)s.phone.desk.content.music=songbook
   return daily.body(s,snapshot.now,dayPage,chosenTopic,chosenApp,previewAudio?.songId)
 }
@@ -679,8 +679,8 @@ function checkPair(epoch){
 function devicePanel(s){
   const d=handset
   if(!d)return note('正在检查手机连接…')
-  const info=title('林汐的个人微信')+
-    note('在她的专用安卓手机安装「林汐随身」，确认微信登录的是她的专用号。电脑与手机需在同一个可信局域网。')
+  const info=title('数字人的个人微信')+
+    note('在她的专用安卓手机安装「数字人随身」，确认微信登录的是她的专用号。电脑与手机需在同一个可信局域网。')
   const home=group(btn('连接与设置','settings','back'),btn('查看她的手机','day','phone'))
   const resume=btn('刷新状态','handset','refresh')
   const stop=btn(d.paired?'解除配对':'停止配对','unpair-phone','close','danger')
@@ -692,8 +692,8 @@ function devicePanel(s){
       note(s.retain?'私聊与动态草稿可在手机查看。发布和收件人由你在微信里确认。':'临时会话期间，手机端暂停同步。')+
       group(resume,stop)
   }else if(d.image){
-    center='<figure class="pair-code"><img id="pair-image" alt="仅供林汐随身扫描的临时配对码" src="'+esc(d.image)+'"><figcaption>打开林汐随身扫码　·　'+fmt(d.expires,true)+' 失效</figcaption></figure>'+
-      note('二维码仅可用一次。请勿转发或截图，手机能访问林汐的微信记录和动态草稿。')+stop
+    center='<figure class="pair-code"><img id="pair-image" alt="仅供数字人随身扫描的临时配对码" src="'+esc(d.image)+'"><figcaption>打开数字人随身扫码　·　'+fmt(d.expires,true)+' 失效</figcaption></figure>'+
+      note('二维码仅可用一次。请勿转发或截图，手机能访问数字人的微信记录和动态草稿。')+stop
   }else if(!s.retain){
     center=note('当前为临时对话，暂停新配对。')+(d.online?stop:'')
   }else if(address){
@@ -706,7 +706,7 @@ function recoveryPanel(s){
   const info=vault
   if(!info)return note('正在读取本机副本状态…')
   const state=info.at?'最近备份　'+date(info.at)+'　·　'+info.copies+' 份':'尚无已验证的恢复副本'
-  return title('本机记忆与恢复')+note('林汐使用本机 SQLite 保存对话与经历。主库未加密，自动副本用当前 Windows 账户保护。')+
+  return title('本机记忆与恢复')+note('数字人使用本机 SQLite 保存对话与经历。主库未加密，自动副本用当前 Windows 账户保护。')+
     '<section class="vault-state"><b>'+esc(state)+'</b>'+
     (info.at?'<p>对话 '+info.messages+' 条　记忆 '+info.facts+' 条　手记 '+info.journals+' 篇</p>':'')+'</section>'+
     (info.error?note(info.error):'')+
@@ -774,7 +774,7 @@ function refreshDetail(){
     const rain=s.world.rain.value==='on'
     const scene=s.world.scene
     html=group(btn(space.active?'退出实景':'实景同框','space','focus',space.active?'active':''))+
-      note('在摄像头实景中和林汐对话。可以用定位卡安排她的位置和视线。')+
+      note('在摄像头实景中和数字人对话。可以用定位卡安排她的位置和视线。')+
       (s.test_controls?title('虚拟房间')+group(btn(rain?'让雨停下':'窗外下雨','rain',rain?'cloud':'rain'),
       btn('轻敲房门','knock','door'),btn(s.world.noise?.value==='loud'?'恢复安静':'突然的响声','noise','pulse'),btn(s.world.light.value==='bright'?'调暗台灯':'调亮台灯','lamp','light'),
       btn(s.presence==='here'?'暂时离开':'回到房间','presence','enter'),
@@ -818,7 +818,7 @@ function refreshDetail(){
       (snapshot.attention?.topic?title('这轮在聊')+note(snapshot.attention.topic):'')+
       (snapshot.attention?.stance?note('对方希望的方式 · '+snapshot.attention.stance):'')+
       (snapshot.concerns.length?title('留意的后续')+snapshot.concerns.map(r=>note(r.slot.slice(5)+' · '+date(r.due)+' 后再考虑问候')).join(''):'')+
-      (snapshot.episodes.length?title('想起的经历')+snapshot.episodes.map(e=>note(date(e.at)+'　'+(e.role==='assistant'?'林汐说过':'你说过')+'「'+e.text+'」')).join(''):'')+
+      (snapshot.episodes.length?title('想起的经历')+snapshot.episodes.map(e=>note(date(e.at)+'　'+(e.role==='assistant'?'数字人说过':'你说过')+'「'+e.text+'」')).join(''):'')+
       (snapshot.traces.length?snapshot.traces.map(e=>
       `<div class="trace"><time>${fmt(e.at,true)}</time><em>${traceNames[e.kind]||'事件'}</em><span>${esc(e.label)}</span></div>`).join(''):
       `<div class="empty">${icon('pulse')}还没有新事件<span>发生过的事会留在这里</span></div>`)+
@@ -832,7 +832,7 @@ function refreshDetail(){
   }else if(drawer==='qwen'){
     html=qwenSetup()
   }else if(drawer==='performance'){
-    const faces=group(btn('动漫林汐','anime','person',rigKind==='anime'?'active':''),btn('写实肖像','portrait','person',rigKind==='portrait'?'active':''))
+    const faces=group(btn('动漫数字人','anime','person',rigKind==='anime'?'active':''),btn('写实肖像','portrait','person',rigKind==='portrait'?'active':''))
     html=qwenControls()+title('DeepSeek 语音')+group(btn('海星 · 女声','voice-stella','headphones',selectedVoice==='stella'?'active':''),
       btn('暗潮 · 男声','voice-tide','headphones',selectedVoice==='tide'?'active':''))+
       title('播放与语气')+'<div class="motion-grid">'+[['close','轻柔'],['air','清亮'],['raw','原声']].map(([k,v])=>btn(v,'tone-'+k,null,voiceStyle===k?'active':'')).join('')+'</div>'+
@@ -845,10 +845,10 @@ function refreshDetail(){
       group(btn('重读「明天」','inflection-when','play'),btn('重读「再去」','inflection-what','play'))+
       '<div class="motion-grid">'+btn('拖音','cadence-vowel','play')+btn('改口','cadence-rethink','play')+btn('转念','cadence-turn','play')+'</div>'+
       note(qwenVoice(selectedVoice)?'用同一句话实时合成不同语气，重音和停顿会略有变化。试听不写入对话。':'用同一段录音比较重读位置。试听不写入对话。')+
-      toggle('播放林汐的声音','voice',audioOn)+
+      toggle('播放数字人的声音','voice',audioOn)+
       toggle('思考短音、呼吸、哈欠与翻书等动作声','body-sounds',bodySounds)+
-      note('等待较久时，林汐偶尔会轻声念出在意的词。最多每 45 秒额外请求一次 MAX，按量计费。')+
-      toggle(nativeVoice?.selected()?'林汐 · 全双工通话':'连续语音对话','continuous',Boolean(continuous||nativeVoice?.active()))+
+      note('等待较久时，数字人偶尔会轻声念出在意的词。最多每 45 秒额外请求一次 MAX，按量计费。')+
+      toggle(nativeVoice?.selected()?'数字人 · 全双工通话':'连续语音对话','continuous',Boolean(continuous||nativeVoice?.active()))+
       toggle('留意轻声和呼气','softMic',softMic)+
       title('语音识别 · DeepSeek ASR')+
       '<select id="mic-choice" aria-label="语音输入设备"><option value="">系统默认麦克风</option></select>'+
@@ -862,13 +862,13 @@ function refreshDetail(){
       note('报歌名和歌手即可点歌。'+(state().phone_on&&state().retain?'没学过的歌会用歌名和歌手查公开词谱，核对好才会带词唱一小段。':'打开手机和长期记忆后才会查找新词谱。')+'也可以只听哼唱。')+
       note('学习新歌会访问 LRCLIB 和公开曲谱库。保留的唱词、旋律与来源随个人数据保存在本机。')+
       note('清哼一段或用回形针发送单声部录音。也可以直接发送“简谱：1235 6532 1-”。想填词时，在下一行写“歌词：”和对应的字。她会自己决定唱不唱。')+
-      note(nativeVoice?.selected()?'全双工沿用林汐的说话声音、情绪和停顿设置。':'连续听写在持续人声出现时打断朗读。原生全双工可从主页麦克风旁切换。')+
+      note(nativeVoice?.selected()?'全双工沿用数字人的说话声音、情绪和停顿设置。':'连续听写在持续人声出现时打断朗读。原生全双工可从主页麦克风旁切换。')+
       title('实时形象')+faces+
-      group(btn('立体林汐','human','cube',rigKind==='human'?'active':''),btn('全息投影','hologram','cube',rigKind==='hologram'?'active':''),btn('导入模型','rig','cube'))+
+      group(btn('立体数字人','human','cube',rigKind==='human'?'active':''),btn('全息投影','hologram','cube',rigKind==='hologram'?'active':''),btn('导入模型','rig','cube'))+
       (s.test_controls?title('试试这些动作')+`<div class="motion-grid">${[['smile','微笑'],['blink','眨眼'],['nod','点头'],['tilt','侧耳'],['shake','摇头'],['wave','挥手']].map(([k,v])=>btn(v,'pose-'+k)).join('')}</div>`+
       note('默认肖像会眨眼、呼吸，随心情和语音改变表情。点头和微笑可直接预览。挥手临时切换到立体形象。'):note('眨眼、视线和小动作随她的状态变化。'))
   }else if(drawer==='settings'&&mobileClient){
-    html=title('我的手机')+note('已连接电脑上的林汐。通话、聊天和她的日常都在同一间画室。')+
+    html=title('我的手机')+note('已连接电脑上的数字人。通话、聊天和她的日常都在同一间画室。')+
       note(model.name+' · '+model.status+(model.reasoning_effort?' · '+model.reasoning_effort.toUpperCase():''))+
       note(snapshot.live?.configured?'千问 Audio 4.0 可用，开启麦克风后按通话时长计费。':'电脑尚未连接千问 Audio 4.0，可先打字或录音。')+
       toggle('朗读新的回应','voice',audioOn)+
@@ -887,27 +887,27 @@ function refreshDetail(){
       group(btn('检查连接','check','refresh'),btn(model.configured?'临时换密钥':'连接密钥','credential','lock'))+
       group(btn('声音与动作','performance','motion'),btn('她的日常','day','phone'))+
       title('千问 4.0 原生全双工')+
-      note((snapshot.live?.configured?'本次服务已配置按量连接。':'使用千问按量付费密钥。')+'千问 4.0 持续听写，按连接时长计费。林汐用原来的 DeepSeek MAX、记忆和声音回应。转写遵循「保留对话与长期记忆」开关。通话录音和全双工密钥不会写入本机磁盘。')+
+      note((snapshot.live?.configured?'本次服务已配置按量连接。':'使用千问按量付费密钥。')+'千问 4.0 持续听写，按连接时长计费。数字人用原来的 DeepSeek MAX、记忆和声音回应。转写遵循「保留对话与长期记忆」开关。通话录音和全双工密钥不会写入本机磁盘。')+
       '<div class="live-login"><label for="native-voice-key">千问按量密钥</label><input id="native-voice-key" type="password" placeholder="'+(snapshot.live?.configured?'当前服务已设置，可在本页临时更换':'仅用于本页')+'" autocomplete="off" spellcheck="false"><button type="button" id="native-voice-save">在本页启用</button><p id="native-voice-key-status" role="status"></p></div>'+
-      group(btn('我的手机','mobile','phone'),btn('林汐的专用手机','handset','phone'))+
+      group(btn('我的手机','mobile','phone'),btn('数字人的专用手机','handset','phone'))+
       btn('记忆备份','recovery','archive','wide')+
       title('连接与权限')+
-      (s.test_controls?toggle('允许林汐主动开口','initiative',s.initiative)+toggle('自主探索和创作','living_on',s.living_on):'')+
+      (s.test_controls?toggle('允许数字人主动开口','initiative',s.initiative)+toggle('自主探索和创作','living_on',s.living_on):'')+
       toggle('允许联网阅读公开摘要','phone_on',s.phone_on)+
       note('自主阅读和构思会使用 DeepSeek 额度。允许后台运行时，页面关闭后也会继续。')+
       toggle('关掉页面也继续生活','background',s.background)+
       toggle('保留对话与长期记忆','retain',s.retain)+toggle('朗读新的回应','voice',audioOn)+
-      toggle(nativeVoice?.selected()?'林汐 · 全双工通话':'连续语音（自动发送）','continuous',Boolean(continuous||nativeVoice?.active()))+
+      toggle(nativeVoice?.selected()?'数字人 · 全双工通话':'连续语音（自动发送）','continuous',Boolean(continuous||nativeVoice?.active()))+
       note(nativeVoice?.selected()?'通话时双方都能开口。回到后台会自动挂断。':'录音模式下，连续听写会在停顿后自动发送。')+
       note('关闭记录会切换到临时对话。之前的记忆仍可供她参考，明确创建的约定会保留。')+
       title('数据管理')+note('记忆存放在本机 SQLite，未经加密。请勿在共享电脑中录入敏感信息。')+
       note('记忆检索　'+snapshot.retrieval)+group(btn('行为轨迹','trace','pulse'),btn('开启新对话','new','new'))+
       btn('清空个人数据','erase','delete','danger wide')
   }else if(drawer==='credential'){
-    html=note('密钥只交给这台电脑上的林汐服务，用于连接 api.deepseek.com。本次输入仅在服务退出前有效。')+
+    html=note('密钥只交给这台电脑上的数字人服务，用于连接 api.deepseek.com。本次输入仅在服务退出前有效。')+
       `<form id="auth-form" autocomplete="off"><label for="api-key">DeepSeek API Key</label><input id="api-key" type="password" autocomplete="new-password" required maxlength="256" minlength="12" placeholder="输入密钥"><button type="submit" class="chip strong">验证并连接</button></form>`
   }else if(drawer==='spaceConsent'){
-    html=note('使用摄像头作背景。定位卡只在浏览器内识别，林汐的大脑仅收到卡片方位。不会把视频帧交给云端。退出实景或切换标签页即停止取景。')+
+    html=note('使用摄像头作背景。定位卡只在浏览器内识别，数字人的大脑仅收到卡片方位。不会把视频帧交给云端。退出实景或切换标签页即停止取景。')+
       group(btn('进入实景','start-space','camera','strong'),btn('暂不开启','back'))+
       title('可选的定位卡')+note('在另一块屏幕上展示或打印后剪开。座位卡放在画面下半部，移动关注卡可以引导她转头。')+
       '<a class="cards-link" target="_blank" rel="noopener" href="./cards.html"><img src="./card-14.svg" alt=""><img src="./card-27.svg" alt="">查看与打印定位卡 ↗</a>'
@@ -922,7 +922,7 @@ function refreshDetail(){
       <option value="custom">自定义时间</option><option value="return">我下次回来时</option><option value="free">我结束专注时</option>
       <option value="rain">下次下雨时</option><option value="knock">下次有人敲门时</option></select>
       <input type="datetime-local" id="task-time" hidden aria-label="提醒时间">
-      ${note('安静、专注或离开时，林汐会等你方便再提醒。')}
+      ${note('安静、专注或离开时，数字人会等你方便再提醒。')}
       <button type="submit" class="chip strong">记下约定</button></form>`
   }else if(['erase','forget','cancel','new'].includes(drawer)){
     const row=snapshot.memories.find(m=>m.id===pendingId)
@@ -1064,7 +1064,7 @@ function pluginPanel(plugins,learning){
     sectionRows('中文适配技能 · 上游版本或修订号',learning?.skills)+'</details>'
 }
 function turnReceipt(batch){
-  const label=[batch.engine||'林汐',batch.status,batch.steps?batch.steps+' 步':''].filter(Boolean).join(' · ')
+  const label=[batch.engine||'数字人',batch.status,batch.steps?batch.steps+' 步':''].filter(Boolean).join(' · ')
   return `<div class="used-skills"><time>${fmt(batch.at)}</time><span>${esc(label)}
     ${batch.plugins?.length?'<small>扩展 · '+esc(batch.plugins.join('、'))+'</small>':''}
     ${batch.android_agent?'<small>Android Use · '+esc(batch.android_agent.state)+' · 已核对 '+batch.android_agent.verified.length+' 步</small>':''}
@@ -1085,10 +1085,10 @@ function turnReceipt(batch){
     }).join('')}${evidenceLinks(batch)}</span></div>`
 }
 function historyHtml(messages){
-  return messages.map(m=>`<article class="history ${m.role}"><h3>${m.role==='user'?'你':'林汐'}　${date(m.at)}${m.source==='task'?' · 约定':m.source==='phone_draft'?' · 微信草稿':m.source==='phone_sent'?' · 微信已确认':m.source==='interrupted'?(m.text?' · 中断，约说到这里':' · 中断，未确认播出内容'):Object.hasOwn(songLabels,m.source)?' · '+({song_done:'清唱已播放',song_cut:'清唱中断',song_ready:'清唱准备中',song_wait:'歌词未播放',song_failed:'清唱未完成'})[m.source]:''}</h3><span data-speech="${m.id}">${esc(visibleMessage(m))}</span>${m.role==='user'?evidenceLinks(snapshot.harness?.recent?.find(v=>v.origin===m.id)):''}</article>`).join('')
+  return messages.map(m=>`<article class="history ${m.role}"><h3>${m.role==='user'?'你':'数字人'}　${date(m.at)}${m.source==='task'?' · 约定':m.source==='phone_draft'?' · 微信草稿':m.source==='phone_sent'?' · 微信已确认':m.source==='interrupted'?(m.text?' · 中断，约说到这里':' · 中断，未确认播出内容'):Object.hasOwn(songLabels,m.source)?' · '+({song_done:'清唱已播放',song_cut:'清唱中断',song_ready:'清唱准备中',song_wait:'歌词未播放',song_failed:'清唱未完成'})[m.source]:''}</h3><span data-speech="${m.id}">${esc(visibleMessage(m))}</span>${m.role==='user'?evidenceLinks(snapshot.harness?.recent?.find(v=>v.origin===m.id)):''}</article>`).join('')
 }
 function openDrawer(type){
-  if(!snapshot)return toast('还在连接林汐服务')
+  if(!snapshot)return toast('还在连接数字人服务')
   if(mobileClient&&['qwen','credential','handset','new','forget','cancel','erase','recovery'].includes(type))return toast('请在电脑上的画室操作')
   if(drawer==='mobile'&&type!=='mobile')pairedPhone.clear()
   if(drawer==='handset'&&type!=='handset')endPairView()
@@ -1125,8 +1125,8 @@ async function doAction(a){
   }
   if(a==='restart-android'){
     if(mobileClient||!s.phone?.android?.restart)return
-    if(!confirm('重启林汐的专用安卓？当前应用会关闭，已安装的应用和已保存的数据会保留。'))return
-    const status=await api('android/restart',{},'POST',undefined,{'X-Linxi-Android':'restart'})
+    if(!confirm('重启数字人的专用安卓？当前应用会关闭，已安装的应用和已保存的数据会保留。'))return
+    const status=await api('android/restart',{},'POST',undefined,{'X-DigitalHuman-Android':'restart'})
     toast(status.connected?'专用安卓已连接，正在核对画面':status.error||status.label)
     return
   }
@@ -1143,7 +1143,7 @@ async function doAction(a){
     if(a==='pair-phone'&&!ip)return toast('请选择与手机同网的地址')
     let next
     if(a==='pair-phone'){
-      const current=await api('handset/pair?ip='+encodeURIComponent(ip),undefined,'POST',undefined,{'X-Linxi-Device':'pair'})
+      const current=await api('handset/pair?ip='+encodeURIComponent(ip),undefined,'POST',undefined,{'X-DigitalHuman-Device':'pair'})
       next={...current,networks:handset.networks}
     }else{
       if(a==='unpair-phone')await api('handset',undefined,'DELETE')
@@ -1288,20 +1288,20 @@ async function doAction(a){
   }
   if(a.startsWith('dynamics-')){
     dynamics=a.slice(9)
-    localStorage.setItem('linxi-dynamics',dynamics)
+    localStorage.setItem('digitalhuman-dynamics',dynamics)
     inflect=true
-    localStorage.setItem('linxi-inflect','on')
+    localStorage.setItem('digitalhuman-inflect','on')
     hush()
     return refreshDetail()
   }
   if(a.startsWith('tone-')){
     voiceStyle=a.slice(5)
-    localStorage.setItem('linxi-voice-style',voiceStyle)
+    localStorage.setItem('digitalhuman-voice-style',voiceStyle)
     hush()
     return refreshDetail()
   }
   if(a.startsWith('voice-')){
-    if(playing?.actionId)return toast('等林汐说完再换声音')
+    if(playing?.actionId)return toast('等数字人说完再换声音')
     chooseVoice(a.slice(6))
     return refreshDetail()
   }
@@ -1336,7 +1336,7 @@ async function doAction(a){
       if(!snapshot.model.configured)return openDrawer('credential')
       close()
       setAudio(true)
-      await play('嗨，我是林汐。嗯……你听我这样说话，声音会不会有点轻？',null,{kind:'gesture',args:{name:rigActive?'wave':'smile'}})
+      await play('嗨，我是数字人。嗯……你听我这样说话，声音会不会有点轻？',null,{kind:'gesture',args:{name:rigActive?'wave':'smile'}})
       return
     }
     case 'check':snapshot.model=await api('model/check');refreshDetail();return
@@ -1420,7 +1420,7 @@ function setAudio(on){
   if(on&&qwenVoice(selectedVoice)&&!snapshot?.qwen?.configured)return openDrawer('qwen')
   audioOn=on
   voiceCapability()
-  localStorage.setItem('linxi-cloud-audio',on?'on':'off')
+  localStorage.setItem('digitalhuman-cloud-audio',on?'on':'off')
   refreshAudio()
   if(!on)hush()
   else audioReady().catch(()=>toast('浏览器没有允许声音播放'))
@@ -1670,7 +1670,7 @@ async function vision(file,live=false,gen=captureGeneration){
     if(cameraStream&&captureGeneration===gen)$('camera-label').textContent=data.summary
     return
   }
-  mediaText(data.summary+' · 已给林汐看过')
+  mediaText(data.summary+' · 已给数字人看过')
   $('input').focus()
 }
 function stopCamera(){
@@ -1724,7 +1724,7 @@ async function cameraToggle(consent=false){
   }catch(e){stopCamera();toast('无法打开摄像头，请检查设备和浏览器权限。')}
 }
 
-let micId=localStorage.getItem('linxi-mic')||'',testingMic=null
+let micId=localStorage.getItem('digitalhuman-mic')||'',testingMic=null
 function micOptions(){
   return {audio:{echoCancellation:true,noiseSuppression:!softMic,autoGainControl:true,channelCount:{ideal:1},
                  ...(micId?{deviceId:{exact:micId}}:{})}}
@@ -1895,7 +1895,7 @@ async function send(){
     field.focus()
     return
   }
-  if(!connected)return toast('正在连接林汐服务，文字已保留')
+  if(!connected)return toast('正在连接数字人服务，文字已保留')
   // The brain emits an explicit stop when a real turn supersedes speech.
   // A flurry of punctuation may arrive while she is finishing her own sentence.
   continuous?.cancel()
@@ -1906,7 +1906,7 @@ async function send(){
   try{
     // Unlock on the user gesture. Whether this is an invitation to sing can depend
     // on an earlier turn, so only the agent's sing action decides what plays.
-    if(audioOn||localStorage.getItem('linxi-cloud-audio')===null){
+    if(audioOn||localStorage.getItem('digitalhuman-cloud-audio')===null){
       audioReady().catch(()=>{})
     }
     if(file){
@@ -1947,14 +1947,14 @@ $('detail').addEventListener('change',handle(async e=>{
   if(e.target.id==='phone-topic'){chosenTopic=e.target.value;return}
   const key=e.target.dataset.setting
   if(e.target.id==='mic-choice'){
-    micId=e.target.value;localStorage.setItem('linxi-mic',micId)
+    micId=e.target.value;localStorage.setItem('digitalhuman-mic',micId)
     releaseTest()
     if(continuous){endConversation();await startConversation()}
     return
   }
   if(key==='softMic'){
     softMic=e.target.checked
-    localStorage.setItem('linxi-soft-mic',softMic?'on':'off')
+    localStorage.setItem('digitalhuman-soft-mic',softMic?'on':'off')
     if(continuous){endConversation();await startConversation()}
     return
   }
@@ -1969,21 +1969,21 @@ $('detail').addEventListener('change',handle(async e=>{
   }
   if(key==='studio-voice'){
     studioVoice=e.target.checked
-    localStorage.setItem('linxi-song-studio',studioVoice?'on':'off')
+    localStorage.setItem('digitalhuman-song-studio',studioVoice?'on':'off')
     stopPreview()
     return
   }
   if(key==='body-sounds'){
     bodySounds=e.target.checked
     voiceCapability()
-    localStorage.setItem('linxi-body-sounds',bodySounds?'on':'off')
+    localStorage.setItem('digitalhuman-body-sounds',bodySounds?'on':'off')
     if(!bodySounds){thinkingSounds.stop();endTrailingVoice();roomNoise.stop();respiration.stop();if(playing?.murmur&&!playing.handover)hush()}
     else if(audioOn)await audioReady()
     return
   }
   if(key==='inflect'){
     inflect=e.target.checked
-    localStorage.setItem('linxi-inflect',inflect?'on':'off')
+    localStorage.setItem('digitalhuman-inflect',inflect?'on':'off')
     return
   }
   if(key==='voice')setAudio(e.target.checked)
@@ -1999,7 +1999,7 @@ $('detail').addEventListener('submit',handle(async e=>{
   if(e.target.id!=='auth-form')return taskAdd()
   const field=$('api-key'),secret=field.value.trim()
   field.value=''
-  const r=await fetch('/api/model/connect',{method:'POST',headers:{'X-Linxi-Key':'session'},body:secret})
+  const r=await fetch('/api/model/connect',{method:'POST',headers:{'X-DigitalHuman-Key':'session'},body:secret})
   const result=await r.json()
   if(!r.ok)throw Error(result.detail)
   snapshot.model=result
@@ -2025,7 +2025,7 @@ $('drawer').onclick=e=>{
 $('quiet').onclick=handle(async()=>{if(snapshot)await observe('quiet',state().quiet?'off':'on','control')})
 $('composer').onsubmit=e=>{e.preventDefault();send()}
 $('yield-turn').onclick=handle(async()=>{
-  if($('input').value.trim())return toast('输入框里还有内容，先发完或清空再让林汐接话。')
+  if($('input').value.trim())return toast('输入框里还有内容，先发完或清空再让数字人接话。')
   await api('say',{text:'我说完了，听你说。',modality:'text'})
 })
 let lastTyping=-Infinity
@@ -2143,7 +2143,7 @@ timeNow();setInterval(timeNow,15000)
 refreshAudio()
 startScene(toast)
 connect()
-const savedRig=localStorage.getItem('linxi-look-v3')
+const savedRig=localStorage.getItem('digitalhuman-look-v3')
 if(['human','hologram','portrait'].includes(savedRig))avatar(savedRig).catch(e=>toast(e.message))
 
 
@@ -2192,7 +2192,7 @@ async function startConversation(){
   if(document.hidden||generation!==micGeneration){stream.getTracks().forEach(t=>t.stop());return}
   let node,src
   try{
-    node=new AudioWorkletNode(audioContext,'linxi-listener',{numberOfInputs:2,numberOfOutputs:1,
+    node=new AudioWorkletNode(audioContext,'digitalhuman-listener',{numberOfInputs:2,numberOfOutputs:1,
       outputChannelCount:[1],channelCount:1,channelCountMode:'explicit',
       processorOptions:{soft:softMic,reference:true,health:true}})
     src=audioContext.createMediaStreamSource(stream)

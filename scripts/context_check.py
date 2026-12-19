@@ -12,8 +12,8 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.store import Store,terms
-from linxi.semantic import Recall
+from digitalhuman.store import Store,terms
+from digitalhuman.semantic import Recall
 
 
 # Each series has a unique original and a non-adjacent update. The wanted

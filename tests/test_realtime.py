@@ -5,11 +5,11 @@ import json
 
 import pytest
 
-from linxi import dialogue, first_voice, rapport
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt, Utterance
+from digitalhuman import dialogue, first_voice, rapport
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Utterance
 
 
 @pytest.fixture
@@ -199,11 +199,11 @@ def test_no_second_idle_invitation_immediately_after_a_followup(room):
 
 
 def test_room_clock_not_a_deadline_for_the_other_persons_story(room):
-    from linxi.cognition import context
+    from digitalhuman.cognition import context
     b=room
     story=context(b.s,b.clock(),[],[],"刚听完",False,"开会到八点半，晚饭还没吃。")
     current=context(b.s,b.clock(),[],[],"问时间",False,"你那边现在几点？")
-    assert "林汐这边的时间" not in story and "林汐这边的时间" in current
+    assert "数字人这边的时间" not in story and "数字人这边的时间" in current
 
 def test_compound_style_edit_keeps_safe_changes_after_a_failed_rewrite(room):
     async def run():
@@ -275,8 +275,8 @@ def test_audible_action_keeps_word_width_and_notices_question(room):
 
 @pytest.mark.parametrize("speaker",["stella","tide"])
 def test_verified_takes_are_only_for_fixed_auditions_and_interjections(room,speaker):
-    from linxi import voice,vocal_bank
-    from linxi.server import Speech
+    from digitalhuman import voice,vocal_bank
+    from digitalhuman.server import Speech
     async def scenario():
         api=room.model.api
         cache=vocal_bank.recordings()
@@ -308,7 +308,7 @@ def test_verified_takes_are_only_for_fixed_auditions_and_interjections(room,spea
 
 
 def test_bad_clip_index_does_not_expose_partial_audio(room,monkeypatch,tmp_path):
-    from linxi import voice,vocal_bank
+    from digitalhuman import voice,vocal_bank
     folder=vocal_bank.FOLDER
     (tmp_path/"intonation.flac").write_bytes((folder/"intonation.flac").read_bytes())
     index=json.loads((folder/"intonation.json").read_text("utf8"))
@@ -333,8 +333,8 @@ def test_bad_clip_index_does_not_expose_partial_audio(room,monkeypatch,tmp_path)
 def test_hesitation_and_a_short_question_have_different_audible_endings(room,speaker):
     import numpy as np
     import parselmouth as pm
-    from linxi.server import Speech
-    from linxi.voice import RATE
+    from digitalhuman.server import Speech
+    from digitalhuman.voice import RATE
     async def check():
         api=room.model.api
         async def ending(text):
@@ -376,7 +376,7 @@ def test_repair_after_barge_in_only_expresses_an_attitude_and_keeps_valid_emotio
 
 
 def test_repair_cannot_replace_a_song_action_factual_query_or_sensitive_conversation():
-    from linxi.cognition import conversational_repair,LiveReply
+    from digitalhuman.cognition import conversational_repair,LiveReply
     from pydantic import ValidationError
     scene={"未完的话":"改口","当面语音":{"话音重叠":{}}}
     for text in ("你愿意陪我还钱吗？我有个密码","陪我唱歌","陪我出去买菜","陪我看日出要几点","那你给我画","你看见我了吗"):
@@ -387,7 +387,7 @@ def test_repair_cannot_replace_a_song_action_factual_query_or_sensitive_conversa
 
 
 def test_saying_yes_does_not_put_her_on_the_road(room):
-    from linxi import grounding
+    from digitalhuman import grounding
     text="你愿不愿意陪我吃晚饭？"
     def check(line):
         return grounding.problem(line,room.s,room.clock(),text,False,scene_info={"对方更正后想谈的重点":text})
@@ -542,7 +542,7 @@ def test_optional_handoff_cannot_delete_a_refusal_or_numeric_fact():
 
 
 def test_live_first_beat_has_same_timing_and_attitude_signals_as_main(room):
-    from linxi.hearing import describe
+    from digitalhuman.hearing import describe
     async def run():
         b=room
         b.phase="thinking"
@@ -576,7 +576,7 @@ def test_live_first_beat_has_same_timing_and_attitude_signals_as_main(room):
     ("你小时候等下课那会儿，也嫌十分钟长吗？",False),
 ])
 def test_ordinary_shared_activity_and_repair_are_both_online(room,line,blocked):
-    from linxi.grounding import problem
+    from digitalhuman.grounding import problem
     text="你愿不愿意陪我看日出？"
     for scene in ({},{"对方更正后想谈的重点":text}):
         assert bool(problem(line,room.s,room.clock(),text,False,scene_info=scene))==blocked
@@ -643,7 +643,7 @@ def test_a_single_question_does_not_prevent_an_emotional_two_part_opening(room):
 
 
 def test_first_response_cannot_be_an_invented_personal_anecdote(room):
-    from linxi.grounding import problem
+    from digitalhuman.grounding import problem
     for line in ("我画过一个人，画完了跟没画似的。","小时候一个暑假能塞进多少事啊。"):
         assert not first_voice.acceptable(line,"我们交换一个秘密吧。",[],room.s,room.clock())
         assert problem(line,room.s,room.clock(),"说件你自己的事吧。",False)
@@ -658,7 +658,7 @@ def test_first_response_cannot_be_an_invented_personal_anecdote(room):
     ("silent","我这边一点声儿也没有。"),
 ])
 def test_untranscribed_sounds_use_a_model_reaction_without_becoming_a_transcript(room,kind,line):
-    from linxi.protocol import Hearing
+    from digitalhuman.protocol import Hearing
     async def run():
         b=room
         called=[]
@@ -682,7 +682,7 @@ def test_untranscribed_sounds_use_a_model_reaction_without_becoming_a_transcript
 
 @pytest.mark.parametrize("kind",["timeout","superseded","invalid","sound"])
 def test_unheard_and_late_reactions_never_speak_a_script(room,kind):
-    from linxi.protocol import Hearing
+    from digitalhuman.protocol import Hearing
     async def run():
         b=room
         started=asyncio.Event()
@@ -708,7 +708,7 @@ def test_unheard_and_late_reactions_never_speak_a_script(room,kind):
 
 @pytest.mark.parametrize("route",["stop","floor","typed","ack"])
 def test_caption_only_prefix_is_not_an_audio_interruption(room,route):
-    from linxi.protocol import Playback
+    from digitalhuman.protocol import Playback
     b=room
     b.voice_clients.clear()
     b.caption_clients.add(next(iter(b.listeners)))
@@ -817,7 +817,7 @@ def test_a_confirmed_social_beat_can_finish_without_a_second_answer(room,case):
     asyncio.run(run())
 
 
-def test_a_reported_wish_is_not_a_request_for_linxi_to_act(room):
+def test_a_reported_wish_is_not_a_request_for_digitalhuman_to_act(room):
     text="他说让我别去送他。"
     assert not first_voice.acceptable("行，不去送。",text,[],room.s,room.clock())
     assert not first_voice.self_contained(text)
@@ -825,7 +825,7 @@ def test_a_reported_wish_is_not_a_request_for_linxi_to_act(room):
 
 
 def test_good_news_can_finish_on_a_genuine_complete_response_without_forgetting_it(room):
-    from linxi.mind import signal
+    from digitalhuman.mind import signal
     for t in ("他被录取了","你知道我被录取了吗","我被录取了，给我讲个故事。","如果我被录取了","我刚通过了考试，明天提醒我。"):
         assert not dialogue.shared_news(t,signal(t))
     async def run():

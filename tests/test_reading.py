@@ -6,7 +6,7 @@ from PIL import Image,ImageDraw
 import numpy as np
 import pytest
 
-from linxi import android,navigation,reading
+from digitalhuman import android,navigation,reading
 
 
 def scene(dy=0,seed=36):

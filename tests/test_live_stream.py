@@ -6,12 +6,12 @@ from datetime import datetime
 import httpx
 import pytest
 
-from linxi import cognition
-from linxi.agent import Brain
-from linxi.cloud import DeepSeek, IncompleteOutput, _voice_object
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Receipt, Utterance
+from digitalhuman import cognition
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import DeepSeek, IncompleteOutput, _voice_object
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Utterance
 
 
 LEAD="我还没想好。"
@@ -72,7 +72,7 @@ async def begin(b,stream,text="明天你要干什么？",**evidence):
     request=stream.calls[0]
     assert request["stream"] and request["thinking"]=={"type":"enabled"}
     assert request["reasoning_effort"]=="max"
-    assert "林汐" in request["messages"][0]["content"]
+    assert "数字人" in request["messages"][0]["content"]
     assert text in request["messages"][1]["content"]
     assert not task.done()
     return task
@@ -164,7 +164,7 @@ def test_mid_sentence_correction_keeps_only_the_audible_part(room):
             prompt=stream.calls[0]["messages"][1]["content"]
             assert "我想去和" in prompt and "一起看海边" not in prompt
             assert "当面语音" in prompt and "话音重叠" in prompt and "此刻与间隔" in prompt
-            assert "林汐的性格与余绪" in prompt
+            assert "数字人的性格与余绪" in prompt
             assert lines(room)==["我想去和",stream.lead]
             room.acknowledge(Receipt(action_id=room.speaking,status="done"))
             stream.release.set()
@@ -178,7 +178,7 @@ def test_mid_sentence_correction_keeps_only_the_audible_part(room):
 
 def test_short_imagined_sunrise_keeps_reality_checks_and_streams(room):
     async def run():
-        line="林汐，我打算明天去海边等日出，那时候的天空，你想象一下会是什么样子？"
+        line="数字人，我打算明天去海边等日出，那时候的天空，你想象一下会是什么样子？"
         stream=Speech(lead="我猜海面先亮。",tail="天边倒还留着一点紫。")
         task=await begin(room,stream,line)
         try:
@@ -357,13 +357,13 @@ def test_short_voice_prompts_keep_shared_context_and_uncertainty(room,text):
             return dict(say="",gesture="listen",feeling="好奇",strength=.6)
         room.model.api.complete=answer
         scene={"模式":"对话","当面语音":{"听感":"语气可能有些惊讶"},"同一条语音分段":True,
-               "林汐的性格与余绪":{"环境对自己的影响":"一直看同一页有点烦"},
+               "数字人的性格与余绪":{"环境对自己的影响":"一直看同一页有点烦"},
                "此刻与间隔":"刚隔了一小会儿","仍在意的交流":"想看看上次的明信片"}
         if "刚才" in text:scene["语音指代不清"]="定理的名字"
         reply=await room.model.decide([dict(role="user",text=text)],json.dumps(scene,ensure_ascii=False))
         assert reply and len(captured)==1 and reply.moment.feeling=="好奇"
         system,details=captured[0]
-        assert "林汐" in system["content"]
+        assert "数字人" in system["content"]
         for word in (text,"一直看同一页有点烦","刚隔了一小会儿","想看看上次的明信片","语气可能有些惊讶"):
             assert word in details["content"]
     asyncio.run(run())
@@ -499,7 +499,7 @@ def test_impression_uses_one_max_turn_with_relationship_and_audible_history(room
         room.model.api.complete=answer
         room.model.stream_beat=lambda beat:issued.append(beat) or True
         scene={"模式":"对话","同一条语音分段":True,"当面语音":{"听感":"有点惊讶"},
-               "林汐的性格与余绪":{"体贴":.64},"此刻与间隔":"前一句隔了四秒",
+               "数字人的性格与余绪":{"体贴":.64},"此刻与间隔":"前一句隔了四秒",
                "你记得":["他怕晒"],"相处经验，挑适合这一刻的用":{"刚才的误会":"听改口后的说法"},
                "当前实况":{"身体":"有点困","MCP只读":["读取本地作品"],"虚拟环境背景":{
                    "小屋核对":{"位置":"窗边书桌","进度":"还在起稿","食盒可取":["面包"]}}}}
@@ -586,7 +586,7 @@ def test_typed_impressions_also_use_one_max_stream_and_no_offline_script(room,te
     ("你现在想做什么？",True),("你忙你的。",True),("我明天要出门，你现在打算干嘛？",True)
 ])
 def test_a_future_plan_cannot_schedule_a_near_term_activity(line,available):
-    from linxi import inclination
+    from digitalhuman import inclination
     assert inclination.immediate_options(line)==available
 
 
@@ -622,12 +622,12 @@ def test_a_committed_rest_uses_the_full_validated_reply_and_the_playback_receipt
     "我睡了两个小时才醒。","让我眯一下眼睛。","我睡了没？"
 ])
 def test_hypotheticals_and_tiredness_are_not_authority_to_sleep(line):
-    from linxi import departure
+    from digitalhuman import departure
     assert not departure.rest_plan(line)
 
 
 def test_a_spoken_plan_is_separate_from_an_actual_nap_and_a_wake_up():
-    from linxi import departure, routine
+    from digitalhuman import departure, routine
     life=routine.initial(1000)
     text="你说了又不去做。"
     history=[dict(role="assistant",at=1001,text="先让我眯一会儿。",source="opening"),dict(role="user",text=text)]
@@ -660,7 +660,7 @@ def test_advice_uses_one_stream_for_a_grounded_step_and_optional_tail(room,live)
             assert request["reasoning_effort"]=="max" and request["stream"]
             system,scene=request["messages"]
             assert cognition.ADVICE in system["content"]
-            assert all(x in scene["content"] for x in ("林汐的性格与余绪",prompt,"一起解决"))
+            assert all(x in scene["content"] for x in ("数字人的性格与余绪",prompt,"一起解决"))
             assert room.speaking and lines(room)==[stream.lead] and not task.done()
             room.acknowledge(Receipt(action_id=room.speaking,status="done"))
             stream.release.set()
@@ -694,7 +694,7 @@ def test_only_the_current_personal_topic_can_supply_an_elliptical_followup():
 
 @pytest.mark.parametrize("text",["你好呀。","Hello.","你在干嘛呢？","你现在忙什么？"])
 def test_greeting_and_activity_check_are_not_new_jobs(text):
-    from linxi import inclination
+    from digitalhuman import inclination
     assert cognition.immediate_voice({},text)
     assert not inclination.immediate_options(text)
     assert not cognition.immediate_voice({"手上的手机":"另有前台状态"},text)
@@ -738,7 +738,7 @@ def test_advice_keeps_the_example_without_waiting_for_an_aside(room,live,lead,as
 
 @pytest.mark.parametrize("mode",["expired","slow","ready"])
 def test_optional_wording_does_not_extend_a_slow_turn_or_cut_off_max(room,monkeypatch,mode):
-    from linxi import agent
+    from digitalhuman import agent
     monkeypatch.setattr(agent,"STYLE_WINDOW",0 if mode=="expired" else 10)
     monkeypatch.setattr(agent,"STYLE_WAIT",.075)
     async def run():
@@ -804,7 +804,7 @@ def test_sky_description_is_streamed_even_if_an_editor_would_time_out(room):
     async def run():
         stream=Speech(lead="天边先泛橘，海还是灰的。",tail="")
         try:
-            task=await begin(room,stream,text="林汐，我打算明天去海边等日出，那时候的天空。你想象一下会是什么样子？")
+            task=await begin(room,stream,text="数字人，我打算明天去海边等日出，那时候的天空。你想象一下会是什么样子？")
             assert room.speaking and lines(room)==[stream.lead]
             assert room.acknowledge(Receipt(action_id=room.speaking,status="done"))
             stream.release.set()
@@ -886,8 +886,8 @@ def test_live_ping_preserves_in_flight_question_but_a_change_wins(room,extra,kee
 
 @pytest.mark.parametrize("case",["slow","fast","quiet","typing","privacy","user-speaking","changed","stop","silence","invent","failure"])
 def test_lingering_on_a_word_is_bounded_and_never_owns_the_answer(room,monkeypatch,case):
-    from linxi import first_voice
-    from linxi.cloud import CloudError
+    from digitalhuman import first_voice
+    from digitalhuman.cloud import CloudError
     monkeypatch.setattr(first_voice,"HINT_AFTER",.001)
     async def run():
         hint=asyncio.Event()
@@ -941,7 +941,7 @@ def test_lingering_on_a_word_is_bounded_and_never_owns_the_answer(room,monkeypat
 
 
 def test_only_a_literal_non_private_focal_sound_is_accepted():
-    from linxi.first_voice import focus_sound
+    from digitalhuman.first_voice import focus_sound
     for data in [{"sound":"钟表啊……","next":"act"},{"sound":"我想想"},{"sound":"明天。"},{},
                  {"sound":"没想到呢"},{"sound":"你啊……"},{"sound":"秘密……"},{"sound":"想起来了"}]:
         assert not focus_sound(data,"你今天想起来了什么秘密，钟表呢？")
@@ -960,13 +960,13 @@ def test_factual_explanation_keeps_conditions_and_personal_views_remain_personal
 
 
 def test_short_causes_keep_source_mood_and_history_not_unrelated_debate():
-    from linxi import library
+    from digitalhuman import library
     assert not cognition.short_topic({},"你觉得我为什么不想说话？")
     assert not cognition.short_topic({},"为什么打雷，打开手机。")
-    raw={"当面语音":{"对方开口距今秒":1.8},"林汐的性格与余绪":{"主见":.6},"你记得":["以前的问题"],
+    raw={"当面语音":{"对方开口距今秒":1.8},"数字人的性格与余绪":{"主见":.6},"你记得":["以前的问题"],
          "联想到的阅读":{"原句":"来源原句"},"虚拟生活，仅按需提及":"未完成的画","一起讨论":"举反例"}
     data=json.loads(cognition.immediate_context(json.dumps(raw),explain=True))
-    assert all(data[k]==raw[k] for k in ("当面语音","林汐的性格与余绪","你记得","联想到的阅读"))
+    assert all(data[k]==raw[k] for k in ("当面语音","数字人的性格与余绪","你记得","联想到的阅读"))
     assert "一起讨论" not in data and "虚拟生活，仅按需提及" not in data
     tags={"speech","discussion","short-explanation"}
     selected=library.choose("为什么会这样？",tags)

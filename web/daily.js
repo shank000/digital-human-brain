@@ -85,7 +85,7 @@ export function dailyView({btn,icon,esc,fmt,date,note,title,group,meter,toggle,m
       return tabs+`<section class="day-two"><div>${preview(true)}<div class="day-head"><small>${l.night?'夜里':'今天'}　·　模拟作息</small><h3>${esc(activity)}</h3>
         ${l.until?`<small>预计 ${fmt(l.until)} ${l.mode==='sleep'?'醒来':'吃完'}</small>`:''}</div>
         ${meter('饥饿感',l.hungry)}${meter('困意',l.tired)}</div><div>
-        ${s.test_controls?toggle('跟着时间吃饭、睡觉','routine_on',s.routine_on)+toggle('自主探索和创作','living_on',s.living_on)+toggle('关掉页面也继续生活','background',s.background):note(s.background?'离开页面后，林汐也会继续生活。':'页面关闭时，探索和创作会暂停。')}
+        ${s.test_controls?toggle('跟着时间吃饭、睡觉','routine_on',s.routine_on)+toggle('自主探索和创作','living_on',s.living_on)+toggle('关掉页面也继续生活','background',s.background):note(s.background?'离开页面后，数字人也会继续生活。':'页面关闭时，探索和创作会暂停。')}
         ${note('后台活动需要本机服务运行。自动构思和自学合计每天最多 '+h.limit+' 次，另有阅读和语音费用。关掉后台活动后，时钟和约定仍运行。')}
         ${title('最近的日常')}${l.log.length?l.log.slice().reverse().map(e=>`<div class="day-line"><time>${date(e.at)}</time>${esc(e.label)}</div>`).join(''):note('今天还没有作息记录。')}
         ${btn('看看她的手记','journal','book','wide')}</div></section>`

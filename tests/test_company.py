@@ -5,12 +5,12 @@ import json
 
 import pytest
 
-from linxi import company, continuity, mind, phone
-from linxi.agent import Brain
-from linxi.cloud import CloudError
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Observation, Receipt, Setting, Utterance
+from digitalhuman import company, continuity, mind, phone
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import CloudError
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Observation, Receipt, Setting, Utterance
 
 NOW=datetime(2026,12,15,15,10).timestamp()
 

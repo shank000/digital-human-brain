@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#091013">
-  <title>林汐 · UE 实时场</title>
+  <title>数字人 · UE 实时场</title>
   <link rel="icon" href="./mark.svg">
   <link rel="stylesheet" href="./ue-live.css">
   <script type="module" src="./ue-live.js"></script>
@@ -14,11 +14,11 @@
   <div class="glow glow-b" aria-hidden="true"></div>
 
   <header class="topbar">
-    <a class="brand" href="/" aria-label="林汐 UE 实时场">
-      <span class="brand-mark" aria-hidden="true">汐</span>
+    <a class="brand" href="/" aria-label="数字人 UE 实时场">
+      <span class="brand-mark" aria-hidden="true">数</span>
       <span class="brand-copy">
-        <span class="eyebrow">LINXI · UNREAL LIVE</span>
-        <h1>林汐的实时场</h1>
+        <span class="eyebrow">DIGITALHUMAN · UNREAL LIVE</span>
+        <h1>数字人的实时场</h1>
       </span>
     </a>
     <div class="badges" aria-label="运行状态">
@@ -30,7 +30,7 @@
 
   <main class="layout">
     <section id="stage" class="stage" aria-label="虚幻引擎实时仿真画面">
-      <img id="feed" alt="Unreal Engine 5.8.4 中实时仿真的林汐" decoding="async">
+      <img id="feed" alt="Unreal Engine 5.8.4 中实时仿真的数字人" decoding="async">
       <div class="stage-shade" aria-hidden="true"></div>
       <div class="live-tag"><i></i><span>UNREAL ENGINE · LIVE VIEW</span></div>
       <div id="offline" class="offline-cover" role="status">
@@ -39,7 +39,7 @@
         <small id="offlineHint">请保持 UE 编辑器运行并处于 Simulate 状态</small>
       </div>
       <div id="subtitle" class="stage-subtitle" hidden aria-live="polite">
-        <span class="stage-speaker">林汐</span>
+        <span class="stage-speaker">数字人</span>
         <p id="subtitleText"></p>
       </div>
       <div class="stage-meta">
@@ -48,13 +48,13 @@
       </div>
     </section>
 
-    <aside class="chat" aria-label="和林汐对话">
+    <aside class="chat" aria-label="和数字人对话">
       <div class="chat-head">
         <div>
           <span class="eyebrow">CONVERSATION</span>
           <h2>说句话，让她动起来</h2>
         </div>
-        <button id="stop" class="stop" type="button" hidden title="让林汐停下来">打断</button>
+        <button id="stop" class="stop" type="button" hidden title="让数字人停下来">打断</button>
       </div>
 
       <div id="thread" class="thread" aria-live="polite" aria-label="对话记录">
@@ -68,11 +68,11 @@
           <span id="legacyWarn" class="legacy-warn" hidden>旧页面仍在抢回执，请关闭其他旧的 8765 标签页</span>
         </div>
         <div class="suggestions" aria-label="快捷开场">
-          <button type="button" data-text="你好林汐，挥挥手，跟我说句话吧。">挥挥手打招呼</button>
-          <button type="button" data-text="林汐，你今天心情怎么样？">问问她的心情</button>
+          <button type="button" data-text="你好数字人，挥挥手，跟我说句话吧。">挥挥手打招呼</button>
+          <button type="button" data-text="数字人，你今天心情怎么样？">问问她的心情</button>
         </div>
         <form id="composer" class="composer" autocomplete="off">
-          <textarea id="input" rows="1" maxlength="1200" placeholder="和林汐说句话…  Enter 发送，Shift+Enter 换行" aria-label="要对林汐说的话"></textarea>
+          <textarea id="input" rows="1" maxlength="1200" placeholder="和数字人说句话…  Enter 发送，Shift+Enter 换行" aria-label="要对数字人说的话"></textarea>
           <button id="send" type="submit" class="send" aria-label="发送消息">
             <span>发送</span>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>

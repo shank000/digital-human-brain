@@ -5,7 +5,7 @@ import tempfile
 from unittest.mock import patch
 
 from browser_check import isolated_server
-from linxi.agent import Brain
+from digitalhuman.agent import Brain
 from playwright.sync_api import sync_playwright,expect
 
 

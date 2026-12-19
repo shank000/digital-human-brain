@@ -10,7 +10,7 @@ import webbrowser
 
 # Small speech buffers and one real-time UI share this machine.
 os.environ.setdefault("OPENBLAS_NUM_THREADS","1")
-from linxi.config import ROOT
+from digitalhuman.config import ROOT
 
 
 def local_json(url):
@@ -29,7 +29,7 @@ async def serve(port):
     import uvicorn
     marker = ROOT / "var" / f"server-{port}.pid"
     owner = str(os.getpid())
-    server = uvicorn.Server(uvicorn.Config("linxi.server:app", host="127.0.0.1", port=port,
+    server = uvicorn.Server(uvicorn.Config("digitalhuman.server:app", host="127.0.0.1", port=port,
                                            access_log=False, workers=1, timeout_graceful_shutdown=5))
 
     async def watch():
@@ -52,21 +52,21 @@ async def serve(port):
 def stop_local(port):
     marker = ROOT / "var" / f"server-{port}.pid"
     if not marker.is_file():
-        print("没有找到这个工程启动的林汐服务。")
+        print("没有找到这个工程启动的数字人服务。")
         return
     try:
         state = local_json(f"http://127.0.0.1:{port}/api/state")
     except (OSError,ValueError):
-        raise SystemExit("当前端口没有可响应的林汐服务。若正在启动，请等服务就绪后再关闭。")
+        raise SystemExit("当前端口没有可响应的数字人服务。若正在启动，请等服务就绪后再关闭。")
     if not {"emotion","revision","retrieval","journal"}.issubset(state):
-        raise SystemExit("该端口不是林汐服务，没有发送关闭请求。")
+        raise SystemExit("该端口不是数字人服务，没有发送关闭请求。")
     owner = marker.read_text(encoding="ascii")
     if owner.isdigit():
         marker.write_text("stop " + owner,encoding="ascii")
     for _ in range(60):
         time.sleep(.2)
         if not marker.exists():
-            print("林汐已退出。")
+            print("数字人已退出。")
             return
     raise SystemExit("已经请求正常退出，服务仍在处理。请查看服务日志。")
 
@@ -74,7 +74,7 @@ def stop_local(port):
 def main():
     os.chdir(ROOT)
     (ROOT / "var").mkdir(exist_ok=True)
-    parser = argparse.ArgumentParser(description="林汐 · 本地数字人")
+    parser = argparse.ArgumentParser(description="数字人 · 本地数字人")
     parser.add_argument("--port", default=8765, type=int)
     parser.add_argument("--open", action="store_true", help="启动后打开默认浏览器")
     parser.add_argument("--stop", action="store_true", help="请求本项目在指定端口的服务正常退出")
@@ -88,15 +88,15 @@ def main():
         if probe.connect_ex(("127.0.0.1", args.port)) == 0:
             try:
                 if "emotion" in local_json(ui + "/api/state"):
-                    print("林汐已在运行", ui)
+                    print("数字人已在运行", ui)
                     if args.open:
                         webbrowser.open(ui)
                     return
             except (OSError, ValueError, TypeError):
                 pass
             raise SystemExit(f"端口 {args.port} 已被占用，请使用 --port 指定其他端口")
-    print("林汐的房间", ui, flush=True)
-    from linxi import dsh
+    print("数字人的房间", ui, flush=True)
+    from digitalhuman import dsh
     try:
         dsh.prepare()
     except RuntimeError as exc:

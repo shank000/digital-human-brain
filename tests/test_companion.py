@@ -7,13 +7,13 @@ from io import BytesIO
 import httpx
 import pytest
 
-from linxi import library, pocket, recognition, toolbox
-from linxi.agent import Brain
-from linxi.cloud import CloudError
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.handset import Handset
-from linxi.protocol import Setting
+from digitalhuman import library, pocket, recognition, toolbox
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import CloudError
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.handset import Handset
+from digitalhuman.protocol import Setting
 
 
 @pytest.fixture
@@ -65,7 +65,7 @@ def test_only_the_enrolled_device_can_report_a_draft(resident):
         device.expires=time.time()+60
         async with httpx.AsyncClient(transport=httpx.ASGITransport(app=device.api()),base_url="https://phone.test") as c:
             assert (await c.get("/v1/feed")).status_code==403
-            c.headers["X-Linxi-Phone"]="1"
+            c.headers["X-DigitalHuman-Phone"]="1"
             assert (await c.get("/v1/feed")).status_code==401
             assert (await c.post("/v1/pair",content="incorrect")).status_code==401
             response=await c.post("/v1/pair",content="single-use")

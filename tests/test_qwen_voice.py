@@ -9,16 +9,16 @@ import httpx
 import pytest
 from fastapi.testclient import TestClient
 
-from linxi import qwen_voice as q, voice
-from linxi.cloud import CloudError, DeepSeek
-from linxi.cognition import Cognition
-from linxi.config import Config
-from linxi.server import Speech, create_app
+from digitalhuman import qwen_voice as q, voice
+from digitalhuman.cloud import CloudError, DeepSeek
+from digitalhuman.cognition import Cognition
+from digitalhuman.config import Config
+from digitalhuman.server import Speech, create_app
 
 KEY="sk-sp-"+"token.unit-test.x"
 BRAIN="sk-"+"brain-for-testing"
 ACCOUNT=q.Account(KEY)
-HEADERS={"X-Linxi-Key":"qwen"}
+HEADERS={"X-DigitalHuman-Key":"qwen"}
 
 
 class Socket:
@@ -188,17 +188,17 @@ def test_public_configuration_and_default_voice(tmp_path,monkeypatch):
         assert success.is_success and success.json()["verified"] and KEY not in success.text
         assert voices==[(q.DEFAULT,q.CHECK)]
         cue=c.post("/api/voice/stream",json={"voice_id":q.DEFAULT,"text":"嗯……","murmur":True})
-        assert cue.headers["x-linxi-voice"].startswith("Qwen sample ") and len(voices)==1
+        assert cue.headers["x-digitalhuman-voice"].startswith("Qwen sample ") and len(voices)==1
         spoken=c.post("/api/voice/stream",json={"voice_id":q.DEFAULT,"text":"嗯……","timing":True})
-        assert spoken.headers["x-linxi-voice"].startswith("Qwen Realtime ") and len(voices)==2
+        assert spoken.headers["x-digitalhuman-voice"].startswith("Qwen Realtime ") and len(voices)==2
         snapshot=c.get("/api/state").json()
         assert snapshot["voices"]["lingxin"]=="龙安灵心" and "Qwen" in snapshot["voice"]
         assert snapshot["model"]["reasoning_effort"]=="max" and KEY not in str(snapshot)
-        assert c.post("/api/model/connect",content=KEY,headers={"X-Linxi-Key":"session"}).status_code==400
+        assert c.post("/api/model/connect",content=KEY,headers={"X-DigitalHuman-Key":"session"}).status_code==400
         assert c.post(path,json={**data,"token":KEY+"-wrong"},headers=HEADERS).status_code==403
         assert app.state.qwen.account==ACCOUNT
         result=c.post("/api/voice/stream",json={"text":"你好","cues":True,"timing":True})
-        assert q.MODEL in result.headers["x-linxi-voice"]
+        assert q.MODEL in result.headers["x-digitalhuman-voice"]
         frames=[json.loads(s) for s in result.text.splitlines()]
         assert frames[0]["ends"]==[[120,1]] and frames[-1]=={"done":True}
         assert c.post("/api/voice",json={"voice_id":q.DEFAULT,"text":"你好","performance":1}).status_code==409
@@ -216,7 +216,7 @@ def test_public_configuration_and_default_voice(tmp_path,monkeypatch):
 @pytest.mark.skipif(sys.platform!="win32",reason="Windows DPAPI only")
 def test_dpapi_roundtrip_never_uses_installed_credentials(tmp_path,monkeypatch):
     monkeypatch.setattr(q,"KEYFILE",tmp_path/"voice.dpapi")
-    monkeypatch.delenv("LINXI_QWEN_TOKEN_PLAN_KEY",raising=False)
+    monkeypatch.delenv("DIGITALHUMAN_QWEN_TOKEN_PLAN_KEY",raising=False)
     monkeypatch.delenv("DASHSCOPE_API_KEY",raising=False)
     q._save(ACCOUNT)
     assert KEY.encode() not in q.KEYFILE.read_bytes()
@@ -228,7 +228,7 @@ def test_dpapi_roundtrip_never_uses_installed_credentials(tmp_path,monkeypatch):
 
 
 def test_only_fixed_reactions_may_use_the_pack(monkeypatch):
-    from linxi import vocal_bank
+    from digitalhuman import vocal_bank
     async def test():
         client=q.Realtime()
         req=Speech(voice_id="lingxin",text="嗯……",murmur=True)

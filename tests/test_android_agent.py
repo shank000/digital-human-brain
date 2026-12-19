@@ -8,11 +8,11 @@ from types import SimpleNamespace
 import pytest
 from mcp import Client
 
-from linxi import android_agent as plugin, android_surface, navigation, enactment, browse, mobile_intent, pocket
-from linxi.agent import Brain
-from linxi.cloud import CloudError
-from linxi.config import Config
-from linxi.protocol import Utterance
+from digitalhuman import android_agent as plugin, android_surface, navigation, enactment, browse, mobile_intent, pocket
+from digitalhuman.agent import Brain
+from digitalhuman.cloud import CloudError
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance
 
 
 NOW=datetime(2026,12,15,15,50).timestamp()

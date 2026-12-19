@@ -33,7 +33,7 @@ def check(folder,mode="enabled"):
             }
         """)
         if mode in ("restored","no_body"):
-            page.add_init_script("localStorage.setItem('linxi-cloud-audio','on')")
+            page.add_init_script("localStorage.setItem('digitalhuman-cloud-audio','on')")
         try:
             page.goto(url,wait_until="domcontentloaded")
             expect(page.locator("#connection")).to_contain_text("Flash 在线",timeout=16000)
@@ -80,8 +80,8 @@ def reflex_check(folder,kind,delay=520,murmur=False):
     """Run spoken and two-step text paths. Only the model response and TTS latency are fixed."""
     import asyncio
     from unittest.mock import patch
-    from linxi.cloud import DeepSeek
-    from linxi.cognition import APPRAISE
+    from digitalhuman.cloud import DeepSeek
+    from digitalhuman.cognition import APPRAISE
     now=datetime(2026,12,14,14,20).timestamp()
     async def reaction(api,*args,**kwargs):
         moment=(dict(feeling="惊讶",strength=.97,surprise=.96) if kind=="gasp" else
@@ -157,7 +157,7 @@ navigator.mediaDevices.getUserMedia=async()=>{
 window.AudioWorkletNode=class extends AudioWorkletNode{
   constructor(ctx,name,options){
     super(ctx,name,options)
-    if(name!=='linxi-listener')return
+    if(name!=='digitalhuman-listener')return
     const delay=ctx.createDelay(.2),gain=ctx.createGain()
     delay.delayTime.value=.071
     gain.gain.value=.19

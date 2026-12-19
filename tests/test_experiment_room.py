@@ -1,8 +1,8 @@
 import pytest
 
-from linxi import enactment,habitat,home,inquiry,mind
-from linxi.agent import Brain
-from linxi.config import Config
+from digitalhuman import enactment,habitat,home,inquiry,mind
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
 
 NOW=1797306800.
 

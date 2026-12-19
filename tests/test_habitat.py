@@ -3,10 +3,10 @@ import asyncio
 from datetime import datetime
 
 import pytest
-from linxi import enactment,grounding,habitat,home,routine
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
+from digitalhuman import enactment,grounding,habitat,home,routine
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
 
 NOW=datetime(2026,12,15,11,50).timestamp()
 USER="有，你不用担心我了，你去吃饭吧"
@@ -130,7 +130,7 @@ def test_two_unfounded_plans_leave_no_speech_or_effect(room):
 
 
 def test_scoped_receipts_and_song_words(room):
-    from linxi import song
+    from digitalhuman import song
     assert not song.offer("你看看桌上有没有唱片机，放张唱片吧",[],None,NOW)
     assert song.offer("那你给我唱吧",[],None,NOW)
     s=room.s

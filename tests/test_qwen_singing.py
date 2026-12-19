@@ -7,10 +7,10 @@ from fastapi.testclient import TestClient
 import numpy as np
 import pytest
 
-from linxi import melody, qwen_singing as singer, qwen_voice as q, song, voice
-from linxi.cloud import CloudError
-from linxi.config import Config
-from linxi.server import create_app
+from digitalhuman import melody, qwen_singing as singer, qwen_voice as q, song, voice
+from digitalhuman.cloud import CloudError
+from digitalhuman.config import Config
+from digitalhuman.server import create_app
 
 
 def syllables(n):
@@ -75,7 +75,7 @@ def test_qwen_is_the_actual_source_for_song_replay_and_library(tmp_path,calls,mo
                 return c.post("/api/ack",json=[dict(action_id=b.speaking,status="done",detail="audio-ended")]).json()["accepted"]
             assert not ack()
             r=c.post("/api/voice/stream",json=params)
-            assert r.headers["x-linxi-audio"]=="song" and q.MODEL in r.headers["x-linxi-voice"]
+            assert r.headers["x-digitalhuman-audio"]=="song" and q.MODEL in r.headers["x-digitalhuman-voice"]
             events=[json.loads(line) for line in r.iter_lines()]
             assert events[-1]=={"done":True} and any("pcm" in v for v in events)
             assert b.last_song["rendered"] and "longanlingxin" in b.last_song["provider"] and ack()
@@ -86,10 +86,10 @@ def test_qwen_is_the_actual_source_for_song_replay_and_library(tmp_path,calls,mo
             assert c.post("/api/voice/stream",json=params).status_code==409
             assert not ack()
             r=c.post("/api/voice",json={**params,"performance":b.speaking,"voice_id":"lingxin"})
-            assert r.content.startswith(b"RIFF") and q.MODEL in r.headers["x-linxi-voice"]
+            assert r.content.startswith(b"RIFF") and q.MODEL in r.headers["x-digitalhuman-voice"]
             assert ack()
             r=c.get("/api/music/star?voice_id=lingxin")
-            assert r.status_code==200 and q.MODEL in r.headers["x-linxi-voice"] and r.content.startswith(b"RIFF")
+            assert r.status_code==200 and q.MODEL in r.headers["x-digitalhuman-voice"] and r.content.startswith(b"RIFF")
 
 
 def test_lyrics_and_wordless_scores_keep_the_chosen_voice(calls):
@@ -142,7 +142,7 @@ def test_singing_model_routing_and_data_isolation(tmp_path,calls):
             assert song.studio(take).startswith("SoulX-Singer")
             assert not song.studio({**take,"text":"另一段歌词"})
             r=client.get("/api/music/"+name+"?voice_id=lingxin&singer=studio")
-            assert r.status_code==200 and r.headers["x-linxi-voice"]=="SoulX-Singer + Qwen longanlingxin"
+            assert r.status_code==200 and r.headers["x-digitalhuman-voice"]=="SoulX-Singer + Qwen longanlingxin"
             x=np.frombuffer(r.content[44:],"<i2")/32768
             assert .07<np.std(x)<.17 and abs(len(x)/voice.RATE-take["seconds"])<.01
             assert np.max(np.abs(x))<.96
@@ -150,5 +150,5 @@ def test_singing_model_routing_and_data_isolation(tmp_path,calls):
         r=client.get("/api/music/teacup-does-not-exist?singer=studio")
         assert r.status_code==404
         r=client.get("/api/music/moon?voice_id=lingxin&singer=voice")
-        assert calls and q.MODEL in r.headers["x-linxi-voice"]
+        assert calls and q.MODEL in r.headers["x-digitalhuman-voice"]
         assert not any(a.get("kind")=="sing" for a in client.get("/api/state").json()["actions"])

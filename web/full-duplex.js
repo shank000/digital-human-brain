@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id)
 const start=$('start'), stop=$('stop'), status=$('status'), audio=$('audio'), captions=$('captions')
 const endpoint='/api/full-duplex'
-const instructions='你是林汐的千问语音前台，说自然、简短的中文。用户犹豫或改口未完时先听；能顺势简短应和，不要催话。实质意见、建议和问题必须先用 ask_deepseek，请勿自答或编造。复述后台回答时保留意思；这个入口没有执行外部操作或读旧记忆的权限。'
+const instructions='你是数字人的千问语音前台，说自然、简短的中文。用户犹豫或改口未完时先听；能顺势简短应和，不要催话。实质意见、建议和问题必须先用 ask_deepseek，请勿自答或编造。复述后台回答时保留意思；这个入口没有执行外部操作或读旧记忆的权限。'
 let active=null, configured=false
 
 async function request(path, body, signal){
@@ -77,7 +77,7 @@ function initialize(s){
   send(s,'session.update',{session:{
     modalities:['audio','text'],voice:'longanlingxin',instructions,
     turn_detection:{type:'smart_turn_v2'},
-    tools:[{type:'function',function:{name:'ask_deepseek',description:'实质问题、意见、建议都由林汐原有的 DeepSeek 判断。',parameters:{
+    tools:[{type:'function',function:{name:'ask_deepseek',description:'实质问题、意见、建议都由数字人原有的 DeepSeek 判断。',parameters:{
       type:'object',properties:{question:{type:'string',description:'用户最后的完整问题与必要当轮上下文'}},required:['question'],
     }}}],
   }})
@@ -147,7 +147,7 @@ async function connect(){
           stream.getAudioTracks().forEach(track=>{track.enabled=true})
           status.textContent='千问语音通话中（智能轮次）'
         }else if(e.type==='conversation.item.input_audio_transcription.completed')caption(s,'你',e.transcript)
-        else if(e.type==='response.audio_transcript.delta')caption(s,'林汐',e.delta)
+        else if(e.type==='response.audio_transcript.delta')caption(s,'数字人',e.delta)
         else if(e.type==='response.function_call_arguments.done')void delegate(s,e)
         else if(e.type==='error'&&!s.ending){
           const code=String(e.error?.code??'').replace(/[^a-zA-Z0-9_-]/g,'').slice(0,60)

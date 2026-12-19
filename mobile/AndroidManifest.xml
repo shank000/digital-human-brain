@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.linxi.companion"
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.digitalhuman.companion"
   android:versionCode="37" android:versionName="3.7.0">
   <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
   <uses-permission android:name="android.permission.INTERNET"/>
@@ -8,7 +8,7 @@
   <uses-feature android:name="android.hardware.microphone" android:required="false"/>
   <queries><package android:name="com.tencent.mm"/></queries>
   <application android:allowBackup="false" android:usesCleartextTraffic="false"
-    android:icon="@drawable/mark" android:label="林汐随身" android:theme="@style/Theme">
+    android:icon="@drawable/mark" android:label="数字人随身" android:theme="@style/Theme">
     <activity android:name=".MainActivity" android:exported="true"
       android:launchMode="singleTop" android:windowSoftInputMode="adjustResize">
       <intent-filter>
@@ -28,8 +28,8 @@
     </activity>
     <activity android:name=".ScanActivity" android:exported="false" android:screenOrientation="portrait"/>
     <activity android:name=".wxapi.WXEntryActivity" android:exported="true"
-      android:taskAffinity="cn.linxi.companion" android:launchMode="singleTop" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-    <provider android:name=".CardProvider" android:authorities="cn.linxi.companion.card"
+      android:taskAffinity="cn.digitalhuman.companion" android:launchMode="singleTop" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+    <provider android:name=".CardProvider" android:authorities="cn.digitalhuman.companion.card"
       android:exported="false" android:grantUriPermissions="true"/>
   </application>
 </manifest>

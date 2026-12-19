@@ -119,7 +119,7 @@ export async function useAvatar(file){
     const photo=file==='portrait'
     if(photo&&!drawPhoto){
       const image=$('portrait')
-      image.src=handheld?'./assets/linxi.webp':'./assets/linxi.png'
+      image.src=handheld?'./assets/digitalhuman.webp':'./assets/digitalhuman.png'
       const {skin}=await import('./skin.js')
       await image.decode()
       drawPhoto=skin($('photo-face'),image)

@@ -11,13 +11,13 @@ from fastapi.testclient import TestClient
 import httpx
 import pytest
 
-from linxi import craft,creator
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.server import create_app
+from digitalhuman import craft,creator
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.server import create_app
 
 
-HEADERS={"origin":"http://testserver","x-linxi-creator":"owner","sec-fetch-site":"same-origin"}
+HEADERS={"origin":"http://testserver","x-digitalhuman-creator":"owner","sec-fetch-site":"same-origin"}
 TARGET=creator.Account("test-client","example-uid","fake-access",int(time.time())+3000,"画室试验")
 PROFILE=dict(open_id=TARGET.uid,nickname=TARGET.nickname,client_key=TARGET.key,error_code="0")
 CALLBACK="https://example.org/authorized"

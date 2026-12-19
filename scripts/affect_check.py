@@ -9,11 +9,11 @@ import re
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import voice
+from digitalhuman import voice
 import numpy as np
-from linxi.config import Config
-from linxi.cognition import Cognition
-from linxi.cloud import TemporaryFailure
+from digitalhuman.config import Config
+from digitalhuman.cognition import Cognition
+from digitalhuman.cloud import TemporaryFailure
 
 LINE="原来你还记得啊。我以为你早就忘了。"
 ORDER=["平静","欣喜","难过","惊讶","生气","慌张","不耐烦","亲近","害怕","担心","不安","疲倦","好奇","困惑"]

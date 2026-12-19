@@ -10,10 +10,10 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi import phone
-from linxi.protocol import Receipt,Setting,Utterance
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman import phone
+from digitalhuman.protocol import Receipt,Setting,Utterance
 
 
 async def reading():

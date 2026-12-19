@@ -103,9 +103,9 @@ DRAFTS=[
 
 async def check_drafts(cfg,folder,out):
     from datetime import datetime
-    from linxi.agent import Brain
-    from linxi.cognition import Decision
-    from linxi.protocol import Receipt,Utterance
+    from digitalhuman.agent import Brain
+    from digitalhuman.cognition import Decision
+    from digitalhuman.protocol import Receipt,Utterance
     rows=[]
     for i,(prompt,first) in enumerate(DRAFTS):
         b=Brain(replace(cfg,db=Path(folder)/f"draft{i}.db",test_controls=False),

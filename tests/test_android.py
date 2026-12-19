@@ -1,11 +1,11 @@
-"""The real renderer accepts only a verified Linxi AVD and public foreground windows."""
+"""The real renderer accepts only a verified DigitalHuman AVD and public foreground windows."""
 import asyncio
 import base64
 import subprocess
 from types import SimpleNamespace
 from pathlib import Path
 
-from linxi import android
+from digitalhuman import android
 
 
 def fault_display(package="tv.danmaku.bili",activity="Feed",kind="Application Not Responding",token="ca70"):
@@ -39,7 +39,7 @@ def test_actual_fault_never_exposes_the_activity_behind_the_dialog(monkeypatch,t
 
 def test_automatic_recovery_requires_unchanged_window_and_system_owner(monkeypatch,tmp_path):
     monkeypatch.setattr(android,"SDK",tmp_path)
-    monkeypatch.setattr(android,"device_name",lambda:"Linxi14")
+    monkeypatch.setattr(android,"device_name",lambda:"DigitalHuman14")
     display=fault_display()
     token=display.strip().splitlines()[0].partition("=")[2]
     android_owner=f"  Window #2 {token}:\n    mOwnerUid=1000 showForAllUsers=true package=android appop=SYSTEM_ALERT_WINDOW\n"
@@ -141,7 +141,7 @@ def test_manual_recovery_refuses_new_focus_and_non_project_devices(monkeypatch,t
     monkeypatch.setattr(android,"SDK",tmp_path)
     calls=[]
     monkeypatch.setattr(android,"adb",lambda *args,**kwargs:calls.append(args))
-    monkeypatch.setattr(android,"device_name",lambda:"Linxi14")
+    monkeypatch.setattr(android,"device_name",lambda:"DigitalHuman14")
     display="mCurrentFocus=Window{50ae u0 com.google.android.apps.nexuslauncher/.Home}"
     monkeypatch.setattr(android,"shell",lambda *args,**kwargs:display)
     assert not android.restart_stuck_device(lambda:True)
@@ -208,7 +208,7 @@ def test_dynamic_screen_is_douyin_only_and_keeps_the_same_privacy_checks(tmp_pat
         if args==("pm","list","instrumentation",android.FRAMECHECK):
             return registry
         assert args==("am","instrument","-w","-r",component)
-        return f"INSTRUMENTATION_RESULT: linxi_view={payload}\nINSTRUMENTATION_CODE: -1"
+        return f"INSTRUMENTATION_RESULT: digitalhuman_view={payload}\nINSTRUMENTATION_CODE: -1"
     monkeypatch.setattr(android,"shell",read)
     monkeypatch.setattr(android,"adb",camera)
     def encode(xml):
@@ -453,7 +453,7 @@ def test_reading_long_webview_requires_a_new_complete_tree(monkeypatch,tmp_path)
     monkeypatch.setattr(android,"page_tree",lambda p:(calls.append(p) or "","checked-full"))
     for status,app,expected in [("private",pkg,("private","")),("changing",pkg,("changing","")),
            ("unreadable",android.PACKAGES["bili"],("unreadable","")),("unreadable",pkg,("","checked-full"))]:
-        monkeypatch.setattr(android,"shell",lambda *a,**k:f"INSTRUMENTATION_STATUS: linxi_view={status}\nINSTRUMENTATION_CODE: -1")
+        monkeypatch.setattr(android,"shell",lambda *a,**k:f"INSTRUMENTATION_STATUS: digitalhuman_view={status}\nINSTRUMENTATION_CODE: -1")
         assert android.dynamic_page(app)==expected
     (tmp_path/"owner-review").touch()
     assert android.dynamic_page(pkg)==("unreadable","") and calls==[pkg]

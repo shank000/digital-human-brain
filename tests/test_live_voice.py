@@ -3,12 +3,12 @@ from types import SimpleNamespace
 from datetime import datetime
 
 import pytest
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt, Playback
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Playback
 from fastapi.testclient import TestClient
-from linxi.server import create_app
-from linxi import live_voice as live
+from digitalhuman.server import create_app
+from digitalhuman import live_voice as live
 
 def test_home_contains_integrated_control():
     client=TestClient(create_app())
@@ -17,7 +17,7 @@ def test_home_contains_integrated_control():
     assert 'id="voice-mode"' in r.text and 'id="mic"' in r.text and 'id="native-voice"' not in r.text
     assert 'http://127.0.0.1:8768/' not in r.text
     assert client.get("/native-voice.js").status_code==200
-    assert '<span>林汐</span><time' in r.text and '知夏' not in r.text
+    assert '<span>数字人</span><time' in r.text and '知夏' not in r.text
     assert client.get("/full-duplex.html",follow_redirects=False).headers["location"]=="/"
     assert client.get("/api/full-duplex/status").status_code==404
 
@@ -48,7 +48,7 @@ class Browser:
         self.received.append(msg)
         if msg["type"]=="ready":
             await self.incoming.put({"type":"websocket.receive","bytes":bytes(640)})
-    async def send_bytes(self,pcm): pytest.fail("Live must not speak for Linxi")
+    async def send_bytes(self,pcm): pytest.fail("Live must not speak for DigitalHuman")
 
 
 class Cloud:
@@ -84,7 +84,7 @@ def transcript(text,start=300,end=1200):
 def test_live_uses_the_room_brain_even_without_delegation(room,monkeypatch,mobile,extra):
     async def run():
         import httpx
-        from linxi.cloud import DeepSeek
+        from digitalhuman.cloud import DeepSeek
         b=room
         browser=Browser()
         if mobile:browser.scope={"state":{"paired_mobile":True}}
@@ -120,8 +120,8 @@ def test_live_uses_the_room_brain_even_without_delegation(room,monkeypatch,mobil
             assert calls and all(m["model"]=="deepseek-flash" and m["thinking"]["type"]=="enabled"
                                  and m["reasoning_effort"]=="max" for m in calls)
             prompt=json.dumps(calls,ensure_ascii=False)
-            assert "小提琴" in prompt and "林汐" in prompt and "知夏" not in prompt and "无关的委派" not in prompt
-            assert browser.received[0]["output"]=="room" and browser.received[0]["name"]=="林汐"
+            assert "小提琴" in prompt and "数字人" in prompt and "知夏" not in prompt and "无关的委派" not in prompt
+            assert browser.received[0]["output"]=="room" and browser.received[0]["name"]=="数字人"
             assert [e.get("who") for e in browser.received if e["type"]=="text"]==["你"]
             cfg=cloud.sent[0]["session"]
             assert cfg["model"]==live.FRONT and cfg["turn_detection"]["type"]=="duplex"
@@ -180,7 +180,7 @@ def test_cut_records_only_played_prefix_and_no_turn_on_backchannel(room,monkeypa
         assert not any("太热了" in item["text"] for item in b.history())
         assert b.history()[0]["text"]=="我想选秋天"
         assert b.history()[-1]["source"]=="speech"
-        assert b.voice_context[1]["overlap"]["开口相撞前林汐已播放毫秒"]==1200
+        assert b.voice_context[1]["overlap"]["开口相撞前数字人已播放毫秒"]==1200
     asyncio.run(run())
 
 
@@ -192,7 +192,7 @@ def test_explicit_silence_is_not_ordinary_pause():
 
 
 def test_opening_does_not_compete_with_max_clarification(room):
-    from linxi.first_voice import acceptable
+    from digitalhuman.first_voice import acceptable
     text="我有点没听懂那个什么定理，要说函数的那个区间，你能讲给我听吗？"
     assert not acceptable("你说的哪个定理？题发我看看。",text,[],room.s,room.clock())
     assert not acceptable("海边的日出啊……我得想想。","你觉得怎么样？",[],room.s,room.clock())
@@ -309,7 +309,7 @@ def test_reverse_overlap_backchannel_and_model_chosen_handover(room,monkeypatch)
 
 
 def test_only_unresolved_referent_asks_for_missing_piece():
-    from linxi import hearing
+    from digitalhuman import hearing
     line="我没听懂那个什么定理，你能讲一讲吗？"
     assert hearing.missing_reference(line,[])=="定理"
     assert not hearing.missing_reference(line,[{"text":"中值定理是干什么的"}])
@@ -318,7 +318,7 @@ def test_only_unresolved_referent_asks_for_missing_piece():
 
 
 def test_sustained_speech_warms_only_a_blank_connection_before_commit(room,monkeypatch):
-    from linxi import qwen_voice
+    from digitalhuman import qwen_voice
     from contextlib import asynccontextmanager
     opened=[]
     closed=[]

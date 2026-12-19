@@ -14,9 +14,9 @@ import pyworld
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import qwen_singing,qwen_voice,song,voice
-from linxi.cloud import CloudError
-from linxi.config import Config
+from digitalhuman import qwen_singing,qwen_voice,song,voice
+from digitalhuman.cloud import CloudError
+from digitalhuman.config import Config
 
 
 GUIDE="风吹来一点桂花香，月亮摇摇晃晃。"
@@ -155,7 +155,7 @@ def render(name):
         raise SystemExit("在线试唱需要可选依赖 gradio_client==2.7.2。日常使用与离线检验不需要它。") from None
     plan,guide=score(name)
     ref,sample=asyncio.run(reference())
-    with TemporaryDirectory(prefix="linxi-svs-") as temp:
+    with TemporaryDirectory(prefix="digitalhuman-svs-") as temp:
         base=Path(temp)
         paths=[]
         for key,blob in (("reference.wav",sample),("score.wav",guide),("reference.json",ref),("score.json",plan)):

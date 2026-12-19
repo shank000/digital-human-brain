@@ -10,10 +10,10 @@ import tempfile
 import time
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.agent import Brain
-from linxi import ambition,browse
-from linxi.config import Config
-from linxi.protocol import Receipt,Utterance
+from digitalhuman.agent import Brain
+from digitalhuman import ambition,browse
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt,Utterance
 
 
 async def smoke(opts):

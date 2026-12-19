@@ -4,7 +4,7 @@ const write=(el,s)=>{if(el.textContent!==s)el.textContent=s}
 const clock=s=>[Math.floor(s/60),s%60].map(n=>String(n).padStart(2,'0')).join(':')
 const read=k=>{try{return localStorage.getItem(k)}catch{return null}}
 const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}}
-const channel='linxi-call-v4',yieldMode='linxi-yield-mode',toneMode='linxi-asr-tone'
+const channel='digitalhuman-call-v4',yieldMode='digitalhuman-yield-mode',toneMode='digitalhuman-asr-tone'
 
 export function setupNativeVoice({beforeStart,onNeedKey,onActive,onInterrupt,position,remaining,easeAt,cut,wasPlaying,handover,onLevel=()=>{},micOptions=()=>({audio:true})}){
   const mode=$('voice-mode'),panel=$('voice-panel'),mic=$('mic')
@@ -133,7 +133,7 @@ export function setupNativeVoice({beforeStart,onNeedKey,onActive,onInterrupt,pos
     const speaking=now-s.output<220
     const busy=['thinking','initiating','planning','studying'].includes(s.phase)
     write($('live-time'),clock(Math.floor(age/1000)))
-    const label=s.muted?'扬声器静音':s.talking&&speaking?'边听边说':speaking?'林汐在说':
+    const label=s.muted?'扬声器静音':s.talking&&speaking?'边听边说':speaking?'数字人在说':
           s.talking?'在听你说':busy?'MAX 推敲中':s.phase==='speaking'?'准备开口':'通话中'
     write(stage,label)
     $('live-now').disabled=!speaking&&!busy&&!wasPlaying()
@@ -151,7 +151,7 @@ export function setupNativeVoice({beforeStart,onNeedKey,onActive,onInterrupt,pos
   async function start(){
     if(session)return
     if(!secret&&!provided){onNeedKey();return}
-    if(room?.active)return note('林汐已在另一个页面通话，请先结束那边的通话。',6000)
+    if(room?.active)return note('数字人已在另一个页面通话，请先结束那边的通话。',6000)
     if(room?.output!=='room')return note('语音服务正在切换，请稍后刷新画室。',6000)
     menu(false);note('')
     const s={sent:0,ready:0,output:-Infinity,signal:false,muted:false,talking:false}
@@ -174,7 +174,7 @@ export function setupNativeVoice({beforeStart,onNeedKey,onActive,onInterrupt,pos
       if(!active()){stream.getTracks().forEach(t=>t.stop());return}
       s.stream=stream
       stream.getAudioTracks()[0].onended=()=>active()&&clean('麦克风已断开。')
-      const node=s.node=new AudioWorkletNode(s.ctx,'linxi-listener',{numberOfInputs:2,numberOfOutputs:1,
+      const node=s.node=new AudioWorkletNode(s.ctx,'digitalhuman-listener',{numberOfInputs:2,numberOfOutputs:1,
           outputChannelCount:[1],channelCount:1,channelCountMode:'explicit',processorOptions:{reference:true,live:true,immediate:fast}})
       node.onprocessorerror=()=>active()&&clean('音频处理停止，请重新连接。')
       s.src=s.ctx.createMediaStreamSource(stream)
@@ -199,7 +199,7 @@ export function setupNativeVoice({beforeStart,onNeedKey,onActive,onInterrupt,pos
         try{
           const e=JSON.parse(data)
           if(e.type==='ready'&&!s.ready){
-            if(e.output!=='room'||e.reasoning_effort!=='max')return clean('未确认林汐的 DeepSeek MAX 通道。')
+            if(e.output!=='room'||e.reasoning_effort!=='max')return clean('未确认数字人的 DeepSeek MAX 通道。')
             if(e.mic_codec!=='opus'){s.encoder?.close();s.encoder=null}
             clearTimeout(s.timeout)
             s.ready=performance.now();s.watch=setInterval(()=>refresh(s),150);refresh(s)

@@ -8,9 +8,9 @@ from pathlib import Path
 import sys
 import tempfile
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi import study
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman import study
 
 
 async def run(out):

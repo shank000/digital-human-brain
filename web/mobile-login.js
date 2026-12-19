@@ -26,11 +26,11 @@ document.getElementById('enter').onsubmit=async e=>{
   submit.disabled=true
   problem.textContent='正在连接…'
   try{
-    const r=await fetch('/mobile/connect',{method:'POST',headers:{'Content-Type':'application/json','X-Linxi-Mobile':'pair'},body:JSON.stringify({code})})
+    const r=await fetch('/mobile/connect',{method:'POST',headers:{'Content-Type':'application/json','X-DigitalHuman-Mobile':'pair'},body:JSON.stringify({code})})
     const data=await r.json()
     if(!r.ok||!data.paired){problem.textContent=data.detail||'配对未完成，请回到电脑上重新生成。';field.value='';field.type='text';return}
     field.value=''
     location.replace('/')
-  }catch{problem.textContent='连接中断。请确认电脑上的林汐服务和 HTTPS 入口都在运行。'}
+  }catch{problem.textContent='连接中断。请确认电脑上的数字人服务和 HTTPS 入口都在运行。'}
   finally{submit.disabled=false}
 }

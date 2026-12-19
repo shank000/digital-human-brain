@@ -4,7 +4,7 @@ import argparse,sys,hashlib,os,tempfile,time,statistics,json
 from zipfile import ZipFile
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import scores
+from digitalhuman import scores
 
 def verify(path,check_all):
     if hashlib.sha256(path.read_bytes()).hexdigest()!=scores.BUNDLE_SHA:

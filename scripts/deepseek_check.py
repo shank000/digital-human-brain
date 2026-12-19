@@ -10,9 +10,9 @@ import time
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi.config import Config
-from linxi.cloud import DeepSeek
-from linxi import voice
+from digitalhuman.config import Config
+from digitalhuman.cloud import DeepSeek
+from digitalhuman import voice
 
 def page():
     from PIL import Image,ImageFont,ImageDraw

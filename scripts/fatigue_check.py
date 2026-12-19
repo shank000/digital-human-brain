@@ -13,9 +13,9 @@ import pyworld
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import voice,cloud
-from linxi.config import Config
-from linxi.server import Speech
+from digitalhuman import voice,cloud
+from digitalhuman.config import Config
+from digitalhuman.server import Speech
 
 CASES=[("亲近","嗯……我还在听呢。"),("欣喜","刚才那个，我记得呀。"),
        ("疲倦","我再眯一会儿。"),("好奇","好啊，那就再来一遍。"),

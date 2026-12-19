@@ -5,10 +5,10 @@ import json
 
 import pytest
 
-from linxi import adaptation, extensions, growth, library
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Receipt, Setting
+from digitalhuman import adaptation, extensions, growth, library
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Receipt, Setting
 
 NOW=datetime(2026,12,15,14,10).timestamp()
 
@@ -254,9 +254,9 @@ def test_changed_preference_supersedes_old_trial(b,direction,correction,opposite
 
 
 def test_legacy_swatch_is_a_fact_not_a_script(b):
-    from linxi import home
-    from linxi.cognition import Decision
-    from linxi.protocol import Utterance
+    from digitalhuman import home
+    from digitalhuman.cognition import Decision
+    from digitalhuman.protocol import Utterance
     h=b.s["home"]
     h["swatch"]="#83b3bb"
     work=home.create(h,NOW,"明信片","窗前那座桥","画了一幅雨停后的桥，用了 #83b3bb。",origin="self")

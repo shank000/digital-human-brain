@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#101a1c">
-  <title>林汐 · 与你同在</title>
+  <title>数字人 · 与你同在</title>
   <link rel="icon" href="./mark.svg">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/app-touch.png">
-  <meta name="apple-mobile-web-app-title" content="林汐">
+  <meta name="apple-mobile-web-app-title" content="数字人">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="./daily.css">
   <link rel="stylesheet" href="./live.css">
   <link rel="stylesheet" href="./mobile.css">
-  <link rel="preload" href="./assets/linxi-ginkgo.png" as="image">
+  <link rel="preload" href="./assets/digitalhuman-ginkgo.png" as="image">
   <link rel="preload" href="./assets/rain-studio.png" as="image">
   <script type="module" src="./app.js"></script>
 </head>
@@ -29,7 +29,7 @@
       <div id="lamp-shade"></div>
       <div id="portraits">
         <div class="bust">
-          <img id="character" alt="" src="./assets/linxi-ginkgo.png">
+          <img id="character" alt="" src="./assets/digitalhuman-ginkgo.png">
           <canvas id="live-face" hidden></canvas>
         </div>
         <div class="bust photo" hidden>
@@ -43,7 +43,7 @@
     <header class="bar">
       <div class="identity">
         <img src="./mark.svg" width="44" height="44" alt="">
-        <h1>林汐<small>LINXI</small></h1>
+        <h1>数字人<small>DIGITALHUMAN</small></h1>
         <button class="online" id="connection" data-open="settings" title="查看模型连接">
           <i class="dot"></i><span>正在连接</span>
         </button>
@@ -67,11 +67,11 @@
       <span id="camera-label">正在取景</span>
       <button id="camera-stop" class="round small" data-icon="close" aria-label="关闭摄像头"></button>
     </div>
-    <section class="conversation" aria-label="与林汐交谈">
+    <section class="conversation" aria-label="与数字人交谈">
       <div id="caption" aria-live="polite">
         <button id="speaker-label" class="speaker" title="朗读这句话">
           <span class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-          <span id="speaker-name">林汐</span>
+          <span id="speaker-name">数字人</span>
         </button>
         <div id="subtitle"></div>
         <button id="interrupt" hidden><i data-icon="stop"></i>打断</button>
@@ -106,11 +106,11 @@
           <button type="button" class="icon" id="upload" data-icon="image" title="将选中的图片交给 DeepSeek 看" aria-label="上传图片"></button>
           <button type="button" class="icon" id="camera-toggle" data-icon="camera" title="开启摄像头并交给 DeepSeek 识别" aria-label="摄像头"></button>
           <span class="divider"></span>
-          <textarea rows="1" maxlength="1200" id="input" placeholder="和林汐说点什么…" aria-label="对林汐说"></textarea>
+          <textarea rows="1" maxlength="1200" id="input" placeholder="和数字人说点什么…" aria-label="对数字人说"></textarea>
           <div id="live-strip" hidden>
             <span class="live-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-            <span class="live-timing"><b id="live-stage">连接中</b><small><span>林汐</span><time id="live-time">00:00</time></small></span>
-            <button type="button" id="live-now" title="立即让林汐停下，保持通话"><i data-icon="hand"></i><span>打断</span></button>
+            <span class="live-timing"><b id="live-stage">连接中</b><small><span>数字人</span><time id="live-time">00:00</time></small></span>
+            <button type="button" id="live-now" title="立即让数字人停下，保持通话"><i data-icon="hand"></i><span>打断</span></button>
           </div>
           <div id="voice-controls">
             <button type="button" id="voice-mode" value="original" aria-expanded="false" aria-controls="voice-panel" title="语音模式" aria-label="语音模式"><span>录音</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -138,9 +138,9 @@
       </div>
     </section>
     <button id="mirror" aria-label="看她的手机" data-do="peek:phone" hidden></button>
-    <button id="pocket" class="peek" aria-label="看林汐的房间" data-do="peek:room" hidden></button>
+    <button id="pocket" class="peek" aria-label="看数字人的房间" data-do="peek:room" hidden></button>
     <div id="panel-shade" hidden></div>
-    <aside class="panel glass" id="panel" aria-label="林汐的状态">
+    <aside class="panel glass" id="panel" aria-label="数字人的状态">
       <nav id="tabs" aria-label="数字人面板">
         <button data-tab="present" class="selected">此刻</button>
         <button data-tab="memory">记忆</button>
@@ -153,7 +153,7 @@
           <span class="mood-description" id="mood-caption">在听窗外的雨</span>
           <canvas id="wave"></canvas>
         </button>
-        <button id="room-peek" class="peek" aria-label="放大查看林汐的房间" data-do="peek:room" hidden></button>
+        <button id="room-peek" class="peek" aria-label="放大查看数字人的房间" data-do="peek:room" hidden></button>
         <div id="awareness">
           <button class="status-row" data-open="world"><i data-icon="eye"></i><span>关注</span><strong id="focus">窗外的雨</strong></button>
           <button class="status-row" data-open="mood"><i data-icon="spark"></i><span>意图</span><strong id="goal">看看窗外</strong></button>

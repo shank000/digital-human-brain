@@ -11,10 +11,10 @@ import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from linxi import disposition, rapport
-from linxi.agent import Brain
-from linxi.config import Config
-from linxi.protocol import Utterance, Receipt
+from digitalhuman import disposition, rapport
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
+from digitalhuman.protocol import Utterance, Receipt
 
 SCRIPTS={
     "闲聊":["你听，外面的雨好像密了一点。","嗯。","我在这儿坐一会儿。","哦。","原来如此。","……","那棵树的影子好像一条大鲸鱼。","哈哈。"],

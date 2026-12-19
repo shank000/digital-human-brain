@@ -12,14 +12,14 @@ import pytest
 from fastapi.testclient import TestClient
 from starlette.websockets import WebSocketDisconnect
 
-from linxi.config import Config
-from linxi.server import create_app
-from linxi.mobile import Mobile, COOKIE, SnapshotUpdates, permitted, normalize
+from digitalhuman.config import Config
+from digitalhuman.server import create_app
+from digitalhuman.mobile import Mobile, COOKIE, SnapshotUpdates, permitted, normalize
 
 SITE="https://room.example.org"
 PROXY={"x-forwarded-proto":"https"}
-DESKTOP={"Origin":"http://testserver","X-Linxi-Device":"mobile"}
-BROWSER={**PROXY,"Origin":SITE,"X-Linxi-Mobile":"pair"}
+DESKTOP={"Origin":"http://testserver","X-DigitalHuman-Device":"mobile"}
+BROWSER={**PROXY,"Origin":SITE,"X-DigitalHuman-Mobile":"pair"}
 
 
 def loopback():
@@ -83,11 +83,11 @@ def test_tls_origin_loopback_and_one_time_ticket_are_required(config):
         assert "配对码" in phone.get("/").text
         assert phone.get("/app.js").status_code==401
         assert phone.get("/api/state").status_code==401
-        assert desk.post("/api/mobile/pair",headers={"Origin":"https://other.example.org","X-Linxi-Device":"mobile"}).status_code==403
+        assert desk.post("/api/mobile/pair",headers={"Origin":"https://other.example.org","X-DigitalHuman-Device":"mobile"}).status_code==403
         invite=desk.post("/api/mobile/pair",headers=DESKTOP).json()
         payload={"code":invite["code"]}
         for bad in ({"Origin":"https://wrong.example.org"},{"Host":"testserver"},{"X-Forwarded-Proto":"http"},
-                    {"Sec-Fetch-Site":"cross-site"},{"X-Linxi-Mobile":"no"}):
+                    {"Sec-Fetch-Site":"cross-site"},{"X-DigitalHuman-Mobile":"no"}):
             assert phone.post("/mobile/connect",json=payload,headers={**BROWSER,**bad}).status_code==403
         remote=TestClient(m,base_url=SITE,client=("192.0.2.10",12345),headers=BROWSER)
         assert remote.post("/mobile/connect",json=payload).status_code==403
@@ -195,7 +195,7 @@ def test_revoking_during_recognition_cancels_the_inflight_upload(config,monkeypa
 
 @pytest.mark.parametrize("logout",[True,False])
 def test_mobile_live_audio_stops_on_logout_or_private_mode(config,monkeypatch,logout):
-    from linxi import live_voice
+    from digitalhuman import live_voice
     sent,closed=Event(),Event()
 
     class Audio:
@@ -338,7 +338,7 @@ def test_phone_entry_is_compact_and_does_not_cache_personal_data(config):
         page=phone.get("/",headers={"Accept-Encoding":"gzip"})
         assert page.headers["Cache-Control"]=="no-store"
         assert page.headers["Content-Encoding"]=="gzip"
-        assert "linxi-ginkgo.png" not in page.text and "linxi-ginkgo.webp" in page.text
+        assert "digitalhuman-ginkgo.png" not in page.text and "digitalhuman-ginkgo.webp" in page.text
         paths=re.findall(r'(?:href|src)="\.(/(?:phone-main\.js|room-layout\.css)\?v=[0-9a-f]{12})"',page.text)
         assert len(paths)==2
         for path in paths:
@@ -359,7 +359,7 @@ def test_phone_entry_is_compact_and_does_not_cache_personal_data(config):
 
 
 def test_phone_audio_only_after_negotiation(config,monkeypatch):
-    from linxi import voice, mobile_audio
+    from digitalhuman import voice, mobile_audio
     async def parts(request,api):
         yield voice.TimedPCM(b"\x01\x00"*625,[(310,1),(625,2)])
         yield {"kind":"pause","scheduled":True,"seconds":.17}

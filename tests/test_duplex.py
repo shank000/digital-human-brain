@@ -6,11 +6,11 @@ from datetime import datetime
 import numpy as np
 import pytest
 
-from linxi import disposition, hearing, mind, threads, voice
-from linxi.agent import Brain
-from linxi.cognition import Decision
-from linxi.config import Config
-from linxi.protocol import Hearing, Receipt, Utterance
+from digitalhuman import disposition, hearing, mind, threads, voice
+from digitalhuman.agent import Brain
+from digitalhuman.cognition import Decision
+from digitalhuman.config import Config
+from digitalhuman.protocol import Hearing, Receipt, Utterance
 
 
 @pytest.fixture
@@ -73,7 +73,7 @@ def test_turn_extension_keeps_order_and_stale_cues_cannot_leak(brain):
         await b.thinking
         h,info=b.cases[-1]
         assert "说完" in h[-2]["reaction"] and not h[-2]["text"]
-        assert "林汐上一句已问" not in str(info)
+        assert "数字人上一句已问" not in str(info)
         v=info["当面语音"]
         assert v["话音重叠"]["近期第几次"]==1 and "bad" not in str(v)
         assert next(value for k,value in v.items() if k.startswith("语音片段"))==[{"顺序":0},{"顺序":1}]
@@ -164,7 +164,7 @@ def test_fear_trembles_more_than_ordinary_concern_and_keeps_silences():
 
 
 def test_startle_reappraisal_belongs_to_one_overlap_only():
-    from linxi import mind
+    from digitalhuman import mind
     s={}
     first={"at":30,"overlap":{"近期第几次":1}}
     mind.react(s,"alarm",30,.94)

@@ -9,10 +9,10 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from linxi.cloud import DeepSeek, CloudError
-from linxi.config import Config
-from linxi.server import Speech
-from linxi.voice import RATE, wav, thought
+from digitalhuman.cloud import DeepSeek, CloudError
+from digitalhuman.config import Config
+from digitalhuman.server import Speech
+from digitalhuman.voice import RATE, wav, thought
 
 # Intentionally include light endings, short turns, repairs, protected details
 # and near-homophones. Each line also serves as an unmodified control.

@@ -4,9 +4,9 @@ from datetime import datetime
 
 import pytest
 
-from linxi import ambition,consolidation,growth
-from linxi.agent import Brain
-from linxi.config import Config
+from digitalhuman import ambition,consolidation,growth
+from digitalhuman.agent import Brain
+from digitalhuman.config import Config
 
 T=datetime(2026,12,16,15).timestamp()
 

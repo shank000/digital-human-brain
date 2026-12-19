@@ -4,8 +4,8 @@ import json
 import av
 import numpy as np
 import pytest
-from linxi.mobile_audio import Speaker, Microphone, negotiated
-from linxi.voice import RATE
+from digitalhuman.mobile_audio import Speaker, Microphone, negotiated
+from digitalhuman.voice import RATE
 
 
 def tone(n, rate=RATE):

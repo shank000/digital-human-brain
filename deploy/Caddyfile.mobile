@@ -1,10 +1,10 @@
-# Start only after setting LINXI_MOBILE_ORIGIN to a dedicated https:// host.
-# The upstream is Linxi's authenticated mobile gateway, never the desktop UI.
-{$LINXI_MOBILE_ORIGIN} {
+# Start only after setting DIGITALHUMAN_MOBILE_ORIGIN to a dedicated https:// host.
+# The upstream is DigitalHuman's authenticated mobile gateway, never the desktop UI.
+{$DIGITALHUMAN_MOBILE_ORIGIN} {
     request_body {
         max_size 9MB
     }
-    reverse_proxy 127.0.0.1:{$LINXI_MOBILE_PORT:8767} {
+    reverse_proxy 127.0.0.1:{$DIGITALHUMAN_MOBILE_PORT:8767} {
         flush_interval -1
     }
 }
