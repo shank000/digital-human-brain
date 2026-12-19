@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#091013">
+  <title>林汐 · UE 实时场</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./ue-live.css">
+  <script type="module" src="./ue-live.js"></script>
+</head>
+<body>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="林汐 UE 实时场">
+      <span class="brand-mark" aria-hidden="true">汐</span>
+      <span class="brand-copy">
+        <span class="eyebrow">LINXI · UNREAL LIVE</span>
+        <h1>林汐的实时场</h1>
+      </span>
+    </a>
+    <div class="badges" aria-label="运行状态">
+      <span id="feedPill" class="pill pill-feed"><i></i><b>正在连接 UE 画面</b></span>
+      <span id="modelPill" class="pill">DeepSeek · 连接中</span>
+      <span class="pill pill-quiet">UE 5.8.4</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section id="stage" class="stage" aria-label="虚幻引擎实时仿真画面">
+      <img id="feed" alt="Unreal Engine 5.8.4 中实时仿真的林汐" decoding="async">
+      <div class="stage-shade" aria-hidden="true"></div>
+      <div class="live-tag"><i></i><span>UNREAL ENGINE · LIVE VIEW</span></div>
+      <div id="offline" class="offline-cover" role="status">
+        <span class="offline-ring" aria-hidden="true"></span>
+        <strong id="offlineTitle">正在连接 UE 仿真画面…</strong>
+        <small id="offlineHint">请保持 UE 编辑器运行并处于 Simulate 状态</small>
+      </div>
+      <div id="subtitle" class="stage-subtitle" hidden aria-live="polite">
+        <span class="stage-speaker">林汐</span>
+        <p id="subtitleText"></p>
+      </div>
+      <div class="stage-meta">
+        <span id="feedMeta">实时视口</span>
+        <span>DeepSeek × 桥接器 × 本地测试音</span>
+      </div>
+    </section>
+
+    <aside class="chat" aria-label="和林汐对话">
+      <div class="chat-head">
+        <div>
+          <span class="eyebrow">CONVERSATION</span>
+          <h2>说句话，让她动起来</h2>
+        </div>
+        <button id="stop" class="stop" type="button" hidden title="让林汐停下来">打断</button>
+      </div>
+
+      <div id="thread" class="thread" aria-live="polite" aria-label="对话记录">
+        <p class="thread-empty">正在打开对话…</p>
+      </div>
+
+      <div class="chat-controls">
+        <div class="typing-row" aria-live="polite">
+          <i id="phaseDot" class="phase-dot"></i>
+          <span id="phaseText">正在连接大脑…</span>
+          <span id="legacyWarn" class="legacy-warn" hidden>旧页面仍在抢回执，请关闭其他旧的 8765 标签页</span>
+        </div>
+        <div class="suggestions" aria-label="快捷开场">
+          <button type="button" data-text="请挥挥手，跟我说句话吧。">挥挥手打招呼</button>
+          <button type="button" data-text="林汐，你今天心情怎么样？">问问她的心情</button>
+        </div>
+        <form id="composer" class="composer" autocomplete="off">
+          <textarea id="input" rows="1" maxlength="1200" placeholder="和林汐说句话…  Enter 发送，Shift+Enter 换行" aria-label="要对林汐说的话"></textarea>
+          <button id="send" type="submit" class="send" aria-label="发送消息">
+            <span>发送</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+        <p class="fineprint">台词由真实 DeepSeek 生成，动作经桥接器送到 UE。语音是本地测试音；旧版形象已从本页面移除。</p>
+      </div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

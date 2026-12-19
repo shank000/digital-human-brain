@@ -1584,7 +1584,7 @@ class Brain:
                 self.say("好，这轮我会照顾这个偏好。现在没开长期记录。")
             return True
         intent=dialogue.gesture_request(short,standalone=True)
-        if self.cfg.test_controls and intent:
+        if intent:
             self.face("user",intent)
             self.s.update(activity=GESTURE[intent],goal="回应你的动作请求")
             self.last_choice = "动作 · "+GESTURE[intent]
@@ -2828,7 +2828,7 @@ class Brain:
                 self.notice("plan","按实际情况重新斟酌了一次")
             if not proactive and history:
                 item=history[-1]
-                if self.cfg.test_controls and self.attention.requested:
+                if not proactive and self.attention.requested:
                     choice.gesture=self.attention.requested
                     choice.look="user"
                 word=choice.ask_word

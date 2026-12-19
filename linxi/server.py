@@ -140,6 +140,10 @@ def create_app(config=None, *, live_key="", **brain_args):
     camera_generation = 0
     app = FastAPI(title="林汐 · 数字人大脑", version="3.25.2", lifespan=lifespan)
     app.state.qwen=speech_client
+    # External embodiments (the local UE bridge) are the sole action owners
+    # while connected; browser screens stay visible but must not acknowledge
+    # the same actions through their fallback animation/audio path.
+    app.state.motion_clients = 0
     fixtures=APIRouter()
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"])
 
@@ -794,7 +798,11 @@ def create_app(config=None, *, live_key="", **brain_args):
             await ws.close(code=1008)
             return
         await ws.accept()
-        pulse = brain.subscribe(screen=not ws.url.path.endswith("/motion"))
+        motion = ws.url.path.endswith("/motion")
+        if motion:
+            app.state.motion_clients += 1
+            brain.publish()
+        pulse = brain.subscribe(screen=not motion)
         mobile=ws.scope.get("state",{}).get("paired_mobile")
         updates=SnapshotUpdates() if mobile else None
         viewers=app.state.mobile.foreground
@@ -827,7 +835,7 @@ def create_app(config=None, *, live_key="", **brain_args):
                 if ws.url.path == "/ws":
                     sync_playback()
                     data=snapshot()
-                    data["listening_elsewhere"]=app.state.mobile.elsewhere(brain,pulse,mobile)
+                    data["listening_elsewhere"]=app.state.motion_clients>0 or app.state.mobile.elsewhere(brain,pulse,mobile)
                     await ws.send_json(updates.next(data) if updates else data)
                     continue
                 # External embodiments need only commands, not user memories or the transcript.
@@ -853,6 +861,9 @@ def create_app(config=None, *, live_key="", **brain_args):
             viewing(False)
             capabilities.pop(pulse,None)
             brain.unsubscribe(pulse)
+            if motion:
+                app.state.motion_clients = max(0, app.state.motion_clients - 1)
+                brain.publish()
             sync_playback()
             for task in workers:
                 task.cancel()

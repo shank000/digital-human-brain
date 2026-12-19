@@ -2,184 +2,87 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-  <meta name="theme-color" content="#101a1c">
-  <title>林汐 · 与你同在</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#091013">
+  <title>林汐 · UE 实时场</title>
   <link rel="icon" href="./mark.svg">
-  <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="apple-touch-icon" href="/assets/app-touch.png">
-  <meta name="apple-mobile-web-app-title" content="林汐">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="stylesheet" href="./style.css">
-  <link rel="stylesheet" href="./daily.css">
-  <link rel="stylesheet" href="./live.css">
-  <link rel="stylesheet" href="./mobile.css">
-  <link rel="preload" href="./assets/linxi-ginkgo.png" as="image">
-  <link rel="preload" href="./assets/rain-studio.png" as="image">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./ue-live.css">
+  <script type="module" src="./ue-live.js"></script>
 </head>
 <body>
-  <main id="room" data-avatar="anime">
-    <div class="scene" aria-hidden="true">
-      <div id="apartment"></div>
-      <video id="space-video" playsinline muted hidden></video>
-      <canvas id="rain"></canvas>
-      <div id="lamp-shade"></div>
-      <div id="portraits">
-        <div class="bust">
-          <img id="character" alt="" src="./assets/linxi-ginkgo.png">
-          <canvas id="live-face" hidden></canvas>
-        </div>
-        <div class="bust photo" hidden>
-          <img id="portrait" alt="">
-          <canvas id="photo-face" hidden></canvas>
-        </div>
-      </div>
-      <canvas id="avatar" hidden></canvas>
-      <div class="vignette"></div>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="林汐 UE 实时场">
+      <span class="brand-mark" aria-hidden="true">汐</span>
+      <span class="brand-copy">
+        <span class="eyebrow">LINXI · UNREAL LIVE</span>
+        <h1>林汐的实时场</h1>
+      </span>
+    </a>
+    <div class="badges" aria-label="运行状态">
+      <span id="feedPill" class="pill pill-feed"><i></i><b>正在连接 UE 画面</b></span>
+      <span id="modelPill" class="pill">DeepSeek · 连接中</span>
+      <span class="pill pill-quiet">UE 5.8.4</span>
     </div>
-    <header class="bar">
-      <div class="identity">
-        <img src="./mark.svg" width="44" height="44" alt="">
-        <h1>林汐<small>LINXI</small></h1>
-        <button class="online" id="connection" data-open="settings" title="查看模型连接">
-          <i class="dot"></i><span>正在连接</span>
-        </button>
+  </header>
+
+  <main class="layout">
+    <section id="stage" class="stage" aria-label="虚幻引擎实时仿真画面">
+      <img id="feed" alt="Unreal Engine 5.8.4 中实时仿真的林汐" decoding="async">
+      <div class="stage-shade" aria-hidden="true"></div>
+      <div class="live-tag"><i></i><span>UNREAL ENGINE · LIVE VIEW</span></div>
+      <div id="offline" class="offline-cover" role="status">
+        <span class="offline-ring" aria-hidden="true"></span>
+        <strong id="offlineTitle">正在连接 UE 仿真画面…</strong>
+        <small id="offlineHint">请保持 UE 编辑器运行并处于 Simulate 状态</small>
       </div>
-      <div class="tools">
-        <button class="weather" data-open="world" title="房间与感知">
-          <i data-icon="rain"></i><span id="weather-label">窗外有雨</span><b></b><time id="clock">--:--</time>
-        </button>
-        <button id="performance" class="round" data-open="performance" title="声音与动作" aria-label="声音与动作"><i data-icon="motion"></i><span>声音与动作</span></button>
-        <button id="audio" class="round" data-icon="mute" title="开启声音" aria-label="开启声音"></button>
-        <button class="round" data-icon="settings" data-open="settings" title="连接与设置" aria-label="连接与设置"></button>
-        <button class="round expand" id="fullscreen" data-icon="expand" title="全屏" aria-label="全屏"></button>
-        <button class="round mobile" id="showPanel" data-icon="heartpulse" aria-label="查看此刻"></button>
+      <div id="subtitle" class="stage-subtitle" hidden aria-live="polite">
+        <span class="stage-speaker">林汐</span>
+        <p id="subtitleText"></p>
       </div>
-    </header>
-    <div id="space-bar" hidden><i data-icon="focus"></i><span id="space-label"></span>
-      <button id="space-stop" aria-label="关闭实景同框和摄像头">退出实景</button>
-    </div>
-    <div id="camera-monitor" hidden>
-      <video id="camera" playsinline muted autoplay></video>
-      <span id="camera-label">正在取景</span>
-      <button id="camera-stop" class="round small" data-icon="close" aria-label="关闭摄像头"></button>
-    </div>
-    <section class="conversation" aria-label="与林汐交谈">
-      <div id="caption" aria-live="polite">
-        <button id="speaker-label" class="speaker" title="朗读这句话">
-          <span class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-          <span id="speaker-name">林汐</span>
-        </button>
-        <div id="subtitle"></div>
-        <button id="interrupt" hidden><i data-icon="stop"></i>打断</button>
-      </div>
-      <section id="call-subtitles" aria-label="通话字幕" hidden>
-        <p id="live-visitor" hidden></p>
-        <p id="native-voice-caption" hidden></p>
-      </section>
-      <div class="compose-wrap">
-        <button id="yield-turn" hidden>我说完了，听你说</button>
-        <div class="ear" id="ear" hidden>
-          <button id="continuous" hidden title="关闭连续语音"><i class="dot"></i><span>正在听</span><i data-icon="close"></i></button>
-          <button type="button" id="finish-phrase" hidden title="立即识别这句话，保持连续语音">说完了</button>
-        </div>
-        <div id="attachment" hidden>
-          <img id="preview" alt="图片预览" hidden><div class="media-info"><span id="media-text"></span>
-            <div id="file-settings" hidden>
-              <select id="file-mode" aria-label="附件处理方式"></select>
-              <small id="file-hint"></small>
-            </div>
-          </div>
-          <button class="icon" id="dismiss-media" data-icon="close" aria-label="移除预览"></button>
-        </div>
-        <form id="composer" autocomplete="off">
-          <button type="button" id="add-media" aria-controls="media-options" aria-expanded="false" aria-label="添加照片或文件"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></button>
-          <div id="media-options" hidden>
-            <button type="button" data-trigger="upload"><i data-icon="image"></i>照片</button>
-            <button type="button" data-trigger="camera-toggle"><i data-icon="camera"></i>相机</button>
-            <button type="button" data-trigger="attach-doc"><i data-icon="paperclip"></i>文件</button>
-          </div>
-          <button type="button" class="icon" id="attach-doc" data-icon="paperclip" title="分享文件、教她曲调、识字或以图搜图" aria-label="分享文件、识字或以图搜图"></button>
-          <button type="button" class="icon" id="upload" data-icon="image" title="将选中的图片交给 DeepSeek 看" aria-label="上传图片"></button>
-          <button type="button" class="icon" id="camera-toggle" data-icon="camera" title="开启摄像头并交给 DeepSeek 识别" aria-label="摄像头"></button>
-          <span class="divider"></span>
-          <textarea rows="1" maxlength="1200" id="input" placeholder="和林汐说点什么…" aria-label="对林汐说"></textarea>
-          <div id="live-strip" hidden>
-            <span class="live-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-            <span class="live-timing"><b id="live-stage">连接中</b><small><span>林汐</span><time id="live-time">00:00</time></small></span>
-            <button type="button" id="live-now" title="立即让林汐停下，保持通话"><i data-icon="hand"></i><span>打断</span></button>
-          </div>
-          <div id="voice-controls">
-            <button type="button" id="voice-mode" value="original" aria-expanded="false" aria-controls="voice-panel" title="语音模式" aria-label="语音模式"><span>录音</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <button type="button" class="icon" id="mic" data-icon="mic" title="录音后发送至 DeepSeek 转写" aria-label="录制语音"></button>
-          </div>
-          <button id="send" type="submit" data-icon="up" title="发送" aria-label="发送"></button>
-        </form>
-        <section id="voice-panel" aria-label="通话设置" hidden>
-          <div class="live-heading"><strong>语音模式</strong><button type="button" id="live-config" title="全双工连接设置" aria-label="全双工连接设置"><i data-icon="settings"></i></button></div>
-          <button type="button" data-voice="native" id="choose-live"><i data-icon="levels"></i><span>全双工通话<small>DeepSeek MAX · 千问 Audio 4.0</small></span></button>
-          <button type="button" data-voice="original" id="choose-original"><i data-icon="mic"></i><span>录音转文字<small>录好一段，确认后发送</small></span></button>
-          <div class="live-heading"><strong>插话时</strong></div>
-          <div class="live-segments"><button type="button" id="live-soft">自然交谈</button><button type="button" id="live-fast">立即停下</button></div>
-          <p id="live-policy"></p>
-          <div class="live-heading voice-sense"><strong>听语气</strong><button id="live-emotion" type="button" role="switch" aria-label="听语气" aria-checked="true"><i></i></button></div>
-          <p id="live-sense-info"></p><p>千问按时长计费。通话转写和打字共用记忆设置。</p>
-        </section>
-        <p id="native-voice-status" role="status" hidden></p>
-      </div>
-      <div class="shortcuts">
-        <button data-open="history"><i data-icon="history"></i>对话记录</button>
-        <button data-open="world"><i data-icon="room"></i>房间与实景</button>
-        <button id="day" data-open="day"><i data-icon="phone"></i>她的日常</button>
-        <button id="quiet"><i data-icon="moon"></i><span>免打扰</span></button>
+      <div class="stage-meta">
+        <span id="feedMeta">实时视口</span>
+        <span>DeepSeek × 桥接器 × 本地测试音</span>
       </div>
     </section>
-    <button id="mirror" aria-label="看她的手机" data-do="peek:phone" hidden></button>
-    <button id="pocket" class="peek" aria-label="看林汐的房间" data-do="peek:room" hidden></button>
-    <div id="panel-shade" hidden></div>
-    <aside class="panel glass" id="panel" aria-label="林汐的状态">
-      <nav id="tabs" aria-label="数字人面板">
-        <button data-tab="present" class="selected">此刻</button>
-        <button data-tab="memory">记忆</button>
-        <button data-tab="tasks">约定</button>
-        <button class="icon" id="collapse" data-icon="collapse" aria-label="收起面板" title="收起面板"></button>
-      </nav>
-      <section id="present">
-        <button class="emotion" data-open="mood" aria-label="查看心境变化">
-          <span class="emotion-title"><span id="mood">平静</span><span id="mood-dot"></span></span>
-          <span class="mood-description" id="mood-caption">在听窗外的雨</span>
-          <canvas id="wave"></canvas>
-        </button>
-        <button id="room-peek" class="peek" aria-label="放大查看林汐的房间" data-do="peek:room" hidden></button>
-        <div id="awareness">
-          <button class="status-row" data-open="world"><i data-icon="eye"></i><span>关注</span><strong id="focus">窗外的雨</strong></button>
-          <button class="status-row" data-open="mood"><i data-icon="spark"></i><span>意图</span><strong id="goal">看看窗外</strong></button>
-          <button class="status-row" data-open="trace"><i data-icon="motion"></i><span>状态</span><strong id="activity">听雨</strong></button>
+
+    <aside class="chat" aria-label="和林汐对话">
+      <div class="chat-head">
+        <div>
+          <span class="eyebrow">CONVERSATION</span>
+          <h2>说句话，让她动起来</h2>
         </div>
-        <div class="panel-end">
-          <button class="reflection" data-open="trace"><i data-icon="pulse"></i><span>行为轨迹</span><i data-icon="chevron"></i></button>
+        <button id="stop" class="stop" type="button" hidden title="让林汐停下来">打断</button>
+      </div>
+
+      <div id="thread" class="thread" aria-live="polite" aria-label="对话记录">
+        <p class="thread-empty">正在打开对话…</p>
+      </div>
+
+      <div class="chat-controls">
+        <div class="typing-row" aria-live="polite">
+          <i id="phaseDot" class="phase-dot"></i>
+          <span id="phaseText">正在连接大脑…</span>
+          <span id="legacyWarn" class="legacy-warn" hidden>旧页面仍在抢回执，请关闭其他旧的 8765 标签页</span>
         </div>
-      </section>
-      <section id="memory" hidden>
-        <div class="panel-scroll" id="memories"></div>
-      </section>
-      <section id="tasks" hidden>
-        <div class="panel-scroll" id="tasks-list"></div>
-        <div class="panel-end" hidden id="lab-task"><button class="reflection" data-open="task"><i data-icon="plus"></i><span>添加约定</span><i data-icon="chevron"></i></button></div>
-      </section>
+        <div class="suggestions" aria-label="快捷开场">
+          <button type="button" data-text="你好林汐，挥挥手，跟我说句话吧。">挥挥手打招呼</button>
+          <button type="button" data-text="林汐，你今天心情怎么样？">问问她的心情</button>
+        </div>
+        <form id="composer" class="composer" autocomplete="off">
+          <textarea id="input" rows="1" maxlength="1200" placeholder="和林汐说句话…  Enter 发送，Shift+Enter 换行" aria-label="要对林汐说的话"></textarea>
+          <button id="send" type="submit" class="send" aria-label="发送消息">
+            <span>发送</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+        <p class="fineprint">台词由真实 DeepSeek 生成，动作经桥接器送到 UE。语音是本地测试音；旧版形象已从本页面移除。</p>
+      </div>
     </aside>
-    <button id="restore" class="round" data-icon="heartpulse" hidden title="展开状态" aria-label="展开状态"></button>
-    <dialog id="drawer" class="glass" aria-labelledby="drawer-title">
-      <div class="d-head"><h2 id="drawer-title"></h2><button class="round small" id="close" data-icon="close" aria-label="关闭"></button></div>
-      <div id="detail"></div>
-    </dialog>
-    <div id="toast" role="status" hidden></div>
-    <input hidden type="file" id="document-file" accept=".wav,.webm,.mp3,.m4a,.ogg,.flac,.aac,.pdf,.doc,.docx,.ppt,.pptx,.txt,.md,.csv,.json,.xlsx,.xls,.epub,.mobi,.jpg,.jpeg,.png,.webp">
-    <input hidden type="file" accept="image/png,image/jpeg,image/webp" id="image-file">
-    <input hidden type="file" accept=".glb,.vrm" id="rig-file">
   </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

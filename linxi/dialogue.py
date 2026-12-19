@@ -48,7 +48,7 @@ def gesture_request(text, *, standalone=False):
     if standalone:
         m=re.fullmatch(prefix+"("+GESTURE_RE+r")(?:吧|吗|一下|看看|给我看|好不好|可以吗)*",clean(text))
     else:
-        m=re.search(r"(?:请|能|给我|跟我|向我|帮我|对我|你|一起|可以|来个)"+prefix+"("+GESTURE_RE+")",text)
+        m=re.search(r"(?:请|能|给我|跟我|向我|帮我|对我|你|一起|可以|来个|林汐[，,\s]+)"+prefix+"("+GESTURE_RE+")",text)
     return MOTION[m[1][0]] if m else ""
 
 
@@ -98,7 +98,7 @@ class Attention:
 
     def enter(self, state, now, text):
         self.before = {key:state[key] for key in ("activity","focus","goal")}
-        self.requested=gesture_request(text)
+        self.requested=gesture_request(text) or gesture_request(text,standalone=True)
         self.recall_turns+=1
         if SWITCH.search(text) or now>=self.recall_until or self.recall_turns>3 or not state.get("retain"):
             self.recalled=None
