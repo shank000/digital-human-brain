@@ -38,7 +38,7 @@
 
 从上往下看一轮对话如何变成行动。沿橙色箭头往回看，播放进度、安卓页面和练习结果会怎样影响下一轮。
 
-[![数字人数字人大脑的总体架构，含推理路由、工具权限、动作回执与记忆学习](docs/img/digitalhuman-agent-harness.svg)](docs/img/digitalhuman-agent-harness.svg)
+[![数字人大脑的总体架构，含推理路由、工具权限、动作回执与记忆学习](docs/img/digitalhuman-agent-harness.svg)](docs/img/digitalhuman-agent-harness.svg)
 
 [打开原尺寸 SVG](https://raw.githubusercontent.com/shank000/digital-human-brain/main/docs/img/digitalhuman-agent-harness.svg) · [按图查源码，追踪一次手机操作](docs/00-Agent-Harness-总体架构.md)
 
@@ -77,15 +77,14 @@ Set-Location digital-human-brain
 |---|---|
 | 本仓库的大脑 | 接收感知事件，决定说什么、看哪里、做什么，等待实际结果 |
 | 本仓库的浏览器画室 | 自带的可运行执行端，负责声音、字幕、表情、房间和动作回执 |
-| [UE 前端](https://github.com/zangyegui/digital-human) | MetaHuman、镜头、身体动作、空间舞台和 VR |
+| [UE 前端](https://github.com/shank000/digital-human) | MetaHuman、镜头、身体动作、空间舞台和 VR（fork 自 zangyegui/digital-human） |
 
-大脑提供 `/ws/motion` 和 `/api/ack`。UE 前端 0.3.0 使用编辑器 MCP，**两套接口还需要适配器**。仓库提供 [控制协议对照](docs/03-UE与混合现实接入.md) 和 [本机执行器样例](scripts/mr_demo.py)，可以先验证动作和回执。
+大脑提供 `/ws/motion` 和 `/api/ack`。UE 前端 0.3.0 使用编辑器 MCP。独立桥接器 [shank000/digital-human-bridge](https://github.com/shank000/digital-human-bridge) 已把两侧接起来：动作回执、中断、语音分块、肢体和表情对齐。浏览器实时画面页 `web/ue-live.html` 通过本机中继显示 UE Simulate 视口，动作仍由桥接器送入 UE。协议细节仍见 [控制协议对照](docs/03-UE与混合现实接入.md) 和 [本机执行器样例](scripts/mr_demo.py)。
 
 ## 后续计划
 
-1. 先让同一条动作在大脑和 UE 两端都能查到完成或中断记录。
-2. 联调语音分块、打断、表情过渡和口型，再验证同时走动和做手势。
-3. 在真实设备上检查坐标、遮挡和空间音频，分别记录编辑器与头显结果。
+1. 继续补齐桥接器尚未映射的上游限制项（呼吸、注视和更多手势）。
+2. 在真实设备上检查坐标、遮挡和空间音频，分别记录编辑器与头显结果。
 
 ## 授权与声明
 

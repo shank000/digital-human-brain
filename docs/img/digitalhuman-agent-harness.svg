@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1760" height="1432" viewBox="0 0 1760 1432" role="img" aria-labelledby="title desc" lang="zh-CN">
-  <title id="title">数字人数字人大脑 · Agent Harness 总体架构，版本 3.25.2</title>
+  <title id="title">数字人大脑 · Agent Harness 总体架构，版本 3.25.2</title>
   <desc id="desc">对话、实时语音、环境和时钟进入本地 Brain 主循环。数字人读取心境、目标与记忆，选择情境技能和本轮可用工具。日常对话可以直连 DeepSeek，复杂任务按需使用官方 Harness，两条路径共享 DeepSeek Flash MAX。模型输出经核对后交给画室、语音和安卓执行。动作回执与设备观察回到主循环，SQLite 记录允许保留的经验。复盘结果影响后续上下文和工具选择。UE 前端尚需适配器。</desc>
   <defs>
     <style>
@@ -206,7 +206,7 @@
       <path d="M33 59v-23" stroke="#b55524"/>
       <circle cx="33" cy="33" r="4.5" fill="#edaa6b" stroke="none"/>
     </g>
-    <text x="143" y="72" class="title">数字人数字人大脑</text>
+    <text x="143" y="72" class="title">数字人大脑</text>
     <path d="M470 36v42" stroke="#b6cac9" stroke-width="2"/>
     <text x="504" y="70" class="subtitle">Agent Harness 总体架构</text>
     <path d="M1000 58h42" class="flow"/>

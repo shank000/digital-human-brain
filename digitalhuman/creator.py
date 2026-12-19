@@ -198,7 +198,7 @@ class Creator:
     @staticmethod
     def title(row):
         medium="线条画" if row["op"]=="plot" else "无声循环短片"
-        return f"《{row['title']}》 · {medium}｜数字人数字人的画室 · AI 生成"
+        return f"《{row['title']}》 · {medium}｜数字人的画室 · AI 生成"
 
     def status(self):
         try:

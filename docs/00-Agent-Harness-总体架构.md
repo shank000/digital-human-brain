@@ -1,4 +1,4 @@
-# 数字人数字人大脑 · Agent Harness 总体架构
+# 数字人大脑 · Agent Harness 总体架构
 
 [返回首页](../README.md) · [查看原尺寸 SVG](https://raw.githubusercontent.com/shank000/digital-human-brain/main/docs/img/digitalhuman-agent-harness.svg) · [查看可编辑源文件](img/digitalhuman-agent-harness.svg)
 
